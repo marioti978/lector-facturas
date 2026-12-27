@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Banco</h1>
+  <nav id="estados" aria-label="Qué ver"></nav>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="banco" inert>
+  <div id="barra">
+    <button type="button" id="elegir">Añadir extracto del banco</button>
+    <input type="file" id="archivo" accept=".xls,.xlsx,.csv,.txt,.n43,.q43,.c43,.aeb,.asc,.xml,.htm,.html" multiple hidden>
+    <span class="tenue" id="arrastrar">o arrástralo hasta aquí</span>
+    <label>Fechas<select id="periodo"></select></label>
+    <label>Buscar<input type="search" id="busca"></label>
+  </div>
+  <p class="guia solo-paso">Aquí se compara lo que ha salido y entrado del banco con tus facturas. Lo que coincide se empareja solo; de lo demás,
+    di qué es: «Es esta» si es su factura, o que no lleva factura (la cuota de autónomo, una comisión). Lo que digas vale para los parecidos.</p>
+  <ul id="recibidos" hidden></ul>
+  <p id="ayuda"></p>
+  <ul id="renglones"></ul>
+  <p id="resto"></p>
+  <section id="extractos"></section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/banco.js"></script>
+</body>
+</html>

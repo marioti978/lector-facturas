@@ -1,0 +1,225 @@
+{
+ "fuentes": "Tabla de la Comisión Europea en Your Europe (https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm, revisada el 13-07-2026) y las agencias tributarias de Estonia, Rumanía, Eslovaquia y Finlandia; comprobado el 20-12-2026. Sin los tipos regionales (Azores, Madeira, islas griegas…).",
+ "paises": {
+  "AT": {
+   "nombre": "Austria",
+   "general": 20,
+   "reducidos": [
+    13,
+    10
+   ]
+  },
+  "BE": {
+   "nombre": "Bélgica",
+   "general": 21,
+   "reducidos": [
+    12,
+    6
+   ]
+  },
+  "BG": {
+   "nombre": "Bulgaria",
+   "general": 20,
+   "reducidos": [
+    9
+   ]
+  },
+  "CY": {
+   "nombre": "Chipre",
+   "general": 19,
+   "reducidos": [
+    9,
+    5,
+    3
+   ]
+  },
+  "CZ": {
+   "nombre": "Chequia",
+   "general": 21,
+   "reducidos": [
+    12,
+    0
+   ]
+  },
+  "DE": {
+   "nombre": "Alemania",
+   "general": 19,
+   "reducidos": [
+    7
+   ]
+  },
+  "DK": {
+   "nombre": "Dinamarca",
+   "general": 25,
+   "reducidos": [
+    0
+   ]
+  },
+  "EE": {
+   "nombre": "Estonia",
+   "general": 24,
+   "reducidos": [
+    13,
+    9,
+    0
+   ],
+   "general_antes": 22,
+   "desde": "2025-07-01",
+   "duda": "El 13 % (alojamiento, desde 2025-01-01) lo da la EMTA pero no la tabla de Your Europe (24 / 9); la página de la EMTA no se pudo abrir (403): confirmado solo por los extractos del buscador"
+  },
+  "EL": {
+   "nombre": "Grecia",
+   "general": 24,
+   "reducidos": [
+    17,
+    13,
+    6,
+    4
+   ]
+  },
+  "FI": {
+   "nombre": "Finlandia",
+   "general": 25.5,
+   "reducidos": [
+    13.5,
+    10
+   ]
+  },
+  "FR": {
+   "nombre": "Francia",
+   "general": 20,
+   "reducidos": [
+    10,
+    5.5,
+    2.1
+   ]
+  },
+  "HR": {
+   "nombre": "Croacia",
+   "general": 25,
+   "reducidos": [
+    13,
+    5
+   ]
+  },
+  "HU": {
+   "nombre": "Hungría",
+   "general": 27,
+   "reducidos": [
+    18,
+    5
+   ]
+  },
+  "IE": {
+   "nombre": "Irlanda",
+   "general": 23,
+   "reducidos": [
+    13.5,
+    9
+   ]
+  },
+  "IT": {
+   "nombre": "Italia",
+   "general": 22,
+   "reducidos": [
+    10,
+    5,
+    4
+   ]
+  },
+  "LT": {
+   "nombre": "Lituania",
+   "general": 21,
+   "reducidos": [
+    12,
+    5
+   ],
+   "duda": "Hubo cambios en los tipos reducidos en enero de 2026 (según fuentes secundarias); 12 y 5 salen de la tabla de la Comisión (revisada el 13-07-2026), sin confirmar en la agencia lituana (VMI)"
+  },
+  "LU": {
+   "nombre": "Luxemburgo",
+   "general": 17,
+   "reducidos": [
+    14,
+    8,
+    3
+   ]
+  },
+  "LV": {
+   "nombre": "Letonia",
+   "general": 21,
+   "reducidos": [
+    12,
+    5
+   ]
+  },
+  "MT": {
+   "nombre": "Malta",
+   "general": 18,
+   "reducidos": [
+    12,
+    7,
+    5
+   ]
+  },
+  "NL": {
+   "nombre": "Países Bajos",
+   "general": 21,
+   "reducidos": [
+    9
+   ]
+  },
+  "PL": {
+   "nombre": "Polonia",
+   "general": 23,
+   "reducidos": [
+    8,
+    5
+   ]
+  },
+  "PT": {
+   "nombre": "Portugal",
+   "general": 23,
+   "reducidos": [
+    13,
+    6
+   ]
+  },
+  "RO": {
+   "nombre": "Rumanía",
+   "general": 21,
+   "reducidos": [
+    11
+   ],
+   "general_antes": 19,
+   "desde": "2025-08-01",
+   "duda": "Hasta el 31-07-2026 hubo un 9 % transitorio para una vivienda nueva por persona; no confirmado en la ANAF"
+  },
+  "SE": {
+   "nombre": "Suecia",
+   "general": 25,
+   "reducidos": [
+    12,
+    6
+   ]
+  },
+  "SI": {
+   "nombre": "Eslovenia",
+   "general": 22,
+   "reducidos": [
+    9.5,
+    5
+   ]
+  },
+  "SK": {
+   "nombre": "Eslovaquia",
+   "general": 23,
+   "reducidos": [
+    19,
+    5
+   ],
+   "general_antes": 20,
+   "desde": "2025-01-01"
+  }
+ }
+}

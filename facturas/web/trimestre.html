@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trimestre</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Trimestre</h1>
+  <nav id="trimestres" aria-label="Trimestre"></nav>
+  <label id="elige">Año<select id="año"></select></label>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="cuentas" inert>
+  <form id="apuntes" autocomplete="off" novalidate>
+    <div id="choque" role="alert" tabindex="-1" hidden></div>
+    <p id="cerrado" hidden></p>
+    <section id="corregir" data-cual="corregir" hidden></section>
+    <nav id="partes" aria-label="Partes del trimestre"></nav>
+    <p id="empieza" hidden>Antes de nada, los datos del año: con ellos el programa sabe qué modelos te tocan. Se escriben una vez.</p>
+    <section data-parte="ingresos">
+      <h2>Ingresos</h2>
+      <p>Una línea por factura o, de la caja, una por cada día con el total de ese día. Puedes pegar varias filas copiadas de Excel: si copias también los títulos, cada columna va a la suya.</p>
+      <fieldset id="ingresos"></fieldset>
+    </section>
+    <section id="seccion_caja" data-parte="ingresos" hidden>
+      <h2>Cobros y pagos (criterio de caja)</h2>
+      <p>El IVA de estas facturas cuenta cuando se cobran o se pagan. Escribe la fecha, o «fecha: importe» si fue por partes (el último sin importe es lo que queda), y si quieres el medio detrás: «10/05/2026: 500 transferencia» (o cheque, domiciliación, efectivo). Si no escribes nada, lo pagado sale del banco; una venta sin cobro se da por cobrada el día de la factura. Lo que siga sin cobrar o pagar el 31 de diciembre del año siguiente cuenta ese día.</p>
+      <fieldset id="caja"></fieldset>
+    </section>
+    <section data-parte="gastos">
+      <h2>Gastos sin factura</h2>
+      <p>Nóminas, seguros sociales, cuota de autónomo, comisiones del banco. Las amortizaciones salen solas de los bienes de inversión, en <a href="/anual">Año</a>. En los sueldos, el NIF del trabajador y la retención de IRPF de la nómina: con ellos salen el 111 y el 190.</p>
+      <fieldset id="otros"></fieldset>
+      <div id="del_banco"></div>
+    </section>
+    <section id="seccion_tardias" data-parte="gastos" hidden>
+      <h2>Facturas que llegaron tarde</h2>
+      <p>Entraron cuando su trimestre o su año ya estaban presentados. Si alguna ya estaba declarada, dilo aquí para no deducirla dos veces; el IVA de las demás se puede deducir en este trimestre, hasta cuatro años después de la factura. El gasto de las de otro año cuenta en la renta de su año.</p>
+      <div id="tardias_por"></div>
+      <fieldset id="tardias"></fieldset>
+    </section>
+    <section data-parte="tratos">
+      <h2>Tipo de gasto de cada proveedor</h2>
+      <p>Se elige una vez y vale para todo el año y para los siguientes. Si algo se usa también en privado, baja el porcentaje.</p>
+      <fieldset id="tratos"></fieldset>
+    </section>
+    <section data-parte="datos">
+      <h2>Datos del año</h2>
+      <p class="de-mas">Un año nuevo empieza con los del anterior: cambia lo que no siga igual. Lo que se ve en gris sale de lo que se presentó el año pasado; si no es así, escríbelo.</p>
+      <fieldset id="datos">
+        <label data-llano="¿De quién es el negocio?">Forma<select name="forma"><option value="">Autónomo (persona física)</option><option value="sociedad">Sociedad (SL, SA, cooperativa…)</option><option value="atribucion">Comunidad de bienes o sociedad civil (atribución de rentas)</option></select></label>
+        <label data-llano="¿Qué día empezaste con el negocio? (el de tu alta en Hacienda, el modelo 036 o 037)">Empecé el… (el día del alta en Hacienda, modelo 036 o 037)<input name="inicio" type="date"></label>
+        <label data-llano="A qué te dedicas: escríbelo y elígelo, o pon el número de tu alta (epígrafe, en el modelo 036 o 037)">Epígrafe del IAE (el número o, para buscarlo, a qué se dedica)<input name="epigrafe" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="hallados" aria-expanded="false"><small id="a-que" class="tenue"></small><ul id="hallados" role="listbox" aria-label="Actividades de la tabla de Hacienda" hidden></ul></label>
+        <label>Tipo de actividad<select name="actividad"><option value="">Según el epígrafe</option><option value="A03">Empresarial</option><option value="A05">Profesional</option><option value="A04">Profesional artística o deportiva</option><option value="A01">Arrendamiento de inmuebles</option><option value="A02">Ganadería independiente</option><option value="B01">Agrícola</option><option value="B02">Ganadera dependiente</option><option value="B03">Forestal</option><option value="B05">Pesquera</option><option value="B06">Otra no sujeta al IAE</option></select></label>
+        <label data-llano="IVA a tu favor que quedó sin recuperar el año pasado">IVA a compensar que venía del año anterior<input name="pendiente" inputmode="decimal"></label>
+        <label data-llano="Tu cuenta (IBAN), si quieres que Hacienda te devuelva el IVA que quede a tu favor al acabar el año; vacía, se queda para restarlo el año que viene">Cuenta (IBAN) para pedir la devolución del IVA al acabar el año (vacía: lo que quede se deja a compensar)<input name="devolucion" autocomplete="off" spellcheck="false"></label>
+        <label data-llano="Lo que ganaste el año pasado con el negocio (el rendimiento neto de tu renta)">Beneficio del año anterior<input name="beneficio_anterior" inputmode="decimal"></label>
+        <label data-llano="Cómo pagas el IVA (si no lo sabes, «General»)">Régimen de IVA<select name="regimen_iva"><option value="">General</option><option value="recargo">Recargo de equivalencia (comercio minorista)</option><option value="simplificado">Simplificado (módulos)</option><option value="exento">Sin IVA: todo lo que hago está exento (sanidad, enseñanza, seguros…)</option><option value="agricola">Agricultura, ganadería y pesca (se cobra la compensación)</option><option value="anual">En una sola declaración al año (pequeños empresarios, desde 2027)</option></select></label>
+        <label>Régimen especial del criterio de caja (IVA al cobrar y al pagar; opción en el 036, hasta 2 millones)<select name="criterio_caja"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label>Existencias a 31 de diciembre, contadas y a precio de coste (si se deja vacío y hay almacén, salen del almacén)<input name="existencias_finales" inputmode="decimal"></label>
+        <label>Suministro Inmediato de Información (SII: los libros del IVA en la sede de la AEAT; grandes empresas, devolución mensual o por opción)<select name="sii"><option value="">No</option><option value="1">Sí, desde enero</option><option value="2">Sí, desde febrero</option><option value="3">Sí, desde marzo</option><option value="4">Sí, desde abril</option><option value="5">Sí, desde mayo</option><option value="6">Sí, desde junio</option><option value="7">Sí, desde julio</option><option value="8">Sí, desde agosto</option><option value="9">Sí, desde septiembre</option><option value="10">Sí, desde octubre</option><option value="11">Sí, desde noviembre</option><option value="12">Sí, desde diciembre</option></select></label>
+        <label>Por qué se lleva el SII (va en el 303)<select name="sii_motivo"><option value="">Obligado: más de 6 millones o grupo de IVA (303 cada mes)</option><option value="redeme">Registro de devolución mensual (REDEME): 303 y devolución cada mes</option><option value="voluntario">Por opción, porque se quiere (el 303 sigue siendo de cada trimestre)</option></select></label>
+        <label>En el SII, las ventas con IVA a clientes de fuera de España son<select name="sii_entregas"><option value="">Servicios</option><option value="si">Entregas de bienes</option></select></label>
+        <label>Prorrata del IVA (si hay ventas exentas que no dan derecho a deducir: alquiler de vivienda, sanidad, enseñanza, seguros…)<select name="prorrata"><option value="">Sin prorrata</option><option value="general">General: se deduce el porcentaje de todo</option><option value="especial">Especial: según para qué se usa cada compra</option></select></label>
+        <label>Porcentaje provisional de la prorrata (si se deja vacío, el definitivo del año anterior; el primer año, el que se propone a Hacienda)<input name="prorrata_provisional" inputmode="numeric"></label>
+        <label>Prorratas definitivas de años anteriores que no están aquí (como «2024: 80; 2025: 75»; para el provisional y los bienes de inversión)<input name="prorratas_anteriores"></label>
+        <label>Prorrata especial el año que viene (se dice en el 303 del 4.º trimestre)<select name="prorrata_cambio"><option value="">Sigue igual</option><option value="optar">Optar por la especial</option><option value="revocar">Revocar la especial</option></select></label>
+        <label data-llano="Lo que salió de IVA el año pasado, sumando sus cuatro declaraciones (de ahí salen los tres adelantos que te cobra Hacienda; si no salió nada o acabas de empezar, un 0)">Cuota de referencia: lo que salió de IVA el año anterior, sumando sus declaraciones (cada pago a cuenta es la cuarta parte; si no salió nada o se acaba de empezar, un 0)<input name="cuota_referencia" inputmode="decimal"></label>
+        <label>Cifra de negocios del último año declarado en la renta (desde 2027: con menos de 250.000 €, el 130 es del 19 %)<input name="cifra_negocios" inputmode="decimal"></label>
+        <label data-llano="¿Te toca hacer cada trimestre el pago a cuenta de la renta (130)?">Pago a cuenta de la renta (130)<select name="pagos_130"></select></label>
+        <label data-llano="¿Pagas un préstamo por tu vivienda habitual, comprada antes de 2013? (el pago a cuenta de la renta baja)">Préstamo de la vivienda habitual, comprada antes de 2013 (rebaja el pago a cuenta de la renta: casilla 16 del 130, 12 del 131)<select name="vivienda"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label data-llano="Si has cerrado el negocio, su último día (de después solo se te pide lo que quede por declarar)">Último día del negocio, si ha cerrado (de después solo se pide lo que quede por declarar)<input name="cese" type="date"></label>
+        <label data-sociedad>Capital social<input name="capital" inputmode="decimal"></label>
+        <label data-sociedad>Fecha de constitución<input name="constitucion" type="date"></label>
+        <label data-sociedad>Cifra de negocios del año anterior (menos de 1 millón: microempresa; menos de 10: reducida dimensión)<input name="incn_anterior" inputmode="decimal"></label>
+        <label data-sociedad>Entidad patrimonial (art. 5.2 de la ley del impuesto)<select name="patrimonial"><option value="">No</option><option value="si">Sí: tipo del 25 %</option></select></label>
+        <label data-sociedad>Nueva creación: primer año con beneficio o el siguiente<select name="nueva_creacion"><option value="">No</option><option value="si">Sí: tipo del 15 %</option></select></label>
+        <label data-sociedad>Bases negativas de años anteriores pendientes de compensar<input name="bases_negativas" inputmode="decimal"></label>
+        <label data-sociedad>Base del 202 de abril (cuota íntegra menos deducciones y retenciones del 200 de hace dos años; vacía, la de octubre y diciembre del año anterior)<input name="base_202_1p" inputmode="decimal"></label>
+        <label data-sociedad>Base del 202 de octubre y diciembre (lo mismo, del 200 del año anterior; si se deja vacía y está aquí, sale sola; un 0, si no hubo cuota)<input name="base_202" inputmode="decimal"></label>
+        <label data-sociedad>Pagos fraccionados (202): por la cuota del último 200 (art. 40.2) o por la base de los meses del año (art. 40.3: opción en el 036; obligatorio desde 6 millones)<select name="modalidad_202"><option value="">Cuota del último 200</option><option value="403">Base de los meses</option></select></label>
+        <label data-sociedad>Reserva de capitalización (art. 25): obliga a dotar la reserva y a mantener 3 años los fondos propios<select name="capitalizacion"><option value="">No</option><option value="si">Aplicarla</option></select></label>
+        <label data-sociedad>Incremento de fondos propios del año (si se deja vacío y el año anterior está aquí, sale solo)<input name="incremento_fp" inputmode="decimal"></label>
+        <label data-sociedad>Plantilla media del año<input name="plantilla" inputmode="decimal"></label>
+        <label data-sociedad>…y del año anterior (si sube un 2 % o más, la reserva de capitalización es mayor)<input name="plantilla_antes" inputmode="decimal"></label>
+        <label data-sociedad>Reserva de capitalización pendiente de los 2 años anteriores (no cupo por el límite)<input name="capitalizacion_pendiente" inputmode="decimal"></label>
+        <label data-sociedad>Bonificaciones de la cuota (importe)<input name="bonificaciones" inputmode="decimal"></label>
+        <label data-sociedad>Deducciones del año (I+D, donativos, empleo…: importe ya calculado)<input name="deducciones" inputmode="decimal"></label>
+        <label data-sociedad>Deducciones pendientes de años anteriores (si se deja vacío y el año anterior está aquí, sale solo)<input name="deducciones_pendientes" inputmode="decimal"></label>
+        <label data-sociedad>Aumento de la plantilla media con discapacidad del 33 al 65 % (9.000 € por persona, art. 38)<input name="discapacidad_33" inputmode="decimal"></label>
+        <label data-sociedad>…y del 65 % o más (12.000 € por persona)<input name="discapacidad_65" inputmode="decimal"></label>
+        <label data-sociedad>Donativos del año a entidades de la Ley 49/2002 (40 %)<input name="donativos" inputmode="decimal"></label>
+        <label data-sociedad>…de ellos, a una entidad a la que se dona lo mismo o más desde hace 3 años (50 %)<input name="donativos_recurrentes" inputmode="decimal"></label>
+        <label data-sociedad>Deducción por donativos pendiente de años anteriores<input name="donativos_pendientes" inputmode="decimal"></label>
+        <label data-sociedad>Reserva de nivelación (art. 105; solo con menos de 1 millón de cifra de negocios)<select name="nivelacion"><option value="">No</option><option value="si">Aplicarla</option></select></label>
+        <label data-sociedad>Nivelación de años anteriores aún sin sumar a la base (si no sale del año anterior)<input name="nivelacion_pendiente" inputmode="decimal"></label>
+        <label data-sociedad>…año en que se minoró<input name="nivelacion_año" inputmode="numeric"></label>
+        <label data-llano="Cómo calculas el IRPF (si no lo sabes, el primero)">Método del IRPF<select name="metodo_irpf"><option value="">Estimación directa simplificada (modelo 130)</option><option value="normal">Estimación directa normal (modelo 130; sin difícil justificación)</option><option value="modulos">Módulos (modelo 131)</option></select></label>
+      </fieldset>
+    </section>
+    <section id="seccion_participes" data-parte="datos" hidden>
+      <h2>Quiénes la forman</h2>
+      <p>La comunidad presenta el IVA y las retenciones; el pago a cuenta de la renta (130), cada uno el suyo, con su parte de lo que se gana. Si nadie tiene escrita su parte, se reparte por igual. El domicilio y la provincia hacen falta para el 184, el resumen de enero. Lo que paga uno solo, como su cuota de autónomo, se apunta en «Gastos sin factura» con su NIF.</p>
+      <fieldset id="participes"></fieldset>
+    </section>
+    <section id="seccion_modulos" data-parte="datos" hidden>
+      <h2>Módulos</h2>
+      <p>Lo que cuenta la Orden de módulos de cada año. Las unidades a 1 de enero (o el día de alta, si se empezó este año) sirven para los pagos de cada trimestre; las medias del año, para el 4.º trimestre (que lleva la liquidación del IVA del año, también si se cesó antes) y la renta. En las de temporada, en esa columna van las del año anterior, que ya cuentan por sus días y sus horas (6 mesas abiertas 110 días son 1,80), y las mesas van además en «Mesas por capacidad». Las personas, por horas: 1.800 horas al año es una persona. Si se empieza o se cesa a mitad de año, el trimestre se paga en proporción a sus días y, si no se escribe la media, se toma lo del alta por los días que hubo.</p>
+      <fieldset id="modulos">
+        <label>Actividad<select name="epigrafe"></select></label>
+        <label>Habitantes del municipio<input name="poblacion" inputmode="numeric"></label>
+        <label class="marca"><input type="checkbox" name="sin_datos_base"> No se puede determinar ningún dato-base (el 131 será el 2 % de las ventas del trimestre)</label>
+        <label class="marca"><input type="checkbox" name="un_local"> Un solo local</label>
+        <label class="marca"><input type="checkbox" name="vehiculo"> Como mucho un vehículo, de hasta 1.000 kg de carga</label>
+        <label>Vehículos de la actividad (cuántos hay; un 0 también se escribe: el 131 lo pregunta)<input name="vehiculos" inputmode="numeric"></label>
+        <label>Transporte y mudanzas: vehículos<select name="transporte"><option value="">Otro caso</option><option value="un_vehiculo">Un único vehículo</option><option value="tractocamiones">Con tractocamiones y sin semirremolques</option><option value="un_tractocamion">Un único tractocamión, sin semirremolques</option></select></label>
+        <label class="marca"><input type="checkbox" name="madrid_barcelona"> Quiosco de prensa en Madrid o Barcelona</label>
+        <label>Días de temporada (solo si abre 180 días o menos al año)<input name="temporada" inputmode="numeric"></label>
+        <label>De temporada: días que abrió el año anterior<input name="dias_antes" inputmode="numeric"></label>
+        <label>De temporada: días que abre en el 1.º trimestre<input name="dias1" inputmode="numeric"></label>
+        <label>…en el 2.º<input name="dias2" inputmode="numeric"></label>
+        <label>…en el 3.º<input name="dias3" inputmode="numeric"></label>
+        <label>…en el 4.º<input name="dias4" inputmode="numeric"></label>
+        <label>Año en que empezó la actividad (solo si es nueva)<input name="inicio" inputmode="numeric"></label>
+        <label>Día de alta, si empezó este año<input name="alta" type="date"></label>
+        <label>Día de baja, si cesó este año<input name="baja" type="date"></label>
+        <label>Unidades de personal asalariado el año anterior<input name="asalariados_antes" inputmode="decimal"></label>
+        <label>Para la rebaja por empleo de la renta: cuántas personas asalariadas ha habido este año (aquí, sin mirar las horas)<input name="personas" inputmode="numeric"></label>
+        <label>…y el año anterior<input name="personas_antes" inputmode="numeric"></label>
+        <label>Rebaja por empleo (si se escribe, vale esta y no la que se calcula)<input name="empleo" inputmode="decimal"></label>
+        <label>Amortización del año (si se deja vacía, sale de los bienes de inversión con el coeficiente máximo de la Orden)<input name="amortizacion" inputmode="decimal"></label>
+        <label>Para el 131: horas al año del titular (1.800 a jornada completa)<input name="horas_titular" inputmode="numeric"></label>
+        <label class="marca"><input type="checkbox" name="titular_discapacidad"> El titular tiene una discapacidad del 33 % o más</label>
+        <label>…del cónyuge que trabaja sin contrato<input name="horas_conyuge" inputmode="numeric"></label>
+        <label>…de los hijos menores que trabajan sin contrato (todos juntos)<input name="horas_hijos" inputmode="numeric"></label>
+        <label>Mesas por capacidad, si no son todas de cuatro o la actividad es de temporada (como «6x4, 2x2»: 6 de cuatro plazas y 2 de dos)<input name="mesas_capacidad"></label>
+        <label data-comisiones hidden><span></span>: lo cobrado en el 1.º trimestre<input name="comisiones1" inputmode="decimal"></label>
+        <label data-comisiones hidden>…en el 2.º<input name="comisiones2" inputmode="decimal"></label>
+        <label data-comisiones hidden>…en el 3.º<input name="comisiones3" inputmode="decimal"></label>
+        <label data-comisiones hidden>…en el 4.º<input name="comisiones4" inputmode="decimal"></label>
+        <div id="signos"></div>
+      </fieldset>
+    </section>
+  </form>
+  <section id="resultado" aria-label="Resultado">
+    <ul id="avisos"></ul>
+    <div id="modelos"></div>
+    <p id="limites">Borrador para revisar: no es asesoría fiscal ni contable, y el programa no presenta nada. Vale para el IVA en régimen general (con prorrata y criterio de caja), recargo de equivalencia, simplificado (módulos) o el de la agricultura, la ganadería y la pesca, y para quien lo tiene todo exento; en la renta, estimación directa y módulos. Sin territorio foral.</p>
+    <div id="acciones">
+      <p id="falta-nombre" hidden></p>
+      <button type="button" id="preparar">Preparar los Excel</button>
+      <button type="button" id="presentado"></button>
+      <a href="/venir" id="de-otro" hidden>Lo presentó otro programa o la gestoría</a>
+    </div>
+    <section id="preparado" aria-label="Lo preparado" hidden></section>
+  </section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/trimestre.js"></script>
+</body>
+</html>

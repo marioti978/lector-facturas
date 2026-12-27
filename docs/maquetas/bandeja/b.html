@@ -1,0 +1,41 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maqueta B · Para decidir</title><link rel="stylesheet" href="maqueta.css"></head><body>
+<nav id="secciones" aria-label="Secciones del programa">
+  <ul><li><a href="#">Inicio</a></li><li><a href="#" aria-current="page">Para decidir <span class="cuenta">6</span></a></li></ul>
+  <p>Día a día</p><ul><li><a href="#">Facturas</a></li><li><a href="#">Banco</a></li><li><a href="#">Emitir</a></li></ul>
+  <p>Impuestos</p><ul><li><a href="#">Trimestre</a></li><li><a href="#">Año</a></li></ul>
+  <p>Cuentas</p><ul><li><a href="#">Tesorería</a></li><li><a href="#">Contabilidad</a></li></ul>
+  <p>Despacho</p><ul><li><a href="#">Propuestas del agente</a></li><li><a href="#">Portal del cliente</a></li></ul>
+  <label>Aspecto<select onchange="document.documentElement.dataset.tema=this.value"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label>
+</nav>
+<div class="hoja"><div class="maqueta"><strong>Maqueta, datos inventados</strong> <a href="a.html">A: la bandeja es el inicio</a> · <a href="b.html" aria-current=page>B: pantalla nueva «Para decidir»</a> · <a href="c.html">C: bandeja y asistente juntos</a></div><header><h1>Para decidir</h1><span class="cliente">Bar La Esquina · 4T 2026</span>
+  <div class="ordenes" role="search"><span>Buscar, ir a una pantalla o preguntar…</span><kbd>Ctrl</kbd><kbd>K</kbd></div></header>
+<main>
+<p class="aviso-maqueta">El inicio sigue como está (plazos, lo que queda por mirar, copias), con un enlace «6 para decidir» arriba.
+Esta es la pantalla nueva, con la cola a la izquierda y el detalle a la derecha.</p>
+<div class="filtros"><button aria-pressed="true">Todo 6</button><button>Facturas 2</button><button>Banco 1</button><button>Agente 1</button><button>Faltan 1</button><button>Plazos 1</button></div>
+<div class="dos">
+<ul class="cola">
+<li aria-current="true"><span class="t">Distribuciones Norte · F-2026/1187</span><span class="s"><span class="gravedad g-antes">Antes de presentar</span><span>412,40 €</span></span></li>
+<li><span class="t">Cargo «RECIBO ELEC SUR 0042»</span><span class="s"><span class="gravedad g-revisa">Revisa</span><span>−86,90 €</span></span></li>
+<li><span class="t">Cafés Molina: tipo de gasto</span><span class="s"><span class="gravedad g-revisa">Revisa · agente</span><span></span></span></li>
+<li><span class="t">Falta noviembre de Teléfonos Mar</span><span class="s"><span class="gravedad g-revisa">Revisa</span><span>29,95 €</span></span></li>
+<li><span class="t">303 y 130 del 4T, hasta el 30/01</span><span class="s"><span class="gravedad g-saber">Para saber</span><span>1.596,62 €</span></span></li>
+<li><span class="t">Ferretería Ríos · ticket</span><span class="s"><span class="gravedad g-saber">Para saber</span><span>54,00 €</span></span></li>
+</ul>
+<section class="papel">
+<span class="tipo">Factura dudosa</span> · <span class="gravedad g-antes">Antes de presentar</span>
+<h3>Distribuciones Norte, S.L. · F-2026/1187</h3><p class="tenue" style="margin:0">12/12/2026 · B12345678 · PDF con texto</p>
+<table class="lineas"><thead><tr><th>Concepto</th><th>Base</th><th>IVA</th><th>Total</th></tr></thead><tbody>
+<tr><td>Bebidas (21 %)</td><td>172,07</td><td>36,13</td><td>208,20</td></tr>
+<tr><td>Alimentación (10 %)</td><td>167,09</td><td>16,71</td><td>183,80</td></tr>
+<tr><td>Alimentación (4 %)</td><td>1,92</td><td>0,08</td><td>2,00</td></tr>
+<tr><td><mark>Envases retornables (21 %)</mark></td><td><mark>15,21</mark></td><td><mark>3,19</mark></td><td><mark>18,40</mark></td></tr>
+<tr><th>Total impreso</th><th></th><th></th><th>412,40</th></tr></tbody></table>
+<div class="propone"><p class="quien">La IA propone</p><p>Añadir la línea de envases (en amarillo): falta en lo leído y con ella cuadra con el total impreso.</p>
+<ul class="porque"><li>Línea 14 del PDF</li><li>Así cuadran sus últimas 9 facturas</li></ul></div>
+<div class="acciones"><button class="si">Aceptar <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver la factura →</a></div>
+<p class="tenue" style="font-size:.85rem">Alt + ↓ pasa a la siguiente.</p>
+</section></div></main></div>
+</body></html>

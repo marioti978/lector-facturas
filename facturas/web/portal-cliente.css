@@ -1,0 +1,52 @@
+:root { --tinta: #17252c; --tenue: #4d6069; --boli: var(--marca, #1d3fae); --raya: #c5d0d4; --marcador: #ffee3d; --fondo: #eef2f3; --hoja: #fff;
+  --sobre-boli: #fff; --bien: #17663f; --mal: #a3201c; color-scheme: light dark; }
+/* De noche, el color del despacho solo en los botones (lleva letra blanca y ya está comprobado contra el blanco); los enlaces, en azul claro */
+@media (prefers-color-scheme: dark) {
+  :root { --tinta: #e1e9ec; --tenue: #a7b7be; --boli: #93b4ff; --raya: #3b4b52; --marcador: #5c5000; --fondo: #1c262a; --hoja: #26333a;
+    --bien: #7fd1a1; --mal: #ffa49c; }
+  :root .boton { background: var(--marca, #1d3fae); color: #fff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--tinta); background: var(--fondo); }
+header { padding: 16px 20px 4px; background: var(--hoja); border-bottom: 1px solid var(--raya); }
+header h1 { margin: 0 0 4px; font-size: 1.3rem; }
+header p { margin: 0 0 10px; color: var(--tenue); font-size: .95rem; }
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 48px; }
+section { margin: 18px 0; padding: 14px 16px; background: var(--hoja); border: 1px solid var(--raya); border-radius: 6px; }
+h2 { margin: 0 0 8px; font-size: 1.05rem; }
+ul { margin: 0; padding-left: 18px; }
+li { margin: 0 0 10px; }
+.tenue { color: var(--tenue); font-size: .9rem; }
+.boton { display: inline-block; padding: 10px 18px; border-radius: 6px; background: var(--boli); color: var(--sobre-boli); font-weight: 600; cursor: pointer; }
+.boton { position: relative; }
+.boton input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; clip-path: inset(50%); }  /* no se ve, pero está: con «display: none» no se llegaba a él con el teclado ni con un lector de pantalla */
+:is(.boton:focus-within, button:focus-visible, textarea:focus-visible) { outline: 3px solid var(--boli); outline-offset: 2px; }
+.peticion { list-style: none; margin-left: -18px; padding: 10px 12px; border: 1px solid var(--raya); border-radius: 6px; }
+.peticion p { margin: 0 0 8px; }
+.peticion .hecho { color: var(--bien); font-size: .9rem; }
+.enviando li, #enviando li { margin: 6px 0 0; overflow-wrap: anywhere; }
+.mal { color: var(--mal); font-weight: 600; }
+.peticion textarea { width: 100%; background: var(--hoja); color: inherit; min-height: 60px; padding: 8px; border: 1px solid var(--raya); border-radius: 4px; font: inherit; }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-top: 6px; }
+button { padding: 8px 14px; border: 1px solid var(--boli); border-radius: 6px; background: var(--hoja); color: var(--boli); font: inherit; cursor: pointer; }
+#aviso { position: fixed; left: 4vw; right: 4vw; top: 10px; width: fit-content; margin: 0 auto; padding: 10px 18px; border-radius: 6px; background: var(--tinta); color: var(--fondo); pointer-events: none; }
+#aviso:empty { padding: 0; }  /* sin esconderlo: a uno escondido, hay lectores de pantalla que no le oyen lo que se le escribe */
+@media (forced-colors: active) { :is(.boton, button, #aviso:not(:empty)) { border: 1px solid ButtonBorder; } }  /* con el contraste alto de Windows no hay fondos */
+#logo { grid-row: span 2; max-height: 56px; max-width: 160px; object-fit: contain; }
+header:has(#logo:not([hidden])) { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; align-items: center; }
+header:has(#logo:not([hidden])) h1, header:has(#logo:not([hidden])) p { grid-column: 2; }
+@media (max-width: 520px) { header:has(#logo:not([hidden])) { display: block; } #logo { display: block; margin: 0 0 8px; max-height: 44px; } }
+/* la foto y la factura de varias hojas */
+.boton.otro { background: var(--hoja); color: var(--boli); border: 1px solid var(--boli); }
+@media (prefers-color-scheme: dark) { :root .boton.otro { background: var(--hoja); color: var(--boli); } }
+#escaner { margin: 14px 0 4px; padding: 12px; border: 1px dashed var(--raya); border-radius: 6px; }
+#escaner h3 { margin: 0 0 4px; font-size: 1rem; }
+#hojas { display: flex; flex-wrap: wrap; gap: 10px; margin: 10px 0; padding: 0; list-style: none; counter-reset: hoja; }
+#hojas li { position: relative; margin: 0; counter-increment: hoja; }
+#hojas li::before { content: counter(hoja); position: absolute; left: 4px; top: 4px; min-width: 1.6em; padding: 0 4px; border-radius: 4px; background: var(--tinta);
+  color: var(--fondo); font-size: .8rem; text-align: center; }
+#hojas canvas { display: block; width: 96px; height: auto; border: 1px solid var(--raya); border-radius: 4px; }
+#hojas button { display: block; width: 100%; margin-top: 4px; padding: 4px; font-size: .85rem; }
+button:disabled, .boton:has(input:disabled) { opacity: .5; cursor: default; }
+button.principal { background: var(--boli); color: var(--sobre-boli); font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root button.principal { background: var(--marca, #1d3fae); color: #fff; border-color: transparent; } }

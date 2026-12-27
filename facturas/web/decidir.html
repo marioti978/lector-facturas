@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para decidir</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Para decidir</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a></p>
+</header>
+<main id="decidir" inert>
+  <div id="filtros" role="group" aria-label="Qué ver"></div>
+  <p id="vacio" class="tenue" hidden>No hay nada por decidir. Lo que llegue nuevo (facturas, extractos, propuestas del agente) saldrá aquí.</p>
+  <div class="dos">
+    <ul id="cola" aria-label="Cosas por decidir"></ul>
+    <section id="detalle" aria-live="polite"></section>
+  </div>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/decidir.js"></script>
+</body>
+</html>

@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayuda</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body class="ayuda">
+<header>
+  <h1>Ayuda de Asiento</h1>
+  <p><a href="/">Volver al programa</a></p>
+</header>
+<main id="manual">
+  <nav aria-label="Apartados de la ayuda">
+    <ol>
+      <li><a href="#empezar">Empezar</a>
+        <ul>
+          <li><a href="#ejemplo">Verlo antes con datos inventados</a></li>
+          <li><a href="#los-datos-del-año">Los datos del negocio</a></li>
+          <li><a href="#venir-de-otro">Si antes lo llevaba otro programa o una gestoría</a></li>
+          <li><a href="#que-toca">Lo que toca hacer</a></li>
+          <li><a href="#como-verlo">Verlo con más o con menos</a></li>
+          <li><a href="#palabras">Qué significa cada cosa</a></li>
+        </ul></li>
+      <li><a href="#facturas">Las facturas que llegan</a></li>
+      <li><a href="#el-banco">El banco</a></li>
+      <li><a href="#trimestre">El trimestre</a>
+        <ul>
+          <li><a href="#presentar-en-hacienda">Presentarlo en la web de Hacienda, paso a paso</a></li>
+          <li><a href="#ventas">Ventas: tiques, sin IVA y subvenciones</a></li>
+          <li><a href="#compras">Gastos y compras especiales</a></li>
+          <li><a href="#entre-años">IVA a tu favor, año nuevo y facturas atrasadas</a></li>
+          <li><a href="#corregir-lo-presentado">Corregir lo que ya se presentó</a></li>
+          <li><a href="#el-sii">El SII</a></li>
+        </ul></li>
+      <li><a href="#anual">El año</a>
+        <ul>
+          <li><a href="#bienes-de-inversion">Lo que dura años</a></li>
+          <li><a href="#con-quien">El 347, el 190 y el 180</a></li>
+          <li><a href="#la-renta">La renta</a></li>
+        </ul></li>
+      <li><a href="#emitir-facturas">Emitir facturas</a>
+        <ul>
+          <li><a href="#factura-electronica">Factura electrónica</a></li>
+          <li><a href="#cobros">Lo que te deben</a></li>
+          <li><a href="#no-me-pagan">Si un cliente no paga</a></li>
+          <li><a href="#suplidos">Provisiones de fondos y suplidos</a></li>
+          <li><a href="#presupuestar">Presupuestos, facturas que se repiten y almacén</a></li>
+        </ul></li>
+      <li><a href="#despacho">El despacho: clientes, portal y agente</a></li>
+      <li><a href="#la-contabilidad">Contabilidad y sociedades</a></li>
+      <li><a href="#los-datos">Copias, entregar y borrar</a></li>
+      <li><a href="#actualizar">Actualizar el programa</a></li>
+    </ol>
+  </nav>
+  <p class="tenue">Las imágenes son de clientes inventados. Todo lo que sale de aquí es un borrador para revisar: el programa no presenta
+    nada y no es asesoría fiscal ni contable.</p>
+
+  <section id="empezar">
+    <h2>1. Empezar</h2>
+    <p>Al abrir el programa sale su puerta. Desde ahí:</p>
+    <ul>
+      <li><b>Empezar con tu negocio</b> (en un despacho, <b>Empezar un cliente nuevo</b>): su nombre y su NIF. Todo lo suyo se guarda en una carpeta del
+        ordenador; el programa propone una con su nombre, y con «Elegir otra…» se busca o se crea en otro sitio.</li>
+      <li><b>Abiertos hace poco</b> y <b>Abrir otra carpeta</b>: lo que ya se lleva con el programa. «Elegir…» enseña las carpetas del ordenador y marca
+        las que ya son de un negocio.</li>
+      <li><b>Clientes del despacho</b>: cada uno, con su próximo plazo y lo que hay que mirar, de lo más urgente a lo menos; «Verlo» lleva a donde se
+        arregla. Si trabajáis varios, antes se elige <a href="#las-personas">quién eres</a>, y cada persona ve sus clientes.</li>
+    </ul>
+    <p>Si una carpeta no está donde estaba (tiene otro nombre, o su disco no está puesto), sigue en su lista, en rojo: con «Buscarla…» se dice dónde está
+      ahora.</p>
+    <p>En uno nuevo, lo primero son <a href="#los-datos-del-año">sus datos</a>; después, <a href="#anadir-facturas">añadir las facturas</a> que llegan. Si vuelves a abrir el programa con otro ya abierto, sale el que
+      estaba: no hay dos a la vez.</p>
+    <p>Si la lista de clientes del despacho está estropeada (cortada o mal escrita), la puerta lo dice arriba y no abre ninguna carpeta
+      hasta que se arregla: sin ella no se sabe de quién es cada carpeta ni quién puede cambiarla. El botón «Poner la lista del…» la deja
+      como quedó el último día que cambió. Si lo estropeado son los datos de un solo cliente, los demás siguen en la lista, y al abrir el
+      suyo <a href="#datos-estropeados">se recuperan de su última copia</a>.</p>
+    <img src="/ayuda/puerta.jpg" alt="La puerta del programa: los clientes del despacho con sus avisos urgentes" width="1200" height="760" loading="lazy">
+    <h3 id="ejemplo">Verlo antes con datos inventados</h3>
+    <p>En la puerta, en <b>Verlo con datos inventados</b>, hay cuatro negocios de mentira con todo puesto hasta el día de hoy: los trimestres que ya
+      vencieron, presentados; el de ahora, a medias. Sirven para ver cómo es el programa y para probar cualquier cosa sin miedo: no cuentan para nada, no
+      sale nada del ordenador y «Empezarlo de cero» deja cada uno como al principio. Mientras estás en uno, lo dice arriba del menú.</p>
+    <p>Qué probar en cada uno:</p>
+    <ul>
+      <li><b>La cafetería</b>: en «Facturas», leer las dos que acaban de llegar y resolver las que tienen dudas (un escaneo con el número mal leído, una sin
+        desglose, una repetida, una página que no es una factura). Añadir después las de su carpeta «Para probar». En «Banco», explicar los cargos que
+        quedan y añadir el extracto de los últimos días, que también está en «Para probar». En «Trimestre», ver cómo cambia lo que hay que pagar y pulsar una
+        casilla para saber de dónde sale. En «Año», la estimación de la renta.</li>
+      <li><b>La diseñadora</b>: en «Emitir», hacer una factura con retención, facturar el presupuesto aceptado, emitir la de este mes de las que se repiten y
+        ver qué clientes no han pagado, con el recordatorio para mandarles. En su «Para probar» están también sus libros y sus declaraciones, como los daría otro
+        programa: empieza un negocio nuevo con el NIF 00072001B y déjalos en «Venir de otro programa».</li>
+      <li><b>La tienda</b>: ver un programa más corto, porque en recargo de equivalencia no se presenta el IVA, y una factura en la que el proveedor se ha
+        olvidado del recargo.</li>
+      <li><b>El taller</b>: en «Contabilidad», el balance, los resultados, las cuentas anuales y el impuesto de sociedades; en «Almacén», lo que queda de cada
+        recambio, y facturar uno en «Emitir» para ver que baja.</li>
+      <li><b>El despacho</b>: los cuatro como clientes, con lo urgente de cada uno, el portal para pedirles papeles y, en la cafetería, tres propuestas del agente de IA por decidir.</li>
+    </ul>
+    <p>La carpeta de cada uno está en «Asiento», dentro de «Ejemplos», en tu carpeta personal. Cuando no los necesites, puedes borrarlas.</p>
+    <h3 id="los-datos-del-año">Los datos del negocio</h3>
+    <p>Lo primero en un cliente nuevo son sus <b>datos del año</b>, en «Trimestre» &gt; «Datos del año»: si es autónomo, sociedad o
+      comunidad de bienes (en un cliente nuevo ya sale puesto por la letra de su NIF), el epígrafe del IAE (el número que está en su alta, el modelo 036
+      o 037; si no lo sabes, escribe a qué se dedica y elígelo en la lista), el régimen de IVA (general,
+      recargo de equivalencia, módulos, sin IVA o agricultura) y el método del IRPF (estimación directa simplificada, normal o módulos;
+      en la normal no hay gastos de difícil justificación y los bienes se amortizan con la tabla del Impuesto sobre Sociedades). Con
+      ellos el programa sabe qué modelos le tocan y enseña solo lo suyo.</p>
+    <p id="cuando-empezo">Si el negocio <b>ha empezado este año</b>, escribe ahí también qué día. De los trimestres de antes no se pide ni se marca nada, y
+      no dejan nada por restar en los pagos a cuenta de la renta. Lo que se compró para el negocio antes de empezar cuenta en su primer trimestre.</p>
+    <p id="nombre-y-nif">El <b>nombre y el NIF</b> del negocio se cambian en «Inicio» &gt; «El negocio». Valen para lo que se haga desde
+      entonces, y lo mismo la dirección («Emitir» &gt; «Datos para emitir»): si vuelves a sacar una factura ya emitida, sale con los datos
+      con que se dio. Los libros y los ficheros para la sede que ya estuvieran preparados llevan el de antes: prepara otra vez el
+      trimestre. Con facturas emitidas el NIF ya no se cambia, porque va en los registros que se mandan a Hacienda: si el negocio tiene
+      otro (ahora es una sociedad, por ejemplo), es otro negocio y se empieza un cliente nuevo.</p>
+    <p>En el régimen general hay dos casos más, también en «Datos del año»:</p>
+    <ul>
+      <li><b>Prorrata</b>, para quien tiene ventas exentas que no dan derecho a deducir (fisioterapia, enseñanza, alquiler de vivienda…)
+        junto a otras con IVA. Durante el año se deduce el porcentaje provisional (el definitivo del año anterior, que sale solo si ese
+        año está en el programa) y en el 4.º trimestre se regulariza con el definitivo (casilla 44) y, si cambia más de 10 puntos, el IVA
+        de los bienes de inversión de los cuatro años anteriores (casilla 43). Con la <b>especial</b>, en «Tipo de gasto» se dice para qué
+        se usa lo de cada proveedor. Si hay ventas exentas y no se ha elegido, el programa lo avisa.</li>
+      <li><b>Criterio de caja</b>: el IVA de las ventas cuenta cuando se cobran y el de las compras cuando se pagan. En «Ingresos» sale una
+        columna «Cobro»; las facturas emitidas y las recibidas salen en «Cobros y pagos», debajo. Se escribe la fecha, o «fecha: importe» si
+        fue por partes, y si se quiere el medio detrás («10/05/2026: 500 transferencia»; también cheque, domiciliación o efectivo), que va a
+        los libros registro. Lo pagado sale del banco si no se escribe;
+        una venta sin cobro escrito se da por cobrada el día de la factura: si no lo está, escribe «sin cobrar». Las compras a un proveedor acogido (su factura lo dice) se
+        deducen al pagarlas aunque el negocio no lo esté; la que se pagó antes de tener la factura, cuando llega la factura. El cobro
+        o el pago de una factura del año anterior se puede escribir en cualquiera de los dos años: se guarda una sola vez, con su
+        factura, y los dos años cuentan lo mismo.</li>
+    </ul>
+    <p id="sin-iva">Quien <b>solo hace cosas exentas</b> (una consulta, clases, seguros…) elige «Sin IVA: todo lo que hago está exento»: no
+      presenta el 303 ni el 390, y el IVA que paga en sus compras es parte del gasto. En la <b>agricultura, la ganadería y la pesca</b>, quien
+      está en su régimen especial tampoco los presenta: en vez de IVA cobra una compensación (el 12 %, o el 10,5 % en ganado y pesca), que
+      se escribe donde iría el IVA y cuenta como ingreso. Aquí la renta del campo va en estimación directa, con el 130: los módulos del campo (el
+      131 agrario) no se hacen, y quien ha renunciado a ellos no puede estar en ese régimen del IVA.</p>
+    <p id="iva-anual">Desde 2027 se puede declarar el <b>IVA una sola vez al año</b>, en enero. Lo puede elegir un autónomo (o una comunidad de bienes
+      en la que todos son personas) que el año anterior no pasó de 85.000 € de ventas (si empezó ese año, contando lo que habría vendido en el año
+      entero); no una sociedad, ni quien paga el IVA por módulos, está en el criterio de caja o presenta un 303 cada mes. Se pide a Hacienda en el modelo 036, con la cuenta del banco: para 2027, en marzo; después, en
+      diciembre del año anterior. Aquí se elige en «Datos del año», en «Régimen de IVA». El 20 de abril, de julio y de octubre no hay que presentar nada
+      de IVA: Hacienda cobra en tu cuenta un <b>adelanto</b>, la cuarta parte de lo que salió el año anterior. El programa lo saca de los 303 que marcaste como
+      presentados; si lo que enseña la sede los cinco primeros días de esos meses es otro importe, escríbelo en «Datos del año» (por cuatro). En
+      enero se declara el año entero y se restan los tres adelantos: aquí sale la cuenta, pero no su fichero, porque Hacienda aún no ha publicado
+      ese modelo. El 130, las retenciones y lo demás siguen yendo cada trimestre, y las facturas se apuntan igual.</p>
+    <p id="pago-a-cuenta">El <b>pago a cuenta de la renta</b> (el 130) no le toca a todo el mundo: un profesional, o quien vive del campo, no lo
+      presenta si el año pasado llevó retención el 70 % o más de lo que facturó. Se dice en «Datos del año», en «Pago a cuenta de la renta
+      (130)»; si parece que no toca, el programa lo avisa, pero lo decides tú. Desde entonces no sale en los plazos ni se hace su fichero.
+      Quien paga un préstamo por su <b>vivienda habitual, comprada antes de 2013</b>, lo dice en la casilla de al lado: el 130, o el 131 de
+      módulos, baja un poco cada trimestre.</p>
+    <p id="en-modulos">En <b>módulos</b>, los datos de la actividad van en «Datos del año» &gt; «Módulos»: las unidades a 1 de enero
+      (personal, potencia, mesas, vehículos…), con las que se pagan los trimestres, y las medias del año, para el 4.º trimestre y la
+      renta; lo que no se escribe en la media vale lo de 1 de enero. Una actividad <b>de temporada</b> escribe sus días (los del año
+      anterior y los de cada trimestre de este) y sus mesas por capacidad («6x4, 2x2»), y en el transporte se escriben los vehículos,
+      que el 131 pregunta. Las <b>personas se cuentan por sus horas</b>, también para el porcentaje del 131 y para las rebajas de los negocios
+      pequeños: dos a media jornada son una. Lo que se cobra por <b>vender loterías</b> o por las máquinas de apuestas se escribe por
+      trimestres: su IVA va entero en el trimestre en que se cobra. El 131 y el 303 del simplificado salen con su fichero para la sede; el IVA
+      del año se liquida en el del 4.º trimestre.</p>
+    <p id="salir-de-modulos"><b>Hasta cuándo se puede seguir en módulos.</b> Queda fuera el año siguiente quien pasa en uno de 250.000 € de
+      ventas, de 125.000 € facturados a otros negocios, de 250.000 € de compras y gastos (sin IVA, sueldos ni bienes de inversión) o de las
+      personas o los vehículos de su actividad; de quien empieza, cuenta lo que sería en un año entero. El programa lo mira cada
+      trimestre con lo que hay apuntado, y avisa también si a ese ritmo se va a pasar: por eso conviene apuntar las ventas aunque en módulos
+      no cambien lo que se paga. Dos cosas no las sabe: si un cliente que da su NIF compra para su negocio, y lo que hacen en la misma
+      actividad tu cónyuge, tus padres, tus hijos o una comunidad de bienes vuestra, que también suma si los negocios se llevan juntos. Quien se
+      pasa está tres años en estimación directa y, en el IVA, en el régimen general. Esos importes valen hasta 2027: para estar en 2028 serán
+      150.000, 75.000 y 150.000 €, si no se alargan otra vez. En el régimen de la agricultura son 250.000 € de ventas y 250.000 € de compras.</p>
+    <p id="dejar-los-modulos"><b>Salir de módulos porque se quiere</b>, o volver después, se dice en diciembre con el modelo 036 (para 2027, hasta el 31 de
+      diciembre de 2026), o presentando en abril el 130 y el 303 del régimen general en vez del 131 y el del simplificado; obliga a tres años. Para
+      saber qué habría salido, «Año» enseña, debajo de la renta, <b>lo del año calculado de las dos maneras</b>. Hacen falta las ventas y todos los
+      gastos, también la cuota de autónomo y los sueldos, que en módulos no suelen apuntarse: lo que falte, lo dice ahí mismo. No cuenta lo que
+      cuesta llevar los libros de ingresos y gastos ni lo que cambie la cuota de autónomo.</p>
+    <p id="comunidad">Una <b>comunidad de bienes</b> (o una sociedad civil que reparte lo que gana) presenta ella el IVA, las retenciones y el
+      347, pero no el pago a cuenta de la renta: el 130 lo presenta cada uno de los que la forman, con su NIF y su parte. En «Datos del
+      año», al elegir esa forma sale <b>«Quiénes la forman»</b>: el nombre, el NIF y la parte de cada uno (un tanto por ciento o una fracción, como
+      1/3; si no se escribe ninguna, a partes iguales) y, si alguien entra, sale o cambia de parte a mitad de año, desde y hasta qué día. El
+      trimestre saca un 130 por persona, con su fichero para la sede. Lo que paga uno solo, como su cuota de autónomo, se apunta en
+      «Gastos sin factura» con su NIF y cuenta solo para esa persona; si alguien cobra por trabajar en el negocio, se apunta igual (como sueldo, con
+      su NIF y sin retención): no es un gasto, le toca antes de repartir lo demás. En enero se presenta el <b>184</b>, con lo que ha ganado la
+      comunidad y lo de cada uno: está en «Año», con su fichero, y la hoja «Partícipes» del Excel del año es lo que hay que darle a cada uno para
+      su renta. En módulos se dice cuánto le toca a cada uno del 131, pero su fichero se hace en la sede.</p>
+    <h3 id="venir-de-otro">Si antes lo llevaba otro programa o una gestoría</h3>
+    <p>En «Inicio», <b>«Trae lo que ya está hecho»</b> o, si ya hay algo presentado, «Venir de otro programa», al final (también con <kbd>Ctrl</kbd> + <kbd>K</kbd>), abre una página para
+      dejar los ficheros de quien lo llevaba. El programa dice qué es cada uno,
+      qué trae de cada trimestre y si cuadra con lo que se presentó. No guarda nada hasta que pulsas «Traerlo», y antes hace una copia. Hacen falta dos cosas:</p>
+    <ul>
+      <li><b>Lo presentado este año</b>: el 303, el 130, el 111 y el 115 de cada trimestre. Vale el PDF que da Hacienda al presentar, no una foto ni un
+        escaneo. Si no los tienes, están en la sede de Hacienda, en «Consulta de declaraciones presentadas», con certificado o Cl@ve: se elige el modelo y el
+        año, y de cada declaración se puede ver el PDF o descargar su fichero (.txt), que vale igual. <b>En módulos</b> hace falta el fichero: el 131 y el 303
+        del régimen simplificado no se leen del PDF. Con ellos, esos trimestres quedan como presentados y los siguientes restan lo que ya se pagó y el IVA
+        que quedó a compensar. Los de antes del mismo año, también, aunque no dejes los suyos: lo dice antes de traerlos.</li>
+      <li><b>Los libros registro, en Excel</b>: el del IVA y el del IRPF, en el formato de Hacienda, que lo sacan todos los programas. Deja los dos, en el orden que
+        quieras: el del IRPF dice de qué es cada gasto, lo que se retiene y las nóminas, y el del IVA, por qué algo no lleva IVA. Una sociedad solo tiene el del IVA.
+        <b>Si lo llevabas en una hoja de cálculo</b>, también vale (Excel o CSV), con cada factura en su fila y una columna con su título para la fecha, el número, el NIF, el nombre, la base, el
+        IVA y lo retenido. <a href="#mi-excel">Cómo se lee</a>.</li>
+    </ul>
+    <p id="mi-excel"><b>Tu propio Excel</b>. El IVA y la retención pueden ir en euros, en tanto por ciento o de las dos maneras. Si una factura lleva varios tipos, una fila por tipo o una
+      columna para cada uno («Base 21 %», «IVA 21 %»…). De lo vendido cada día no hace falta el número. Se leen todas las hojas con esos títulos: puede haber una de ventas y otra de compras,
+      o una para cada trimestre o cada mes. Si los ingresos y los gastos van juntos, una columna tiene que decir cuál es cada uno («Ingreso» o «Gasto»). Si hay una de estado, lo anulado, los
+      borradores y los presupuestos no entran. De los gastos sin factura se reconoce lo corriente por lo que pone («Cuota de autónomos», «Nómina», «Seguro del local»…). Una compra con IVA
+      necesita su número de factura y el NIF de quien la hace: sin ellos no entra, y se dice cuál es. Antes de traerlo, mira en
+      «Lo que traen» el IVA y lo retenido de cada trimestre: ahí se ve si algo no se ha entendido. También dice qué hojas, columnas o filas no se han leído.</p>
+    <p id="de-contasimple"><b>Si lo llevabas en Contasimple</b>: entra en «Ventas» (o «Compras») &gt; «Exportar», elige arriba a la derecha el año entero y saca las dos cosas, una vez por
+      cada año (también los años en que compraste lo que aún amortizas, que solo sale en el suyo): «Exportación de libros de registro», en Excel, y «Exportación avanzada», marcando las facturas emitidas, las recibidas, los bienes de inversión, el listado de
+      gastos, «Incluir el detalle de las facturas» e «Incluir el detalle de los pagos/cobros». Avisa cuando está y se descarga desde sus notificaciones. Con una de las dos basta;
+      la avanzada dice además qué parte de cada compra se cuenta. Los libros en su «formato antiguo» también se leen, pero no dicen de qué es cada gasto. En su plan gratuito no salen los libros, y la avanzada solo llega a los últimos doce meses: si vas a dejarlo,
+      sácalo antes. Lo presentado no lo guarda: hacen falta los justificantes de Hacienda. Déjalo todo en «Venir de otro programa».</p>
+    <p>Si en «Datos del año» no hay nada escrito, propone cómo es el negocio con lo que ve en los ficheros (autónomo o sociedad, régimen de IVA, método del
+      IRPF): <b>compruébalo antes de traerlo</b>, que de ello depende lo que se hace con el IVA de las compras.</p>
+    <p>De los libros salen las ventas, los gastos sin factura, las compras, el tipo de gasto de cada proveedor, los bienes que se están amortizando y la
+      actividad. Las compras entran aprobadas, con lo que dice el libro. Sus PDF se pueden dejar en la carpeta después: cada uno se pone con la suya, y ninguna
+      entra dos veces. Los clientes de esas ventas salen ya en «Emitir», y sus facturas <a href="#rectificar-de-otro">se rectifican desde aquí</a>.</p>
+    <p id="traer-otra-vez"><b>El mismo libro, otra vez</b>, con los meses nuevos o ya corregido: entra lo que falta, lo que estaba se queda como está y, si el libro dice otra cosa, se dice de
+      cuál. Para que valga lo del libro, marca «Cambiar lo que ya hay por lo de estos libros»: cambia las ventas y los gastos sin factura de esos trimestres (lo que no está en el libro se quita, y
+      se dice qué), y las compras que vinieron de otro libro y no has revisado tú. Un fichero que se llama como otro que ya habías dejado va en su lugar, si es de lo mismo. Si no ha salido como querías, <b>«Deshacerlo»</b>, al acabar, lo deja
+      todo como estaba.</p>
+    <p>Al acabar dice lo que queda por hacer, también lo que no se ha podido leer, con su fecha y su importe. Lo que se presentó con el otro programa sale con sus cifras en «Inicio», en su
+      trimestre y en «Tesorería»; de lo que no tiene justificante, se dice. Si no consigues los libros, con lo presentado basta para seguir, pero al 390, al 347 y a la renta les faltarán esos
+      meses. Y si de un trimestre ya presentado llega después una factura que no estaba en el libro, se pregunta si iba en él: hasta que lo digas,
+      <a href="#otro-año">no se deduce otra vez</a>.</p>
+    <h3 id="que-toca">Lo que toca hacer: «Inicio» y «Para decidir»</h3>
+    <p>«Inicio» dice lo que toca presentar en los próximos dos meses y medio, con lo que saldría hoy, y lo que queda por mirar en cada
+      pantalla. Si el último día de un plazo cae en sábado, domingo o fiesta nacional, sale el siguiente día hábil (las fiestas de tu
+      comunidad y de tu municipio no se miran: compruébalas en el calendario de Hacienda).</p>
+    <p id="ultimo-dia">El <b>111 y el 115 del 4.º trimestre</b> vencen el 20 de enero, y no el 30 como el 303 y el 130: por eso salen aparte.
+      Si en un trimestre no has pagado nada con retención, no se presentan; si has pagado un sueldo del que no se retiene nada, el 111 sí, a cero.
+      Si algo sale a pagar, se dice también hasta qué día hay que presentarlo para <b>domiciliar</b> el pago, que son tres días hábiles antes;
+      después se paga de otra forma. Desde mediados de abril sale la <b>renta</b> de un autónomo, con la estimación de «Año» si allí está escrita
+      la comunidad donde vive.</p>
+    <p>Un trimestre se marca como presentado en «Trimestre»; lo que tiene su propia marca (el 111 y el 115 del 4.º trimestre, el 390, el 190, el 180, el
+      184 y el 347, el 349 de un mes, el 369, la renta, y el 202 y el 200 de una sociedad), aquí mismo, con «Marcar como presentado» (en «Paso a paso», «Ya lo presenté»). Lo que ya
+      venció y no está marcado sale el primero, aquí, en «Para decidir» y en los pasos de «Paso a paso», hasta que lo marcas, también si de esos meses no hay
+      nada apuntado: quien sigue de alta presenta igual. Si has <b>cerrado el negocio</b>, escribe su último día en «Datos del año» y de después no se te pide
+      más que la renta y los resúmenes de ese año y, a veces, el IVA del 4.º trimestre: si te quedaba algo a tu favor (es ahí donde se pide que te lo devuelvan) o si en él va una cuenta de todo el año
+      (en módulos, con una sola declaración al año o con prorrata). Di también en «Año» qué ha sido de lo que compraste para durar: después de ese trimestre ya no se amortiza, y si te lo
+      quedas lleva IVA. Una marca puesta por
+      error se quita debajo de los plazos («cosas marcadas como presentadas»), y la de un resumen del año, también en «Año», junto a su fichero; en «Paso a paso», con «Deshacer»
+      o, más tarde, en «Ver todo lo demás».
+      Marcar no presenta nada ni cambia ninguna cuenta. El 347 deja de salir cuando acaba el año si nadie pasa de 3.005,06 €: entonces no se
+      presenta.</p>
+    <p id="plazos-al-calendario">El programa solo recuerda los plazos mientras está abierto. Con <b>«Llevarlos a tu calendario»</b> se descarga un fichero con los
+      del próximo año, cada uno con un aviso una semana antes y otro la víspera. Al abrirlo, el ordenador ofrece añadirlos a su calendario; en Google
+      Calendar se importa desde la configuración, en «Importar», y al móvil le llegan solos si usa ese calendario. Lleva qué se presenta y qué
+      día, sin importes ni tu NIF. Comprueba que avisa: algunos calendarios ponen su propio aviso en lugar del que trae el fichero. Descárgalo otra vez
+      cada trimestre, porque lo que te toca presentar puede cambiar.</p>
+    <img src="/ayuda/inicio.jpg" alt="Inicio: plazos con lo que saldría y lo que queda por mirar" width="1200" height="760" loading="lazy">
+    <p id="para-decidir">«Para decidir» junta en una sola cola todo lo que espera a una persona: facturas por revisar, cargos y entradas del
+      banco sin explicar, propuestas del agente, avisos del trimestre que toca presentar y plazos, de lo más grave («Antes de presentar»)
+      a lo menos («Para saber»); lo vencido y lo que vence en tres días o menos va delante de todo. A la derecha, la cosa elegida con lo que se propone en violeta (del agente, de la segunda lectura de la
+      factura o del emparejamiento del banco), por qué, y los botones para aceptarlo, rechazarlo o apartarlo. <kbd>A</kbd> acepta,
+      <kbd>X</kbd> aparta y <kbd>Alt</kbd> + <kbd>↓</kbd> / <kbd>↑</kbd> pasa a la siguiente o a la anterior. Un plazo con su propia
+      marca («Marcar como presentado») no se marca con la <kbd>A</kbd>: hay que pulsar su botón. Lo que no se decide aquí lleva un enlace al sitio donde se arregla. Nada se decide
+      solo.</p>
+    <p id="buscar"><kbd>Ctrl</kbd> + <kbd>K</kbd> (en Mac, <kbd>⌘</kbd> + <kbd>K</kbd>), o «Buscar o ir a…» arriba a la derecha, en cualquier
+      pantalla: escribe parte de un proveedor o de un cliente, un número de factura (también emitida, o de un presupuesto), un NIF o un importe («1100», «1.100» o «1.100,00») para llegar a esa
+      factura o a lo que espera en «Para decidir», o el nombre de una pantalla para ir a ella. También un modelo («347», «retenciones») o un
+      apartado («renta», «bienes de inversión»), de los que tiene tu negocio; y, en un despacho, el nombre de otro cliente para pasar a él. En «Inicio», cada cifra de un modelo lleva a su casilla, abierta
+      para ver de dónde sale.</p>
+    <h3 id="como-verlo">Verlo con más o con menos</h3>
+    <p id="nivel">«Cómo lo quieres ver», al pie del menú: «Paso a paso» y «Sencillo» enseñan menos secciones y las llaman sin jerga
+      («Gastos y facturas», «Impuestos del trimestre»); «Completo», todo lo de tu negocio; «Profesional», además lo de un despacho. Las
+      cuentas y los avisos son los mismos en los cuatro, y nada se pierde: una sección donde haya algo esperándote sale siempre, y con
+      <kbd>Ctrl</kbd> + <kbd>K</kbd> se llega a todas. Lo que elijas va contigo (con tu usuario, si el despacho los tiene), no con cada
+      cliente. La primera vez, si no es un despacho, el programa hace dos preguntas al abrirse y propone uno. En los dos primeros, los
+      modelos, los avisos más corrientes y los datos del negocio se dicen con palabras de todos los días, con el número del modelo al lado.</p>
+    <p id="tamano">«Tamaño», también al pie del menú (y arriba, al abrir el programa y en esta ayuda), agranda o achica todo a la vez: letra, casillas
+      y botones. Sin elegir ninguno va según la pantalla: en un monitor grande, todo sale mayor. Vale para todas las
+      pantallas y todos los clientes que abras en ese navegador, y se puede cambiar con <kbd>Ctrl</kbd> + <kbd>K</kbd> escribiendo
+      «tamaño». A su lado, «Aspecto» lo pone todo claro u oscuro; sin elegir, como tengas el ordenador.</p>
+    <p id="teclado">Con el teclado, el primer <kbd>Tab</kbd> de cada pantalla es «Ir al contenido», para no pasar por todo el menú. En una casilla,
+      <kbd>Intro</kbd> va a la siguiente. En «Facturas», <kbd>Ctrl</kbd> + <kbd>Intro</kbd> aprueba, y <kbd>Alt</kbd> + <kbd>↓</kbd> o <kbd>↑</kbd> pasa
+      a la siguiente o a la anterior, igual que en «Para decidir»; allí, estando en la lista o en lo que se decide, <kbd>A</kbd> acepta y
+      <kbd>X</kbd> aparta. Dos pulsaciones muy seguidas cuentan como una: un doble clic no decide dos cosas ni confirma nada. Con un tema de
+      contraste alto de Windows, los colores son los que tú tengas puestos.</p>
+    <p id="paso-a-paso">En «Paso a paso», «Inicio» dice lo próximo que hay que pagar a Hacienda, con su fecha, y lo que falta por hacer en
+      orden: lo que impide presentar va primero y nunca se pliega. En «Impuestos del trimestre» las partes van numeradas y con
+      «Siguiente»; lo cobrado se puede escribir con el IVA incluido en «Cobrado, con IVA» (el programa saca la base, y la cuota si no
+      cuadra al céntimo); las columnas y los datos que casi nadie usa no salen mientras estén vacíos («Más columnas», «Ver todos los
+      datos»), y cada modelo se cuenta con una frase, con sus casillas detrás de «Ver las cuentas». En «Gastos y facturas», «Banco» y
+      «Hacer una factura» hay una nota arriba que dice qué hacer, y lo que casi nunca hace falta (recargo y retención de una factura,
+      presupuestos, facturas que se repiten, ventas a otros países) queda detrás de un botón, salvo que ya tenga algo escrito. En
+      «Impuestos del año», los apartados dicen para qué sirve cada resumen y si se paga algo, y la estimación de la renta queda detrás
+      de «Ver también una estimación de tu renta». «Dinero que entra y sale» (la tesorería) habla de lo que entra, lo que gasta el
+      negocio y lo que sacas para ti. «Contabilidad» y «Almacén» no salen en el menú de estos dos niveles, pero se llega con Ctrl + K, y
+      una nota arriba dice para qué sirven y si te hacen falta.</p>
+    <p>La primera vez que abres una pantalla sin haber elegido, el programa te hace dos preguntas y propone cómo verlo; «Dejarlo como
+      está» lo deja con todo a la vista. Y si en «Paso a paso» abres a menudo lo que queda guardado, te propone pasar a «Sencillo»: lo
+      decides tú, y si dices que no, no vuelve a preguntar.</p>
+    <h3 id="palabras">Qué significa cada cosa</h3>
+    <p>En «Paso a paso» y «Sencillo», estas palabras salen subrayadas con puntos en las cuentas: al tocarlas dicen qué son y cómo las
+      llama Hacienda en su web, que es donde se copian.</p>
+    <dl id="glosario">
+      <dt>Base</dt><dd>El precio sin IVA. En la web de Hacienda lo verás como «base imponible».</dd>
+      <dt>IVA cobrado</dt><dd>El IVA que has cargado a tus clientes en tus facturas. Hacienda lo llama «IVA devengado» o «cuota devengada».</dd>
+      <dt>Se deduce</dt><dd>El IVA que pagaste en tus compras y gastos y que puedes restar del que cobraste. Hacienda lo llama «IVA deducible» o «cuota soportada».</dd>
+      <dt>Compensar</dt><dd>Cuando un trimestre sale a tu favor, lo normal es que no te lo devuelvan: se guarda y se resta en los siguientes. Hacienda lo llama «cuotas a compensar». Solo al acabar el año puedes pedir que te devuelvan lo que quede, escribiendo tu cuenta en los datos del negocio.</dd>
+      <dt>Se compensa</dt><dd>Lo que te salió a favor en trimestres anteriores y se resta ahora de lo que toca pagar.</dd>
+      <dt>Difícil justificación</dt><dd>Un porcentaje que Hacienda deja restar sin facturas, por los gastos pequeños que no se pueden demostrar.</dd>
+      <dt>Pago a cuenta</dt><dd>Un adelanto de tu renta: lo que pagas ahora se descuenta cuando haces la declaración de la renta. Hacienda lo llama «pago fraccionado».</dd>
+      <dt>Retenciones</dt><dd>Lo que descuentas al pagar a un trabajador, a un profesional o al dueño del local, y que ingresas tú en Hacienda en su nombre.</dd>
+      <dt>Perceptores</dt><dd>Las personas a las que has pagado descontándoles una retención.</dd>
+      <dt>Arrendadores</dt><dd>Los dueños de los locales que alquilas.</dd>
+      <dt>Liquidación</dt><dd>La cuenta final de un impuesto: lo que sale a pagar o a tu favor.</dd>
+      <dt>Exentas</dt><dd>Ventas que por ley no llevan IVA (por ejemplo, clases o servicios médicos).</dd>
+    </dl>
+  </section>
+
+  <section id="facturas">
+    <h2>2. Las facturas que llegan</h2>
+    <p id="anadir-facturas"><b>Añadirlas.</b> En «Facturas», con «Añadir facturas» o arrastrándolas encima de la página, una o muchas a la vez (también una
+      carpeta entera). Valen los PDF, las fotos y las facturas electrónicas. Se quedan en la carpeta del negocio, y si una ya estaba, lo dice y no la repite. También
+      se pueden dejar en esa carpeta a mano, mandarlas desde el móvil o que las suba el cliente desde su portal. Si ya las tienes ordenadas en carpetas de dentro (por años
+      o por meses), se dice cuántas hay y, si quieres, se leen donde están.</p>
+    <p id="leer"><b>Leerlas.</b> Las <b>electrónicas</b> (Facturae, UBL, CII, Factur-X) entran solas y sin leer nada: traen los datos dentro. Las demás se leen
+      desde el aviso que sale arriba en «Facturas» cuando hay alguna sin leer. Hay tres maneras, y ninguna te deja con un dato que el programa no vea claro
+      sin decírtelo:</p>
+    <ul>
+      <li><b>Sin instalar nada.</b> Se lee lo que dice el texto del PDF: al momento, sin coste y sin que nada salga del ordenador. La primera factura de
+        cada proveedor la miras siempre tú; desde entonces, las suyas que se leen enteras y cuadran pasan solas. Lo que no está claro queda en blanco,
+        para escribirlo. Si no hay otra cosa con que leer, es lo que se hace solo al añadirlas.</li>
+      <li><b>En tu ordenador, con Ollama.</b> Lee más formatos y mucho mejor las fotos, tampoco cuesta nada y tampoco sale nada de él, pero hay que
+        instalarlo y tarda: segundos por factura con una tarjeta gráfica, y bastante más sin ella.</li>
+      <li><b>Con Claude.</b> Sale si el programa se abrió con la clave de su API. Las facturas salen de tu ordenador y cuesta dinero: no lee nada hasta que
+        escribes cuánto se puede gastar como mucho, y se para al llegar.</li>
+    </ul>
+    <p>Con Ollama o con Claude, los PDF que se entienden bien sin ellos no se les mandan: ni se espera ni se paga por ellos. Se lea como se lea, se comprueba lo
+      mismo antes de que una pase sola, y las fotos y los escaneos leídos una sola vez los miras siempre tú. Mientras se leen puedes seguir con las demás. Las
+      que no se pudieron leer quedan en «Por revisar» con ese motivo: «Volver a leer las que no se pudieron leer» las deja otra vez sin leer para
+      intentarlo de nuevo, sin tocar lo que ya hayas aprobado o apartado. Desde la terminal: <code>python -m facturas leer &lt;carpeta&gt;</code> con
+      <code>--sin-modelo</code>, <code>--local</code> o <code>--tope &lt;dólares&gt;</code>. Si otra ventana o esa orden ya está leyendo la carpeta, lo dice y no
+      las lee dos veces.</p>
+    <p id="leer-fotos"><b>Las fotos y los escaneos.</b> No llevan el texto dentro: hay que sacarlo de la imagen. Para eso hace falta <b>Tesseract</b>, un
+      programa gratuito (en Windows, el instalador de <code>github.com/UB-Mannheim/tesseract/wiki</code>, marcando el idioma español; en Mac,
+      <code>brew install tesseract tesseract-lang</code>; en Linux, el paquete <code>tesseract-ocr-spa</code>). Una vez instalado, cierra y vuelve a abrir el
+      programa, y «Volver a leer» las que se quedaron en blanco. Una foto recta, con luz y sin arrugas se lee mucho mejor. Con Ollama se leen mejor
+      todavía, porque mira la imagen además del texto.</p>
+    <div id="ollama">
+      <p><b>Lo que hace falta para leerlas con Ollama.</b> Es un programa gratuito de otra casa que funciona sin
+        Internet una vez instalado. Se prepara una sola vez:</p>
+      <ol>
+        <li>Descarga Ollama de <code>ollama.com/download</code> e instálalo como cualquier otro programa.</li>
+        <li>Déjalo abierto. En Windows y en Mac se queda abierto solo (verás su icono junto al reloj); en Linux, si no arranca solo,
+          se abre con <code>ollama serve</code>.</li>
+        <li>Vuelve a «Facturas» con alguna sin leer. Saldrá «Descargarlo»: baja lo que sabe leer facturas (el
+          «modelo»). Ocupa varios gigas y tarda según tu conexión; si se corta, se vuelve a pulsar y sigue por donde iba.</li>
+        <li>Al acabar sale «Leerlos en este ordenador». Las que ya se leyeron sin él y siguen por mirar se pueden volver a leer con él.</li>
+      </ol>
+      <p>Quien tenga otros modelos en Ollama puede elegir con cuál se lee, en la misma barra (fuera de «Paso a paso» y «Sencillo»); los que no ven imágenes dejan todas
+        las fotos para mirarlas.</p>
+    </div>
+    <p id="desde-el-movil"><b>Desde el móvil.</b> En «Facturas», «Desde el móvil» (y en el «Inicio» de «Paso a paso») abre un acceso en tu red: sale
+      un código QR, lo abres con la cámara del móvil (que tiene que estar en la misma wifi que el ordenador) y te lleva a una página para
+      hacer la foto de cada factura. Una factura de varias hojas se manda con «Factura de varias hojas»: una foto por hoja, y llegan
+      juntas en un solo PDF. Las fotos se reducen en el móvil antes de mandarlas y llegan a la carpeta como si las hubieras dejado a mano
+      (luego se leen desde «Facturas», como las demás). También vale para un extracto del banco, que se añade después en «Banco». El acceso lo abres y lo cierras tú, y se cierra solo a la media hora sin usarse o al cerrar el
+      programa. No sale a Internet, y lo que se manda va cifrado con una clave de un solo uso que va dentro del código QR: quien
+      escuche tu wifi no ve las fotos ni puede mandar nada. (No es el candado de una web con HTTPS: no protege de alguien que, dentro de
+      tu red, pudiera cambiar la página por el camino.) En Windows, la primera vez el cortafuegos pregunta si dejas que el programa (sale como «Python») use la
+      red: permítelo en las redes privadas. Si el código no abre nada en el móvil, es que el cortafuegos no deja entrar, o que el ordenador tiene varias redes
+      (por ejemplo, una VPN).</p>
+    <p id="varias-facturas"><b>Varias facturas en un mismo PDF.</b> De cada fichero se lee una factura. Si pasas un montón de papeles por el escáner o
+      un proveedor te manda las del mes juntas, el programa lo nota casi siempre: no la deja pasar sola y dice «Parece que lleva 3
+      facturas y solo se ha leído una: sepáralas». Con «Ver las páginas y separarlas» salen todas las páginas, con las que parece que
+      empiezan una factura: toca una página si no acierta (o «Cada página es una factura») y pulsa «Separar». Quedan en la misma carpeta,
+      cada una en su fichero («escáner (1 de 8).pdf»…), para leerlas con el botón de siempre; el original no se borra: se aparta. Un escaneo
+      de tres páginas o más se queda siempre en «Por revisar». En uno de dos páginas puede no notarlo: si ves que son dos facturas, el
+      botón «Lleva más de una factura…» está debajo de sus datos.</p>
+    <p>En «Facturas», cada una va a una pestaña:</p>
+    <ul>
+      <li><b>«Por revisar»</b>: lo que tiene que mirar una persona, con el motivo al lado de la casilla. Puede ser que las cuentas no salgan;
+        que lo leído no esté en la factura, o esté pero sea de otra cosa (la fecha del vencimiento, el número del albarán o el del
+        cliente, los de la factura que corrige un abono, el NIF del transportista); que el NIF sea de un proveedor que ya conoces y el nombre de otra empresa, o al revés (al lado
+        sale el de siempre, para ponerlo de un clic); que la factura diga algo que falta en los datos (una retención, un total mayor); o que haya
+        que pensarlo (una posible repetida, a nombre de otro, un abono con el total en positivo, un IVA que no es de aquí). Se compara con
+        el papel, se corrige lo que haga falta y se aprueba (<kbd>Ctrl</kbd> + <kbd>Intro</kbd>). «No es una factura» la aparta. El aviso
+        dice cuál ha sido, y en él se puede «Deshacer».</li>
+      <li><b>«Pasan solas»</b>: las que no dan ningún motivo. Las cuentas salen y cada dato está escrito en la factura donde toca, o es como los que
+        ya aprobaste de ese proveedor. Cuentan ya en el trimestre; puedes abrirlas y corregirlas cuando quieras.</li>
+      <li><b>«Aprobadas»</b> y <b>«Apartadas»</b>: lo ya decidido; se puede volver atrás.</li>
+    </ul>
+    <p>Solo lo que aprueba una persona enseña a la ficha del proveedor: así las siguientes pasan solas.</p>
+    <img src="/ayuda/facturas.jpg" alt="Facturas por revisar: la lista, la factura y sus datos para comparar" width="1200" height="760" loading="lazy">
+  </section>
+
+  <section id="el-banco">
+    <h2>3. El banco</h2>
+    <p>«Añadir extracto del banco» con el fichero que se descarga de la web del banco (Excel, CSV, Norma 43 o XML, el «camt.053»; también
+      los de N26, Revolut, Wise, Qonto y PayPal). No se envía a ningún sitio.
+      Los cargos se emparejan con las facturas: pasa solo lo que coincide en importe y nombra al proveedor o la factura; lo demás queda
+      «Por mirar», con una propuesta. Lo que decides sirve para los cargos parecidos, y se puede «Deshacer» en el propio aviso. «Facturas
+      sin pago» y «Entradas por mirar» dicen lo que falta por el otro lado. Un extracto que llega del móvil, o que manda el cliente de un despacho por su portal, sale arriba:
+      «Añadirlo», o «No hace falta».</p>
+    <p>De lo que <b>no lleva factura</b> se propone qué es por lo que pone el banco: la cuota de autónomo, las nóminas, una comisión… Un pago
+      a Hacienda se reconoce además por su importe («303 del 3T») y <b>no es un gasto</b> del negocio; si ese trimestre no consta como
+      presentado, ahí mismo está el enlace para marcarlo. Un traspaso entre dos cuentas del negocio, o un recibo que el banco devolvió, se
+      anula solo con su otro movimiento. Y si el cargo es de alguien que tiene facturas aquí, se pregunta siempre, aunque otro recibo suyo
+      fuera personal: puede que falte la factura.</p>
+    <p>Un pago que no llega para todas las facturas que marcas se reparte de la más antigua a la más nueva, y lo que falta sigue en «Facturas
+      sin pago». Si fue un descuento, «Darlas por pagadas enteras».</p>
+    <p>Se pueden elegir varios a la vez (los doce meses de un año), y los de un mismo banco se pueden pisar: lo que ya estaba no entra dos
+      veces, aunque ahora venga con la fecha valor. Con <b>varias cuentas</b>, el saldo es la suma de todas. Si un extracto no dice de qué cuenta es, el programa lo mira por los
+      saldos y por los días que se repiten; cuando ni así se sabe, lo pregunta («Es la misma cuenta», «Es otra cuenta») antes de añadir
+      nada. De un Excel con varias hojas de movimientos (un mes en cada una) se leen todas, y se dice cuáles.</p>
+    <p>Cada fichero se comprueba con <b>sus propios saldos</b>: si no dice qué importes salen y cuáles entran, se sabe por lo que deja cada
+      uno. Si los importes no casan con ellos, no se añade nada y se dice dónde: suele ser
+      que está filtrado o le han quitado filas (descárgalo entero), o que el banco escribe las columnas de una manera que el programa no
+      entiende (prueba con Norma 43).</p>
+    <p>Si <b>faltan días</b> entre un extracto y el siguiente, el saldo no sigue: «Banco» e «Inicio» dicen entre qué dos fechas y de cuánto
+      dinero se trata. Descarga esos días y añádelos.</p>
+    <p>De los bancos que cobran una <b>comisión</b> en su propia columna, la comisión entra como otro cargo («Comisión del banco»): así el
+      pago de una factura sigue siendo de lo que dice la factura. Lo que está pendiente o se anuló no se añade (cuando se haga, vendrá en el
+      extracto siguiente), y lo que va en otra moneda, tampoco: aquí las cuentas van en euros. Al añadirlo se dice cuánto ha quedado fuera.</p>
+    <p>Lo que entra también se mira: el dinero que cobra una factura hecha con el programa queda unido a ella si coincide el importe y el
+      banco nombra al cliente o el número de la factura. Si no está claro («¿Es el cobro de…?»), lo dices tú: «Es esta», «Buscar la factura
+      que cobra» (también si paga varias de una vez o solo una parte) o «No es esa». Lo que queda por cobrar se ve en
+      <a href="#cobros">«Emitir»</a>. Lo que un cliente te adelanta para sus gastos, y lo que pagas por él, son
+      <a href="#suplidos">provisiones y suplidos</a>.</p>
+    <img src="/ayuda/banco.jpg" alt="El banco: cargos por mirar con su propuesta" width="1200" height="760" loading="lazy">
+    <h3 id="cuanto-habra">Cuánto dinero habrá: «Tesorería»</h3>
+    <p>Cuánto habrá en el banco al acabar este mes y los tres siguientes, para que un impuesto no te pille sin saldo. Parte del último
+      saldo del extracto (o del que escribas tú, si es más reciente), suma lo que suele entrar cada mes y quita lo que suele salir, según
+      los últimos meses enteros del banco, y resta los impuestos en su día: los del trimestre, las retenciones, la renta de un autónomo o
+      los de una sociedad, con lo que ya se sabe de cada uno. Lo que pasa de una cuenta del negocio a otra no cuenta, y si hay trimestres
+      vencidos que no se ven pagados, dice cuánto no ha restado. Es una estimación, y cada cifra dice de dónde sale. Con «Reserva que
+      quieres tener siempre», avisa del mes en que el saldo baja de ahí.</p>
+  </section>
+
+  <section id="trimestre">
+    <h2>4. El trimestre</h2>
+    <p>A la izquierda, lo que se escribe a mano: «Ingresos» (una línea por factura o, de la caja, una por día), «Gastos sin factura»
+      (nóminas, cuotas), «Tipo de gasto», de cada proveedor, y «Datos del año». Las facturas emitidas desde el programa
+      entran solas. Las columnas de los ingresos que casi nadie usa salen con «Más columnas» o, si ya las has usado, solas.</p>
+    <p>Los ingresos y los gastos se pueden <b>pegar de Excel</b>: copia las filas y pégalas en la primera casilla. Si copias también los
+      títulos («Fecha», «Nº factura», «Base», «IVA», «Total»…), cada columna va a la suya aunque vengan en otro orden, la fila de los
+      totales no entra y, si la hoja solo trae el total, el programa saca la base. Con una base por tipo («Base 10 %», «Base 21 %») sale
+      una línea por cada uno. Al acabar dice lo que no ha entendido o no ha usado; y si una factura queda escrita dos veces, avisa.</p>
+    <p>A la derecha (en una pantalla estrecha, debajo), los avisos y los borradores (303 o 309, 130 o 131, 111, 115, 349 y 369 y, en el 4.º, lo principal del 390), con cada casilla. Los avisos dicen su gravedad con
+      palabras: <b>Antes de presentar</b> impide presentarlo; <b>Revisa</b> hay que mirarlo; <b>Para saber</b> es información. El enlace del
+      final lleva a la parte, al dato o a la factura donde se arregla.</p>
+    <p>«Preparar los Excel» saca los libros registro en el formato de Hacienda, el resumen y los ficheros para importar en la sede (en
+      la carpeta <code>trimestres</code> del cliente). Lo hecho se queda debajo del botón: cada modelo con lo que sale y su fichero, lo que falte,
+      «Abrir la carpeta» y qué hacer después. Si luego cambian las cuentas, dice <b>«Ya no coincide»</b>: hay que volver a prepararlo. Cuando el trimestre está presentado, «Ya lo he presentado»: lo que llegue después
+      va al siguiente y, si algo cambia, se avisa y se dice <a href="#corregir-lo-presentado">cómo corregirlo</a>. Si hay otros de antes sin marcar, lo pregunta: se marcan con él (si es que
+      aún no tenías el negocio, escribe en «Datos del año» qué día empezó y no se marcan). En el 4.º, el 111 y
+      el 115 se presentan antes que lo demás y llevan cada uno su botón: si luego entra una factura de diciembre con retención, se avisa de que ya no va en lo presentado. También lo lleva el
+      <b>390</b>, el resumen del IVA del año, que vence con el 303 y cuyo fichero sale con los demás.</p>
+    <img src="/ayuda/trimestre.jpg" alt="El trimestre: ingresos escritos a mano, avisos y el borrador del 303" width="1200" height="760" loading="lazy">
+    <h3 id="presentar-en-hacienda">Presentarlo en la web de Hacienda, paso a paso</h3>
+    <p>El programa hace las cuentas y los ficheros; presentarlos es cosa tuya, en la web de Hacienda (su «sede electrónica»). Cada modelo se presenta por separado, y los pasos son casi iguales en
+      todos. Lo de aquí está comprobado con la ayuda de esa web en diciembre de 2026: si algún botón ha cambiado de nombre, busca el que diga lo mismo.</p>
+    <ol>
+      <li><b>Prepara los ficheros</b> con «Preparar los Excel». Debajo del botón sale lo que ha hecho: cada modelo, lo que tiene que salir en él y cómo se llama su fichero (el del 303 del 4.º
+        trimestre de 2026, <code>2026_4T_303.txt</code>). Si dice que falta algo, arréglalo antes. «Abrir la carpeta» te enseña dónde están.</li>
+      <li><b>Ten con qué identificarte</b>: un certificado digital, el DNI electrónico o Cl@ve. Para <a href="https://sede.agenciatributaria.gob.es/Sede/clave.html" target="_blank" rel="noopener">registrarte en Cl@ve</a> basta el móvil: se hace una vez, desde su
+        aplicación, por vídeo. Cl@ve es solo para personas: una sociedad o una comunidad de bienes necesita su certificado, o que lo presente alguien autorizado. Para el 369 con su fichero, la ayuda de Hacienda pide certificado o DNI electrónico.</li>
+      <li><b>Entra en el modelo</b>: el <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G414.shtml" target="_blank" rel="noopener">303</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G601.shtml" target="_blank" rel="noopener">130</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G602.shtml" target="_blank" rel="noopener">131</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GH01.shtml" target="_blank" rel="noopener">111</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GH02.shtml" target="_blank" rel="noopener">115</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G412.shtml" target="_blank" rel="noopener">390</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/GI28.shtml" target="_blank" rel="noopener">349</a>, <a href="https://sede.agenciatributaria.gob.es/Sede/iva/modelo-309-iva-declaracion-liquidacion-periodica.html" target="_blank" rel="noopener">309</a> o <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientoini/G420.shtml" target="_blank" rel="noopener">369</a>. En su página, elige «Presentación» con el año del trimestre, identifícate y pon tu NIF, tu nombre, el año y el
+        trimestre.</li>
+      <li><b>Importa el fichero</b>, y no tendrás que copiar ninguna cifra. El botón se llama <b>«Importar»</b>. En el 303, el 130, el 115, el 309 y el 349 está en la ventana del principio (en el
+        303 sale antes otra con los datos que Hacienda tiene de ti: «Continuar con la presentación del modelo 303»). En el 111 se elige primero «Presentador Empresa», y «Importar» está al pie
+        del formulario; en el 131, arriba. Al 390 se entra por «Presentación (con fichero)», y allí se pulsa «Leer declaración»; al 369, por «Todas las gestiones», «Presentación del modelo 369 por fichero», y se pulsa
+        «Importar DR».</li>
+      <li><b>Comprueba que sale lo mismo.</b> El resultado tiene que ser el que pone en el programa: en el 303 es la casilla 71; en el 130, la 19; en el 131, la 13; en el 111, la 30; en el
+        115, la 05, y en el 309, la 24. Si no es igual, no lo presentes: mira antes qué ha cambiado. «Validar declaración» dice si algo está mal: un error no deja presentarlo (corrígelo en el
+        programa y prepara otra vez los ficheros); un aviso, sí.</li>
+      <li><b>Di cómo lo pagas</b>, si sale a pagar:
+        <ul>
+          <li><b>Domiciliación</b>: escribes tu cuenta (IBAN) y lo cobran el último día del plazo. Solo se puede hasta unos días antes de que acabe: «Inicio» dice hasta cuál.</li>
+          <li><b>A ingresar</b>: lo pagas en ese momento, con «Realizar pago (NRC)»: con cargo en tu cuenta, con tarjeta o con Bizum. Te dan un número de 22 letras y cifras, el NRC, que va en
+            su casilla. También lo da tu banco, en la oficina o en su web.</li>
+          <li><b>Reconocimiento de deuda</b>, si ahora no puedes pagarlo: se presenta igual, y al acabar pides pagarlo más tarde o a plazos, en «Tramitar deuda».</li>
+        </ul>
+        Aunque no salga nada a pagar, se presenta igual. Si el IVA sale a tu favor, el fichero ya dice si se guarda para más adelante o se pide que te lo devuelvan.</li>
+      <li><b>Envíalo</b>: «Firmar y enviar», marca «Conforme» y otra vez «Firmar y enviar» (en el 390, «Presentar declaración»).</li>
+      <li><b>Guarda el justificante</b>: un PDF con la copia de lo presentado y su número, que hace falta si un día hay que corregirlo. Si lo pierdes, se vuelve a sacar en la página
+        del modelo, en «Todas las gestiones», «Consulta de declaraciones presentadas».</li>
+      <li><b>Vuelve al programa y márcalo</b>, con «Ya lo he presentado» (en el 4.º trimestre, «Ya he presentado todo el trimestre»).</li>
+    </ol>
+    <p>Los resúmenes del año (el 347, el 190 y el 180) se presentan de una manera parecida, y con ellos no se paga nada: en la página del modelo, con «Presentación mediante fichero» («Leer
+      fichero», «Validar» y, después, «Presentar registros correctos» y «Firmar y enviar»: validarlo no es presentarlo) o con «Importar» en su formulario. <a href="#anual">Acuérdate de cuál usas</a>.</p>
+    <h3 id="ventas">Ventas: tiques, sin IVA y subvenciones</h3>
+    <p id="ventas-del-dia">Los <b>tiques de un día</b> se pueden apuntar juntos: una línea por cada tipo de IVA, con el número del primero en «Número»
+      y el del último en «Hasta el número». Pero una línea por día, no una por semana o por mes: en los libros que Hacienda puede pedir, las
+      ventas sin el nombre del cliente se resumen por días (art. 63.4 del Reglamento del IVA).</p>
+    <p id="ventas-con-recargo">A un comerciante que está en <b>recargo de equivalencia</b> se le cobra, además del IVA, el recargo (el 5,2 %, el 1,4 % o el 0,5 %): se escribe
+      en la columna «Recargo», que sale con «Más columnas», y va en el 303 con lo demás. En «Emitir» lo pone el programa.</p>
+    <p id="ventas-sin-iva">Una venta <b>sin IVA</b> lleva un 0 en «IVA %», y en <b>«Por qué no lleva IVA, o resta»</b> se dice la causa: está exenta, es
+      mercancía a una empresa de otro país de la UE, un servicio a un cliente de otro país, una exportación, o el IVA lo declara el cliente
+      (inversión del sujeto pasivo). De eso depende en qué casilla va y si entra en el 349; si no se dice nada, el programa entiende que
+      está exenta. Ahí se dice también si lo cobrado no es una venta, sino una <b>subvención</b> o una <b>indemnización</b>: cuenta en la renta,
+      pero no en el IVA. De una subvención para comprar algo que dura años se escribe en cada trimestre la parte que toca, al ritmo en
+      que se amortiza lo comprado. Lo vendido a particulares de otros países de la UE con el IVA de su país (la <b>ventanilla única</b>) se escribe sin ese IVA y con su
+      motivo: va en su casilla del 303, pero el 369 lo tienes que rellenar tú en la web de Hacienda, porque el programa no sabe de qué país es cada venta. El de lo que
+      se emite aquí sí lo hace.</p>
+    <p>Una <b>rectificativa</b> de una venta a la UE (349) o de la ventanilla única (369) de un periodo ya declarado no se resta de lo de
+      ahora: va aparte, como rectificación de aquel periodo, en el mismo fichero para la sede (en el 349, con lo que se declaró
+      entonces y lo que queda; en el 369, con la diferencia de IVA). El abono de un proveedor de la UE, también, si nombra la factura
+      que corrige y está en la carpeta. Si no se sabe qué rectifica, se avisa y ese fichero no se hace.</p>
+    <p id="nif-de-la-ue">Si el <b>NIF de un cliente o un proveedor de la UE</b> estaba mal, corrígelo en su factura o en su línea, aunque su trimestre
+      ya esté presentado: el siguiente 349 lo rectifica solo, con lo del número malo a cero y lo del bueno entero. Lo mismo si cambia el importe o si
+      eran servicios y no mercancía. Una operación que se quedó fuera no se arregla así: se avisa, y el 349 que falta se prepara en
+      <a href="#corregir-lo-presentado">«Corregir lo presentado»</a> de aquel trimestre. Funciona con lo que se marcó como presentado desde la versión 0.3.</p>
+    <h3 id="compras">Gastos y compras especiales</h3>
+    <p id="tipos-de-gasto">En <b>«Tipo de gasto»</b> se elige una vez qué es lo de cada proveedor, y de ahí salen su casilla de la renta y su cuenta. Si por el nombre o por
+      lo que se le retiene parece claro (la luz, un seguro, la gestoría, el alquiler), se propone debajo: con «Ponerlo» queda puesto.
+      Si algo cuenta solo en parte (el teléfono, el coche), ahí se dice cuánto: del IVA, en «IVA %», y del gasto, en «Gasto %». El IVA que no se deduce de un
+      gasto que sí cuenta es también gasto, y se suma solo.
+      En «Gastos sin factura», para lo que casi siempre se olvida: la <b>mutualidad</b> de quien no paga autónomos; la <b>regularización</b> de la
+      cuota de autónomo, tanto si la pagas como si te la devuelven (se escribe a mano con «…que te devuelven», y resta); la <b>comunidad de
+      propietarios</b>; tus <b>comidas</b> por el trabajo (con un tope por día: en España, 26,67 €, o 53,34 € si duermes fuera; y pagadas con
+      tarjeta); y lo de los <b>clientes que no han pagado</b>, desde los seis meses de su vencimiento.</p>
+    <p id="tiques">Un <b>tique sin tu NIF</b> (el del súper, el del taxi) es un gasto como los demás, pero su IVA no se puede restar (art. 97 de la Ley del
+      IVA). El programa se da cuenta y te lo enseña con esa casilla ya marcada: al aprobarlo, todo lo pagado cuenta como gasto y nada se resta del IVA. Lo mismo el que no
+      lleva el IVA aparte. Para restarlo, pide una factura con tu nombre y tu NIF.</p>
+    <p id="iva-que-declaras-tu">Hay compras en las que <b>el IVA lo declaras tú</b> y no quien vende: lo que compras a una empresa de otro país de la UE,
+      un servicio de fuera (publicidad, un programa…) o lo que lleva la mención «inversión del sujeto pasivo» (obras, chatarra, móviles…). La
+      factura llega sin IVA y el programa lo suma y lo resta en el 303, al 21 %. Si es otro tipo, o si en realidad está exenta, se cambia en
+      «Tipo de gasto», en «El IVA lo declaras tú»; de un proveedor de fuera de la UE, ahí mismo se dice su país. La mercancía que viene de
+      fuera de la UE es otra cosa: su IVA se paga en la aduana.</p>
+    <p id="modelo-309">Quien no presenta el 303 (recargo de equivalencia, todo exento o el régimen de la agricultura) paga ese IVA con el
+      <b>modelo 309</b>, solo por los trimestres en que compra algo así y en el mismo plazo que lo demás. Sale el primero en «Trimestre», con
+      su fichero para la sede. No se resta nada: es una parte más de lo que ha costado la compra. En recargo, lo que es para revender lleva
+      además el recargo. Si en el trimestre hay bienes de la UE y también servicios o trabajos, salen dos declaraciones, porque el impreso
+      solo deja marcar una de las dos cosas. Si la factura llega cuando su trimestre ya está presentado, no pasa al siguiente: se declara en el
+      suyo, en <a href="#corregir-lo-presentado">«Corregir lo presentado»</a>.</p>
+    <p id="aduana">La <b>mercancía que viene de fuera de la UE</b> (o de Canarias) paga el IVA en la aduana, y se deduce con el documento de la importación,
+      el <b>DUA</b> (en los paquetes de poco valor, la declaración H7). Lo tiene quien la trajo, la agencia de transporte o el agente de aduanas:
+      si no te lo manda, pídeselo. En la carpeta se dejan todos los papeles de esa compra:</p>
+    <ul>
+      <li>La <b>factura de quien te la vendió</b>, que llega sin IVA: es lo que te ha costado. En «Tipo de gasto» se dice de qué país es.</li>
+      <li>El <b>DUA</b>: de él salen el IVA que se deduce (casillas 32 a 35 del 303) y los aranceles, que son gasto. Se queda siempre en «Por
+        revisar», para que lo compares con el papel. Su número son 18 letras y cifras, como 26ES00280110012345.</li>
+      <li>La <b>factura de la agencia</b>, con su trabajo. Lo que pagó por ti en la aduana lo cobra ahí, en un renglón sin IVA; el programa busca
+        de qué DUA es y lo quita, para que no cuente dos veces.</li>
+    </ul>
+    <p>Con la factura de la agencia sola no se puede deducir ese IVA: si falta el DUA, el trimestre avisa. Si lo que traes es una máquina para el negocio,
+      pon «Bien de inversión» en quien la vende y en su DUA (con «Una factura es distinta de las demás»): sus aranceles se amortizan con ella.</p>
+    <p id="compras-al-campo">A un <b>agricultor, ganadero o pescador</b> en su régimen especial no se le paga IVA, sino la compensación (el 12 % en lo que da el
+      campo o el monte y el 10,5 % en el ganado y la pesca), y se deduce igual, en su propia casilla. No te hace factura: <b>el recibo se lo
+      haces tú</b>, y sin él no se puede deducir nada.</p>
+    <ul>
+      <li>En «Emitir» &gt; «Recibos de compra a agricultores y ganaderos»: quién te vende, con su NIF y su domicilio, qué, dónde y qué
+        día se entregó y el precio sin la compensación. El programa pone la compensación, la retención y el número.</li>
+      <li>Imprime <b>dos ejemplares</b> y que los firme: tú guardas el original y la copia es suya. No es una factura: no lleva QR ni va a
+        VERI*FACTU.</li>
+      <li>La compra <b>entra sola</b> en «Facturas», ya aprobada. Si luego escaneas el recibo firmado, guárdalo fuera de la carpeta: dentro, saldría como una
+        factura repetida.</li>
+      <li>A una persona o a una comunidad de bienes se le <b>retiene el 2 %</b> (el 1 % si engorda cerdos o cría aves; a un pescador, nada) de todo lo que le pagas, también
+        de la compensación, y se ingresa con el 111. A una sociedad o a una cooperativa no se le retiene.</li>
+      <li>Si te equivocas, <b>anúlalo</b> y haz otro. Si ya has presentado su trimestre, o te devuelven algo, pulsa «Rectificar» y escribe en
+        negativo lo que sobra.</li>
+    </ul>
+    <p>Si el recibo ya lo has hecho por otro lado, déjalo en la carpeta con las demás facturas: el que no dice que es esa compensación se queda en «Por revisar».
+      Quien está en ese mismo régimen, o solo hace operaciones exentas, compra sin compensación, y aquí no se le ofrece.</p>
+    <h3 id="entre-años">IVA a tu favor, año nuevo y facturas atrasadas</h3>
+    <p>Cuando el IVA sale a tu favor queda <b>a compensar</b>: se resta en los trimestres siguientes. Al acabar el año se puede pedir
+      que Hacienda lo <b>devuelva</b>: se escribe la cuenta (IBAN) en «Datos del año» y el último 303 del año (el del 4.º trimestre, o
+      el de diciembre con el SII) sale «a devolver», con todo lo que hubiera quedado de los trimestres anteriores, porque la devolución
+      es siempre del saldo entero; el 390 y el fichero para la sede lo llevan igual. Sin la cuenta, todo pasa al año siguiente.</p>
+    <p id="año-nuevo">Un <b>año nuevo</b> empieza con los datos del negocio del anterior: la actividad, los regímenes, el tipo de gasto de cada
+      proveedor y los datos de la renta que no cambian de un año a otro. El primer trimestre lo dice, para que mires si algo ya no es
+      igual. El IVA a compensar, el beneficio del año anterior y, en una sociedad, su cifra de negocios salen de lo que se presentó: se
+      ven en gris en «Datos del año», y si no es así se escribe lo que sea. Los importes de cada año y la cuenta de la devolución no
+      pasan; las unidades de módulos, con el botón «Poner las del año anterior».</p>
+    <p id="otro-año">Una factura que llega con <b>su año ya presentado</b> (una de diciembre que entra en febrero) cuenta como gasto en la
+      renta de su año, y su IVA se deduce en el primer trimestre sin presentar, hasta cuatro años después. Sale en «Facturas que
+      llegaron tarde», debajo de los gastos sin factura; si ya la habías declarado en otro sitio, dilo ahí. En módulos, su IVA se resta en el último trimestre del año en que llega. Si aquel año o aquel trimestre se presentó con
+      otro programa, hay que decir si la factura iba en lo presentado: mientras no se diga, su IVA no se deduce. La compra en la que
+      el IVA lo declaras tú (a otro país de la UE, por ejemplo) no va ahí: es del 303 de su trimestre, que se corrige en <a href="#corregir-lo-presentado">«Corregir lo presentado»</a>.
+      Un cambio de régimen o de prorrata entre los dos años no se arregla solo: se avisa hasta que dices ahí que ya está visto.</p>
+    <h3 id="corregir-lo-presentado">Corregir lo que ya se presentó</h3>
+    <p>Si después de presentar un trimestre cambia algo suyo (faltaba una venta, una retención estaba mal, una factura no era de ese
+      trimestre), sus cuentas dejan de salir como se presentaron. Arriba, en «Trimestre», aparece entonces <b>«Corregir lo presentado»</b>: qué se
+      presentó, qué sale ahora, qué casillas cambian y cómo se arregla. Si lo que está mal es el cambio, deja el dato como estaba y el
+      apartado desaparece. Una factura de un gasto que llega tarde no obliga a corregir nada: va sola al trimestre siguiente (menos la compra cuyo IVA
+      declaras tú, si ya se presentó el año entero).</p>
+    <ul>
+      <li><b>El 303</b> se corrige siempre igual, salga a pagar más o menos: otro 303 del mismo periodo, marcado como <b>autoliquidación rectificativa</b>.
+        Lleva otra vez todo, y al final descuenta lo que ya se presentó.</li>
+      <li><b>El 130, el 131, el 111, el 115 y el 309</b>, si sale a pagar más, con otro marcado como <b>complementaria</b>: se paga solo la diferencia.</li>
+      <li>Si sale a pagar <b>menos</b>, el 130 y el 131 no se tocan: lo que sobró se descuenta en el trimestre siguiente o en la renta. En el 111, el 115 y el 309
+        se le <b>pide a Hacienda</b> que lo rectifique y devuelva la diferencia, con un escrito que el programa deja casi hecho.</li>
+      <li>Si alguno <b>no se presentó</b> y hacía falta, se presenta ahora, fuera de plazo, como uno normal.</li>
+      <li>Si a un <b>349</b> le faltaba algo (llega tarde la factura de un proveedor de otro país de la UE), con otro del mismo periodo, solo con eso. Con él no se paga nada.</li>
+    </ul>
+    <p>Paso a paso:</p>
+    <ol>
+      <li>Empieza por el trimestre más antiguo y sigue el orden que dice el programa: lo que cambia en uno puede cambiar lo que llega a los siguientes.</li>
+      <li>Escribe el <b>número de justificante</b> de lo que presentaste. Son 13 cifras, las tres primeras las del modelo, y está en el PDF que da la sede
+        al presentar. Si ya la habías corregido antes, el de la última. Si la declaración pedía una devolución, di también si ya ha llegado: la cuenta es otra. Y si el 303 estaba domiciliado, sale a
+        pagar menos y el banco aún no lo ha cobrado, márcalo: se cobrará lo nuevo o, desde 2027, no se cobrará nada y lo nuevo se paga al presentarlo.</li>
+      <li>«Preparar el fichero» lo deja en la carpeta <code>trimestres</code>. En la sede, entra en el modelo, el año y el trimestre que corriges e
+        impórtalo, como los demás. Comprueba que sale lo mismo que aquí antes de presentarlo.</li>
+      <li>Cuando esté presentado, <b>«Ya la he presentado»</b>. Desde entonces lo que cuenta como presentado es lo nuevo, y en la contabilidad y en el banco se
+        espera también ese pago. Si te equivocas al marcarlo, «Deshacer».</li>
+    </ol>
+    <p>Lo que sale a pagar fuera de plazo lleva un <b>recargo</b>, que Hacienda manda después: un 1 % y otro 1 % más por cada mes completo de retraso, y el 15 %, con
+      intereses, desde el año; un 25 % menos si se paga en su plazo. Es menos que una sanción, pero solo si lo presentas antes de que te lo pidan. El programa
+      dice cuánto sería. Si cuando presentaste ya habías cambiado el dato en la sede y aquí lo escribiste después, no hay nada que corregir: <b>«Lo
+      que se presentó ya llevaba este cambio»</b>.</p>
+    <p>No quites la marca de presentado para volver a ponerla: con ella se va lo que se presentó de verdad, y ya no se sabría qué corregir. Si vas a hacerlo con algo por corregir, el
+      programa lo pregunta antes, también con la del 390, el 347, la renta y lo demás que lleva la suya.</p>
+    <p>Lo presentado con otro programa se corrige en ese programa: aquí no están las cuentas con que se hizo. Y lo que se presenta una vez al
+      año (el 390, el 190, el 347…) se <a href="#corregir-lo-anual">cambia después</a>, en «Año».</p>
+    <h3 id="el-sii">El SII</h3>
+    <p>Quien lleva el <b>SII</b> (en «Datos del año», desde qué mes y por qué) manda sus facturas a la AEAT desde la pantalla <b>SII</b>,
+      con el certificado desbloqueado en «Emitir»: allí se ve lo que falta por mandar, con su plazo (cuatro días hábiles; en las recibidas,
+      desde que la factura entró en el programa), y lo que respondió la AEAT. No presenta el 390 ni el 347: el resumen del año va en su
+      último 303. Quien empieza con el año a medias manda también las facturas de antes, de ese mismo año: tiene hasta el 31 de diciembre.</p>
+    <p>Si lo lleva porque quiere («Por opción»), el 303 sigue siendo el de cada trimestre. Si está obligado o en la devolución mensual, hay
+      un 303 por mes: salen los tres del trimestre, cada uno con su «Ya he presentado el de…». Lo que entró en un mes presentado se queda
+      en él: una compra que llega después se deduce en el primer mes sin presentar, y una venta de un mes ya presentado se queda en su mes,
+      con el aviso de que ese 303 ha cambiado.</p>
+  </section>
+
+  <section id="anual">
+    <h2>5. El año</h2>
+    <p>Arriba están sus apartados, para ir a cada uno. Los <b>bienes de inversión</b> (lo que dura más de un año) y su amortización, que entra sola en cada trimestre; el <b>347</b> con
+      quien pasa de 3.005,06 €, con la provincia propuesta; el <b>390</b>, el <b>190</b> y el <b>180</b>. «Preparar el Excel del año y el
+      fichero del 390» saca también el 390 para importarlo en el formulario de la sede (si hay 390 que presentar: en recargo de
+      equivalencia, en módulos, con el SII o si solo se alquilan inmuebles no lo hay, y el resumen del año va en el último 303); los
+      ficheros del 347, el 190 y el 180 (y el del 184, en una <a href="#comunidad">comunidad de bienes</a>) tienen su botón, y se presentan en
+      la sede, en «Presentación mediante fichero» o importándolos en el formulario de cada modelo. Acuérdate de cuál usas: si luego hay que
+      cambiar algo, es por el mismo sitio. Cuando estén presentados, márcalo en «Inicio».</p>
+    <img src="/ayuda/anual.jpg" alt="El año: bienes y amortización, el 347 y el borrador del 390" width="1200" height="760" loading="lazy">
+    <p id="quien-declara">En <b>«Quién declara»</b> se escribe el nombre como lo tiene Hacienda: en una persona, sus apellidos y su nombre, cada cosa en su
+      casilla (los del DNI, no los del negocio). Lo llevan todos los ficheros para la sede, y sin él no salen los del trimestre: «Para decidir» lo recuerda antes
+      de que toque presentarlos. En una sociedad o en una comunidad de bienes, además, quién la representa, que lo piden el 390 y el 184.
+      Con prorrata, también el CNAE de la actividad (cuatro cifras de la CNAE-2025): sin él la sede no admite el 390.</p>
+    <h3 id="corregir-lo-anual">Cambiar lo que se presenta una vez al año</h3>
+    <p>Al marcar como presentado el 390, el 190, el 180, el 184, el 347 o la renta el programa guarda lo que decían. Si
+      después sale algo distinto, arriba, en «Año», aparece <b>«Corregir lo presentado»</b>, con qué cambia y lo que hay que hacer. Con esto no
+      se paga nada (con la renta, sí), pero conviene hacerlo antes de que Hacienda lo pida: así no hay sanción por haberlo presentado mal, y la que puede haber por
+      cambiarlo fuera de plazo se queda en la mitad (art. 198.2 de la Ley General Tributaria).</p>
+    <ul>
+      <li>Si lo presentaste <b>en el formulario</b> de la web de Hacienda, se cambia allí: «Cargar la declaración presentada», se añaden, cambian o
+        quitan sus líneas y se vuelve a enviar. No hace falta ningún fichero.</li>
+      <li>Si lo presentaste <b>con un fichero</b>, se manda otro entero que lo sustituye. «Preparar el fichero» lo hace, con el número del que sustituye. En la
+        sede, primero se lee ese fichero para ver que no da errores, después se da de baja el anterior («Consultas y bajas de declaraciones», su
+        número, «Baja de declaración por sustitución») y al final se presenta el nuevo.</li>
+      <li><b>El 390</b> se cambia con otro 390 entero, marcado como declaración sustitutiva y con el número del anterior. Va después de corregir los
+        303, porque tiene que sumar lo mismo; y el 190 y el 180, después de los 111 y los 115.</li>
+      <li><b>La renta</b> se modifica en la web de Hacienda, partiendo de la que se presentó. De ella se guarda lo principal: lo que ganó el negocio, las retenciones, los pagos a cuenta
+        y el resultado según la estimación de aquí.</li>
+    </ul>
+    <p>Lo que no es un importe (un domicilio, la fecha en que nació un empleado) no lo avisa el programa, pero se cambia igual, en «Cambiar otra cosa de lo ya
+      presentado». Cuando esté hecho, dilo con su botón: desde entonces lo que cuenta como presentado es lo de ahora. Si te equivocas, «Deshacer».</p>
+    <h3 id="bienes-de-inversion">Lo que dura años: comprarlo, amortizarlo y venderlo</h3>
+    <p>Cada bien se amortiza con un solo porcentaje desde que empieza a usarse. Si ya venía amortizándose de otra manera (con otro
+      programa, con otro porcentaje o con la otra tabla), pulsa <b>«Ya venía amortizado en parte»</b> y escribe lo que llevaba amortizado
+      y hasta qué día: desde el siguiente se sigue con el porcentaje de ahora, sin pasar del valor. Antes de cambiar el «% al año» de un
+      bien con años ya declarados, escribe ahí lo que llevaba; si no, lo de antes se recalcula con el nuevo. Un bien de menos de
+      3.005,06 € se amortiza igual, pero para el IVA es una compra corriente (art. 108 de la Ley del IVA): va con las demás en el 303.</p>
+    <p id="baja-de-un-bien">Cuando un bien se vende, se tira o deja de usarse, <b>«Dar de baja un bien»</b>: el día, por qué y, si se ha vendido, el
+      número de la factura con la que lo vendes. Desde el día siguiente no se amortiza. La <b>venta</b> se hace como otra cualquiera, con su
+      IVA, en «Emitir» o en «Ingresos»; al decir aquí su número, deja de contar como ingreso del negocio: lo que se gana o se pierde va en
+      la renta aparte (en una sociedad, al resultado del año), y no en el 130. Si se compró hace menos de cinco años (diez, un local), el
+      IVA que se dedujo entonces se regulariza en el 4.º trimestre. De un robo o una rotura, guarda la denuncia o el parte.</p>
+    <p id="libro-de-bienes">El <b>libro de bienes de inversión</b> va dentro de los Excel de los libros registro, en su propia pestaña. Para que diga
+      de quién es cada bien y con qué factura se compró, la factura tiene que estar en la carpeta; de un vehículo se escribe la matrícula y de
+      un local la referencia catastral, debajo de su clase.</p>
+    <h3 id="con-quien">El 347, el 190 y el 180</h3>
+    <p id="el-347">En el <b>347</b> salen quienes suman más de 3.005,06 € en el año, por trimestres y con el IVA, restando los abonos y el IVA que se haya
+      recuperado de lo que no pagan. No salen quienes ya van en el 180, el 190 o el 349, ni las exportaciones. Lo que tiene inversión del
+      sujeto pasivo y lo del criterio de caja va en una línea aparte, y también lo cobrado <b>en efectivo</b> de un mismo cliente si pasa
+      de 6.000 €: por eso conviene decir en «Emitidas» que un cobro fue en efectivo.</p>
+    <p id="perceptores">Para el <b>190</b> y el <b>180</b> Hacienda pide de cada persona datos que no están en las facturas ni en los
+      sueldos. Se escriben en su ficha, debajo de la lista, una sola vez: el año siguiente empieza con ellos. De un <b>empleado</b>, los
+      que puso en su modelo 145 (la hoja con su situación familiar que se firma al empezar) y la Seguridad Social que se le ha descontado,
+      que está en el resumen anual de sus nóminas; si pasó de un contrato temporal a uno indefinido, cuenta el indefinido. De un
+      <b>profesional</b>, sus apellidos y su nombre, y su provincia; la clave sale de lo que se le retiene (15, 7, 2 o 1 %) y se puede
+      cambiar. De quien <b>alquila el local</b>, la dirección y la referencia catastral, que está en el recibo del IBI. Si te
+      alquila <b>varios locales</b>, dilo en su ficha: Hacienda los quiere uno a uno, cada uno con su dirección y con lo que has pagado por él. Escribe lo
+      pagado por el segundo y los siguientes, y el primero se queda con el resto. Lo que aún falta sale marcado. No lleva el sueldo en especie, las
+      dietas y rentas exentas ni los atrasos de otros años: eso se completa en la sede.</p>
+    <h3 id="la-renta">La renta</h3>
+    <p>Al final de «Año» está la <b>renta</b> (modelo 100) de un autónomo: el apartado de su actividad con las casillas del modelo, para pasarlas a
+      Renta WEB (en módulos, con las unidades medias del año), las retenciones de los clientes y lo pagado con los 130. Con la comunidad
+      donde vive, el año de nacimiento y los hijos y padres que viven con él o ella, una <b>estimación</b> de la cuota con las escalas
+      estatal y de la comunidad. Calcula también los planes de pensiones, los donativos, la deducción por
+      maternidad (con la fecha de nacimiento de los menores de 3 años), la de familia numerosa y la tributación conjunta. Lo que el
+      programa no lleva (sueldos, rentas del ahorro…) se escribe ya calculado. Es una estimación para hablar con el cliente: la renta
+      se hace en Renta WEB.</p>
+    <p>Se presenta hasta el 30 de junio (el 25, si se domicilia), y hasta entonces sale en «Inicio» y se cuenta en «Tesorería». Si sale a pagar
+      y se va a pagar <b>en dos veces</b>, se dice al final de esos datos: el 60 % cuenta en junio y el resto el 5 de noviembre.</p>
+    <p>Las <b>deducciones autonómicas</b> que se pueden calcular con los datos escritos (nacimientos, familia numerosa,
+      discapacidad, alquiler, guardería, gastos educativos, donativos a la comunidad) salen solas, cada una con su enlace al manual de la
+      AEAT; si alguna no toca (por una incompatibilidad, por ejemplo), «Quitar». Las demás de la comunidad salen en una lista para
+      mirarlas y, si tocan, escribirlas ya calculadas en «Otras deducciones».</p>
+  </section>
+
+  <section id="emitir-facturas">
+    <h2>6. Emitir facturas</h2>
+    <p>Completas, simplificadas (tiques) y rectificativas, con su numeración por serie y año, su registro VERI*FACTU y el PDF con el QR. Los números empiezan en el 00001 de cada año; si en
+      «Ingresos» ya tienes facturas de otro programa con esa misma forma (F2026-00012), la primera de aquí sigue a la última, y te lo dice antes de hacerla.
+      Antes de la primera hace falta la dirección del negocio. A quien ya le has hecho una factura no hace falta volver a escribirlo: al
+      elegir su nombre o poner su NIF, lo demás sale como en la última, también el IVA. En una completa a una empresa o un
+      profesional de España se puede poner la retención de IRPF que practica (15 %, o 7 % los tres primeros años): sale en la factura con lo
+      que queda por pagar, y entra en el 130. «Ventanilla única» es para las ventas a particulares de otros países de la UE con el IVA
+      de su país (ventas a distancia o servicios): cada línea con un tipo de ese país; su IVA va al modelo 369 del trimestre, que sale en
+      «Trimestre» con su fichero para la sede. El 369 se presenta y se paga hasta el último día del mes siguiente al trimestre, aunque sea
+      fiesta, y también cuando no ha habido ventas, mientras no te des de baja en la ventanilla. Mientras el <b>entorno</b> sea «Pruebas de la AEAT», lo emitido no vale
+      como factura, pero cuenta en tus impuestos, y en una carpeta que ha emitido en pruebas ya no se hacen las de verdad: para probar, copia la carpeta
+      entera y abre la copia. En producción, cada factura sale a la AEAT en el momento: hay que desbloquear el <a href="#certificado">certificado del
+      negocio</a>, y la contraseña solo se usa para abrirlo.</p>
+    <p>El botón de emitir dice a quién y cuánto. Si algo no pega (una factura sin IVA a un cliente de aquí como si fuera de otro país, con IVA a una empresa de
+      la UE, un total de cero o negativo, una rectificativa que devuelve más de lo que se facturó o que cobra de más), lo dice y hay que pulsarlo otra vez. Al emitirla, arriba queda el enlace a su PDF y
+      «Hacer otra igual», que también está en la lista. Si tus precios son con el IVA, marca <b>«Los precios llevan el IVA incluido»</b>: el total es justo lo que
+      escribes. En la lista se busca por cliente, número o importe, y con Ctrl + K, desde cualquier pantalla.</p>
+    <img src="/ayuda/emitir.jpg" alt="Emitir: nueva factura, datos para emitir y envío a la AEAT" width="1200" height="760" loading="lazy">
+    <p id="certificado">El <b>certificado</b> es el mismo con el que se entra en la web de Hacienda: el de la FNMT o el de la sociedad, en un fichero que acaba en
+      .p12 o .pfx y tiene su contraseña. Si lo instalaste en el navegador o en Windows y ya no tienes el fichero, sácalo de ahí: en Firefox, en
+      «Ajustes», busca «certificados», y en «Ver certificados» &gt; «Sus certificados» pulsa «Hacer copia»; en Windows, abre «Administrar certificados de
+      usuario» y, en «Personal», botón derecho &gt; «Todas las tareas» &gt; «Exportar», y di que sí a exportar la clave privada. Guárdalo en una carpeta tuya y escribe
+      dónde está en «Datos para emitir» (en Windows, con el botón derecho &gt; «Copiar como ruta de acceso»). El programa no lo copia ni guarda la
+      contraseña.</p>
+    <p id="emitir-sin-iva">Una línea <b>sin IVA</b> pide la causa. Si es porque <b>el IVA lo declara el cliente</b> (la obra de un edificio para otra
+      empresa, chatarra, móviles…), la factura lo dice («Inversión del sujeto pasivo») y lleva su propia serie, que empieza por «I»: lo pide
+      el Reglamento de facturación. Solo vale en una factura completa a una empresa o un profesional con NIF español. Un servicio a una
+      empresa de otro país de la UE va como «Servicio a un cliente de otro país», con la misma mención en su factura; la mercancía, como «Mercancía a una
+      empresa de otro país de la UE». A un particular de la UE se le cobra, en general, el IVA de aquí: marca que es un particular y pon su documento.</p>
+    <p id="roi">Para facturar sin IVA a una <b>empresa de otro país de la UE</b>, las dos tenéis que tener número de IVA de la Unión. El tuyo te lo da Hacienda al entrar en el
+      <b>registro de operadores intracomunitarios</b> (ROI), que se pide con el modelo 036 antes de la primera factura: es tu NIF con ES delante, y así sale en ellas. El del
+      cliente se comprueba en VIES, en la web de la Comisión Europea. Todas van en el modelo 349, que prepara el programa.</p>
+    <p id="anular-o-rectificar">Lo emitido no se puede cambiar ni borrar: se anula o se rectifica, y cada cosa deja su registro. <b>Rectifica</b> la que está mal y ya le
+      has dado al cliente: se propone devolverla entera, o lo que quede si ya tiene otra rectificativa, y se deja solo lo que cambia. <b>Anula</b> solo la que
+      no debió hacerse: su PDF lo dice. Una factura con una rectificativa
+      se anula después de anular la rectificativa. Si te has equivocado de cliente, o en su NIF o su domicilio, y aún no se la has dado, anúlala y haz la buena con «Otra
+      igual»; si ya la tiene, rectifícala entera y haz otra. Si no cabe en una hoja, el PDF sigue en otra. Con el criterio de caja en «Datos del
+      año», la factura lo dice («Régimen especial del criterio de caja»). La declaración responsable de la versión del programa está
+      enlazada en la misma pantalla.</p>
+    <p id="rectificar-de-otro">Una factura que hiciste <b>con otro programa</b> también se rectifica aquí: en «Emitidas», «Rectificar una factura hecha con otro programa…». Si está entre
+      las ventas de «Trimestre» (las que trajiste o escribiste a mano, de los últimos cuatro años), al elegir su número salen el cliente y lo que le queda por devolver;
+      si no, escribe su número, el día en que se hizo y el cliente. El día es el que pone en ella: tiene que ser el mismo.</p>
+    <h3 id="factura-electronica">Factura electrónica: Facturae y la solución de la AEAT</h3>
+    <p>Una factura completa se puede sacar también en <b>Facturae</b> (botón «Facturae» de la lista), el formato que piden las
+      Administraciones en FACe: se escriben los tres códigos DIR3 que da la Administración (oficina contable, órgano gestor y unidad
+      tramitadora; se recuerdan para el siguiente) y se firma con el certificado del negocio, el mismo de VERI*FACTU, escribiendo su
+      contraseña. «Sin firmar» la deja para firmarla con otro programa, como AutoFirma. La dirección del negocio y la del cliente tienen
+      que llevar el código postal y la población. Para otra empresa, los códigos DIR3 se dejan en blanco. Los de cada Administración salen en el
+      buscador de relaciones de FACe, buscando por su nombre: sin ellos, FACe no la admite.</p>
+    <p>Entre empresas, la factura electrónica será obligatoria (desde el 6 de octubre de 2027 con más de 8 millones de facturación;
+      desde el 6 de octubre de 2028, todas). «UBL» descarga la factura en el formato de la <b>solución pública de la AEAT</b> (SPFE) y
+      «SPFE», con el certificado desbloqueado, la valida, la envía y comunica si se ha cobrado o ha resultado impagada (o la anula si no
+      debió emitirse). De momento solo con el entorno de pruebas de la AEAT: no ha publicado aún el de producción. Van las facturas
+      completas a clientes de España; lo no sujeto a IVA, en una factura aparte.</p>
+    <p>Las que te mandan tus proveedores por la SPFE están en <b>«Recibidas por la SPFE»</b>: con el certificado desbloqueado en
+      «Emitir», «Consultar la SPFE» busca las expedidas a tu nombre en unas fechas (la AEAT deja una consulta por hora) y «Descargar las
+      nuevas» las trae a «Facturas», donde se revisan como cualquier factura electrónica. Cuando la pagues, «Pagada» lo comunica con la
+      fecha del pago y la del vencimiento del plazo (por defecto, 30 días desde la factura); si no la aceptas, «Rechazar», con su motivo.
+      Comunicarlo es obligatorio para quien recibe la factura.</p>
+    <h3 id="cobros">Lo que te deben</h3>
+    <p>En «Emitidas», la columna <b>Cobro</b> dice de cada factura completa si está cobrada, si falta una parte o si no consta. Los tiques no
+      se siguen: se cobran en el momento. Lo que entra en el banco se apunta solo al añadir el extracto; lo que no pasa por él (en
+      efectivo, en otra cuenta) se apunta pulsando en su «Cobro», con el día y el importe. Si una rectificativa baja una factura ya
+      cobrada, dice lo que hay que devolver.</p>
+    <p>En «Datos para emitir» puedes decir <b>a cuántos días te pagan</b> y en qué <b>cuenta</b>: desde entonces sale en cada factura
+      completa (en el PDF, en Facturae y en UBL), y las que pasan de su día sin cobrar salen en «Inicio». Sin decirlo no se avisa de
+      ninguna, porque el programa no sabe si se cobró en el momento. Si no se pacta otra cosa, entre empresas el plazo es de 30 días.</p>
+    <p>«Escribir un recordatorio» deja un mensaje para pedir el pago, con lo que falta y desde cuándo: se copia y lo mandas tú, el programa
+      no envía nada. Si ya tenías facturas viejas cobradas, «Dar por cobradas las viejas…» las quita de una vez hasta el día que digas.
+      Nada de esto cambia los impuestos, que van por la fecha de la factura, salvo con el <b>criterio de caja</b>: ahí el IVA va por lo
+      escrito en «Cobros y pagos» del trimestre, y lo que ya se sabe cobrado se ofrece allí para no volver a teclearlo.</p>
+    <h3 id="no-me-pagan">Si un cliente no paga</h3>
+    <p>El IVA de una factura se ingresa aunque no se cobre, pero se puede <b>recuperar</b>. En «Emitidas», pulsa en el «Cobro» de esa factura:
+      dice cuánto IVA es y entre qué días se puede, y «No me la paga: recuperar el IVA» hace la factura rectificativa que lo baja. Si has dicho
+      a cuántos días te pagan, «Inicio» te avisa cuando llega el momento. Hace falta:</p>
+    <ul>
+      <li>Que hayan pasado <b>seis meses</b> desde la operación, y no más de <b>año y medio</b> (quien vende más de 6.010.121,04 € al año espera un año).</li>
+      <li>Haberle <b>reclamado el pago</b> de una forma que se pueda probar: burofax, notario, juzgado… (si el cliente es una Administración, el
+        certificado en el que reconoce la deuda).</li>
+      <li>Que la deuda no esté asegurada ni avalada, y que el cliente no sea de la familia ni del mismo grupo. De un particular, que la factura
+        pase de 50 € sin IVA.</li>
+    </ul>
+    <p>Si el cliente está en <b>concurso de acreedores</b> no hay que esperar ni reclamar: son tres meses desde que sale en el BOE. Una vez hecha,
+      queda por tu parte mandársela al cliente guardando la prueba y, <b>antes de un mes</b>, comunicarlo a Hacienda con el modelo 952: el programa
+      te dice hasta qué día y con qué papeles. El cliente te sigue debiendo la factura entera. Lo que des por perdido es un gasto desde los
+      seis meses de su vencimiento: se apunta en «Gastos sin factura», como «Clientes que no han pagado». Si después paga un particular, o llegas
+      a un acuerdo con el cliente, ese IVA hay que volver a ingresarlo, y eso no lo hace el programa. </p>
+    <p>En el <b>criterio de caja</b>, el IVA de lo no cobrado no se paga hasta el 31 de diciembre del año siguiente. Si llega ese día sin cobrar, se recupera
+      igual desde entonces y <b>hasta el 30 de junio</b>. Para eso, en «Cobros y pagos» de su trimestre tiene que poner lo que se ha cobrado, o «sin
+      cobrar»: sin nada escrito cuenta como cobrada. Si el cliente entra en concurso antes, su IVA se debe desde el día del auto: escríbelo allí como
+      «15/03/2026 concurso» y después recupéralo.</p>
+    <p>Si la factura es <b>de otro programa</b>, haz allí la rectificativa que recupera el IVA y escríbela en «Ingresos» de «Trimestre» con la base y la cuota en negativo. En «Por qué no lleva
+      IVA, o resta» (sale con «Más columnas») elige que el cliente no ha pagado: así baja el IVA y la venta sigue contando. Como una devolución corriente quitaría las dos cosas.</p>
+    <p>Al revés también pasa: si eres tú quien no ha pagado, el proveedor te manda una factura que solo baja el IVA. Se queda en «Por revisar» y,
+      al aprobarla, resta de lo que deduces en ese trimestre; también hay que comunicarlo con el modelo 952. En el criterio de caja, el IVA de esa factura
+      aún no lo habías deducido: escribe en ella, en «Cobros y pagos», el día de la rectificativa («05/11/2026 rectificada») y se deduce a la vez.</p>
+    <h3 id="suplidos">Provisiones de fondos y suplidos</h3>
+    <p>Es para quien lleva asuntos de sus clientes: abogados, gestorías, procuradores, aparejadores… Un <b>suplido</b> es un gasto del cliente
+      que pagas tú (una tasa, el registro, el notario); una <b>provisión de fondos</b>, lo que el cliente te adelanta para esos gastos. No
+      llevan IVA ni son ingreso o gasto tuyo. Para que un pago sea un suplido hace falta que:</p>
+    <ul>
+      <li>La factura o el recibo esté <b>a nombre del cliente</b>, no al tuyo.</li>
+      <li>Lo pagues <b>por encargo suyo</b>, dicho expresamente (mejor por escrito).</li>
+      <li>Le cobres <b>justo lo que costó</b>, y lo puedas demostrar.</li>
+    </ul>
+    <p>Si la factura está a tu nombre, es un gasto tuyo, y lo que le cobras por él es parte de tu precio, con IVA. Y un adelanto de tus propios
+      <b>honorarios</b> no es una provisión: lleva su factura, con IVA, el día en que lo cobras.</p>
+    <p>Se apuntan en «Emitir», en «Provisiones de fondos y suplidos», el día en que se cobran o se pagan. Al hacer la factura de ese cliente
+      salen encima del total: marca lo que va en ella. El total y el IVA de la factura no cambian; en lo que queda por pagar se suman los
+      suplidos y se resta la provisión, y la factura lo dice línea por línea. De una provisión se gasta lo que haga falta, y lo que sobra
+      queda para la factura siguiente o se devuelve («Devolver lo que queda…»). Si la factura se anula, vuelve todo a estar pendiente. Un
+      presupuesto y las facturas que se repiten también los pueden llevar.</p>
+    <p>En «Banco», el cargo o el ingreso se reconoce solo cuando es del mismo importe y nombra al cliente o a quien cobró. La factura de un
+      suplido no va en «Facturas», porque no es tuya: si está también entre tus gastos, el trimestre te avisa. Un profesional tiene que
+      llevar además un <b>libro</b> de provisiones y suplidos: sale hecho, en Excel, en «Emitir» y al preparar el año. Le hace falta el NIF
+      de quien cobró cada suplido.</p>
+    <h3 id="presupuestar">Presupuestos, facturas que se repiten y almacén</h3>
+    <p><b>Presupuestos</b>: escribe la factura como si fuera a emitirse y pulsa «Guardar como presupuesto»; del cliente basta el nombre. Sale en PDF (sin QR: no es una
+      factura), se marca aceptado o rechazado y, cuando se hace el trabajo, «Facturar» lo emite como una factura más (si falta el NIF o el domicilio, se piden entonces). <b>Facturas que se
+      repiten</b> (una cuota, un alquiler, una iguala): escríbela y pulsa «Que se repita cada mes…», di cada cuánto y desde cuándo; cada
+      periodo que empieza sale en «Por emitir» con el periodo en el concepto, y una persona la emite (nada se emite solo). Si la factura
+      de un presupuesto o de un periodo se anula, vuelve a estar por facturar.</p>
+    <p>El <b>almacén</b> («Día a día» > «Almacén»): los artículos con su precio e IVA se eligen al escribir el concepto de una factura; si se
+      lleva su stock, la venta lo descuenta. Las compras se apuntan con su coste (el valor va a precio medio) y lo que haya a 31 de
+      diciembre va a la contabilidad y a la renta; si se cuenta a mano, se escribe en «Datos del año» y manda eso. Al rectificar, los
+      artículos del almacén se proponen con la cantidad en negativo (así lo devuelto vuelve al almacén); una rebaja de precio, con la
+      cantidad en positivo y el precio en negativo, no mueve existencias.</p>
+  </section>
+
+  <section id="despacho">
+    <h2>7. El despacho: clientes, portal y agente</h2>
+    <p id="crear-el-despacho">Si llevas las cuentas de varios, <b>crea tu despacho</b> en la primera página del programa, en «Crear un despacho con todos tus
+      clientes» (lo ofrece a quien dice que lleva las cuentas de otros, o tiene puesto «Profesional» en «Cómo lo quieres ver»). Desde entonces, el que
+      empiezas entra en su lista, y los que ya llevabas se añaden con un botón, en «Abiertos hace poco». Si ya hay un cliente con ese NIF, avisa.</p>
+    <p id="las-personas"><b>Las personas.</b> En la misma página, «El despacho» es donde se ponen, con su papel y sus clientes: un <b>titular</b> lo ve y lo cambia
+      todo, también esa página; un <b>contable</b>, lo de sus clientes; quien está en <b>consulta</b>, solo mira los suyos. Al entrar se elige quién eres, y el
+      navegador lo recuerda; arriba, junto al nombre del cliente, se ve siempre quién eres y con qué papel. Quitar a alguien, o cambiarle el papel, le vale al
+      momento, también en lo que tenga abierto. Sin personas, el programa no pregunta nada. Ahí se ponen también el nombre, el color y el logo que ven los
+      clientes en su portal, y la carpeta del propio despacho, que solo abre un titular. Si quitas a un cliente de la lista, su carpeta sigue donde estaba, y desde
+      entonces también la abre solo un titular.</p>
+    <p id="a-la-vez"><b>Dos con lo mismo delante.</b> Dos personas pueden escribir a la vez en el mismo cliente, y hasta en el mismo trimestre: cada una guarda solo
+      lo que toca. Si las dos tocan lo mismo (las líneas de un trimestre, un dato del año, una factura, un movimiento del banco), a la segunda no se le guarda sin
+      más: sale quién lo ha cambiado, cuándo y qué ha puesto, lo tuyo sigue en la pantalla y eliges. Lo que se cambia entero (un artículo, un presupuesto, los
+      honorarios de un cliente) sale como está ahora, con lo que habías escrito, para mirarlo y guardarlo otra vez. Pasa igual con dos ventanas de una sola persona.</p>
+    <p>Queda apuntado quién hizo cada cosa y cuándo, sin importes: aprobar o apartar una factura, emitir o anular una, decidir en el banco, escribir en un trimestre, marcar algo como
+      presentado… Está en <code>registro.jsonl</code>, junto a la lista del despacho, o con <code>python -m facturas despacho registro</code>; y en cada factura
+      pone quién la aprobó.</p>
+    <p>En la puerta, los clientes con algo urgente van arriba: un trimestre que venció y no consta como presentado (también si
+      solo hay ventas; con el SII, cada 303 del mes), o el 190, el 180, el 347 y lo demás que tiene su propio plazo, un plazo cerca con avisos sin resolver o el envío de VERI*FACTU parado.</p>
+    <p><b>Portal del cliente</b>: un enlace secreto para cada cliente, desde el que ve sus próximos impuestos (de los resúmenes del año, que no se paga nada), contesta lo que se le pide y
+      sube facturas y extractos. Lo que manda se cuenta en la primera página, en «Inicio» y antes de presentar hasta que se lee en «Facturas» o se añade en «Banco», y en
+      «Lo que ha mandado» se abre cada fichero. Si creas otro enlace, el de antes deja de valer. «Pedir algo al cliente» propone lo que falta (la factura de un mes, la de un cargo del banco, el extracto
+      nuevo), y se cierra solo cuando llega: lo que ya ha llegado no cuenta como pendiente ni sale en el mensaje para el cliente. Para que el cliente entre desde fuera, el portal tiene que publicarse detrás de HTTPS.</p>
+    <img src="/ayuda/portal.jpg" alt="Portal del cliente: el enlace y lo que se le pide" width="1200" height="760" loading="lazy">
+    <p><b>Propuestas del agente</b>: el agente de IA del despacho (por MCP) consulta y propone: facturas por revisar, cargos del banco,
+      qué facturas emitidas cobra una entrada de dinero, gastos sin factura, apartados de la memoria, asientos de ajuste, peticiones al
+      cliente… Nada se aplica hasta que una persona lo acepta en esta pantalla, y una propuesta caduca si ha cambiado lo que proponía o
+      aquello en lo que se apoyaba (la factura de un bien, lo que queda por pagar de las que paga un cargo). Cómo conectar el agente: <code>docs/agente-mcp.md</code>, en la carpeta del programa.</p>
+    <p><b>Honorarios</b>: lo que el despacho cobra a cada cliente se factura desde la carpeta del propio despacho (se dice cuál en «El despacho»,
+      en la primera página). En esa carpeta sale la pantalla «Honorarios»: la cuota de
+      cada cliente (importe, cada cuánto, desde cuándo, IVA, retención y domicilio), lo que toca facturar de cada periodo, para revisarlo y
+      emitirlo con VERI*FACTU, y lo facturado con el día en que se cobra. Si cambias el importe de una cuota se pregunta desde qué mes: lo de antes sigue a su precio, también
+      lo que esté sin facturar. La transferencia que nombra la factura y es de su importe la cobra sola al añadir en «Banco» el extracto del despacho; la que solo nombra al cliente
+      se propone («Es su cobro»). Lo que pasa de 30 días sin cobrar sale en la primera
+      página del programa, debajo de cada cliente (con usuarios, solo la de un titular), y en <code>despacho tablero</code>. A los clientes
+      domiciliados (IBAN y mandato SEPA) se les cobra con una <b>remesa SEPA</b>: «Preparar la remesa» con la fecha de cargo hace el fichero
+      para la banca electrónica del despacho (después se vuelve a bajar en «Remesas hechas»); cuando el banco la abona se marca el día, aquí o en «Banco» (si está en el extracto, se
+      propone). Un recibo devuelto se marca desde el día del cargo, con «Devuelto» o en «Banco», en el cargo con que lo devuelven: su factura vuelve a estar sin cobrar, y se puede
+      deshacer. Si no la has llegado a mandar (el día del cargo estaba mal, faltaba alguien), «No la he mandado: anularla» deja sus
+      facturas otra vez por remesar. Una fecha se guarda al salir de su casilla o con Intro; vaciar «Abonada el» quita un abono apuntado por error.
+      La referencia del mandato se escribe tal como está en el mandato firmado (hasta 35 letras sin tildes, cifras y signos corrientes):
+      el banco la casa con él, y dos clientes no pueden llevar la misma. Si una factura de honorarios se anula, su periodo vuelve a salir por
+      facturar; si iba en una remesa se avisa, que el banco cobra su recibo igual. Si se rectifica, se cobra y se remesa lo que queda. Al quitar a un cliente se dice qué le queda por
+      facturar y por cobrar. Los honorarios van con la clave del cliente: si se da de baja, esa clave solo la puede volver a usar él. Al cambiar la carpeta del despacho (de la de pruebas a la de verdad), lo facturado en la otra
+      no se mezcla con lo de la nueva.</p>
+    <p id="el-cierre"><b>Cierre del año</b>: «Contabilidad» &gt; «Cerrar el año» (también desde «Año», en «Qué falta para cerrar») dice, punto por punto, qué falta,
+      y lleva a donde se arregla: trimestres presentados, facturas y banco (también lo que está sin leer en la carpeta), tipos de gasto, bienes, el fichero del 390, el 347,
+      el 190, el 180 y el 184 (y si están presentados), la contabilidad y, en una sociedad, el 200, las cuentas anuales, la memoria, el depósito y sus plazos. En un terminal,
+      <code>python -m facturas cierre &lt;carpeta&gt; 2026</code>.</p>
+  </section>
+
+  <section id="la-contabilidad">
+    <h2>8. Contabilidad y sociedades</h2>
+    <p>La contabilidad por partida doble sale sola de las facturas, los ingresos, los gastos sin factura, el banco y los bienes, y se
+      comprueba con el 130 y el 303. En una sociedad, además: los borradores del 200 y los 202, las cuentas anuales en el modelo de pymes y
+      el depósito digital para el Registro Mercantil. Lo que se corrige en las otras pantallas se corrige aquí. Arriba, un índice lleva a cada
+      apartado, y con <kbd>Ctrl</kbd> + <kbd>K</kbd> se llega a uno («diario», «balance») o al mayor de una cuenta («430»).</p>
+    <ul>
+      <li><b>Falta por mirar</b>: facturas sin revisar o sin leer, movimientos del banco sin explicar, un extracto que falta. Las cuentas pueden
+        cuadrar con los modelos y estar mal: lo que falta aquí falta también en ellos.</li>
+      <li><b>Balance, resultados y sumas</b>, a 31 de diciembre o al final de un trimestre. Al pulsar una cuenta sale su mayor; al pulsar el número
+        de un asiento, ese asiento en el <b>diario</b>, donde se busca por fechas, cuenta, proveedor, concepto o importe.</li>
+      <li><b>Apertura</b>: si vienes de otro programa, «Traer los saldos» lee su balance de sumas y saldos del año anterior. Si es de antes de cerrar, con
+        sus gastos e ingresos, sale también la columna del año anterior de las cuentas anuales. Lo que la apertura trae y en «Datos del año» o en
+        «Bienes de inversión» no está (IVA a compensar, pérdidas por compensar, capital, una máquina) se dice, con un botón para ponerlo.</li>
+      <li><b>Asientos de ajuste</b>: periodificaciones, provisiones, correcciones. En una sociedad, una multa o un recargo se marca para que no
+        cuente en su impuesto; en «Gastos sin factura» hay una columna para lo mismo, y otra para lo que paga el trabajador a la Seguridad Social.</li>
+      <li><b>Impuesto sobre Sociedades</b>: los borradores del 200 y de los 202, con la casilla de cada renglón. Al marcar en «Inicio» el 200 o un 202 como presentado se guarda lo que decía. Si después cambia algo de ese
+        año, aquí sale qué cambia y qué hay que hacer.</li>
+      <li><b>Aplicación del resultado</b>: la que propone la ley o, si la junta acuerda otra, la que escribas: un dividendo, un remanente. Va a la
+        memoria, a la certificación, al depósito y al año siguiente. Lo que se retiene del dividendo se ingresa con el 123, que no se hace aquí.</li>
+      <li><b>Depósito</b>: con los datos de la junta (cómo se reunió, quién la aprobó, quién lo certifica) la certificación sale entera, para firmarla.
+        Lo que no toques de la memoria sigue a las cuentas; lo que escribas se queda. Si en ese año falta algo por mirar, pregunta antes de hacerlo.</li>
+      <li><b>Llevarlo a otro programa</b>: el diario del año, con una subcuenta para cada cliente y cada proveedor, para Sage 50 o en Excel para a3 y otros.</li>
+    </ul>
+    <p id="los-libros-de-la-sociedad"><b>Los plazos de una sociedad con sus cuentas</b>, que no son de Hacienda y salen también en «Inicio»: formularlas, hasta el 31 de marzo;
+      legalizar los libros en el Registro Mercantil, hasta el 30 de abril; aprobarlas en junta, hasta el 30 de junio; y depositarlas, un mes desde que se
+      aprueban. Para legalizarlos, el Excel de la contabilidad lleva el diario y el de las cuentas anuales, el balance y los resultados; los de actas y de
+      socios no se llevan aquí. Se mandan por la web del Colegio de Registradores, y el programa no lo hace.</p>
+    <p id="con-los-socios">De una sociedad <b>no se hacen</b> aquí, y hay que verlos con la gestoría: el <b>123</b> y su resumen de enero, el
+      <b>193</b>, si reparte beneficios o paga intereses a los socios (lleva retención); y en noviembre el <b>232</b>, si en el año anterior hubo
+      operaciones con los socios, los administradores o las empresas de ellos por más de 250.000 € con la misma persona, por más de 100.000 €
+      si son de las especiales (un inmueble, participaciones, una marca…) o por más de la mitad de lo que factura la sociedad.</p>
+    <img src="/ayuda/contabilidad.jpg" alt="Contabilidad: lo que falta por mirar, si cuadra con los modelos y qué queda para cerrar el año" width="1200" height="760" loading="lazy">
+  </section>
+
+  <section id="los-datos">
+    <h2>9. Copias, entregar y borrar</h2>
+    <ul>
+      <li><b>Copias</b> («Inicio»): una al día y otra antes de cada cambio grande. Se guardan las últimas y la primera de cada día
+        reciente. Volver a una deja todo como estaba, salvo lo emitido y el enlace del portal del cliente, que sigue siendo el de
+        ahora; si algo falla a medias, no cambia nada. No sustituyen a una copia fuera del ordenador.</li>
+      <li><b>Entregar los datos</b> («Inicio»): todo lo del negocio en un ZIP, junto a su carpeta, para guardarlo o dárselo a quien lo pida. Ahí
+        mismo dice hasta cuándo hay que guardarlo.</li>
+      <li id="datos-estropeados"><b>Datos estropeados</b>: se va la luz mientras se guarda, falla el disco o la carpeta está en la nube y
+        baja a medias. Al abrir la carpeta desde la primera página del programa se dice qué está mal, y «Recuperar los datos» lo pone como
+        en su última copia buena. Lo que se deja leer no cambia: solo vuelve atrás lo que está mal. Si puede faltar alguna factura
+        emitida, lo dice, para no repetir su número. Lo estropeado no se borra: queda aparte, dentro de la carpeta. También con
+        <code>python -m facturas recuperar &lt;carpeta&gt;</code>.</li>
+      <li><b>Borrar un cliente</b>: solo desde un terminal, con <code>python -m facturas borrar &lt;carpeta&gt;</code>, pasado el plazo o
+        después de entregárselo.</li>
+    </ul>
+    <p id="que-sale"><b>Qué sale del ordenador.</b> Solo lo que tú pides: las facturas que se mandan a Hacienda con tu certificado, las que se leen con Claude, lo que ve un cliente en
+      su portal si lo publicas y lo que consulta el agente si conectas uno. El programa no manda nada a quien lo hace. Con detalle, y qué se guarda y dónde:
+      <code>docs/datos-y-privacidad.md</code>, en la carpeta del programa.</p>
+  </section>
+  <section id="actualizar">
+    <h2>10. Actualizar el programa</h2>
+    <p>Las normas y los modelos de Hacienda cambian cada año, y a veces a mitad. Por eso cada versión vale seis meses desde que sale. Un
+      mes antes de que caduque, la puerta del programa, el inicio y el trimestre lo avisan. Pasada esa fecha, los borradores se siguen
+      viendo y se pueden emitir facturas, pero no se saca ningún fichero para la sede, ni el del depósito de las cuentas, ni se
+      manda nada a la AEAT por el SII hasta instalar la versión nueva.</p>
+    <p>Para actualizarlo en Windows, pide el instalador nuevo a quien te dio el programa y ábrelo: se pone encima del que tienes, sin desinstalar nada, y si lo tienes abierto te pide que
+      lo cierres. Al actualizar no se pierde nada: los datos de cada cliente están en su carpeta, y si la versión nueva cambia su formato se hace
+      antes una copia (desde entonces, la versión vieja ya no la abre). La versión que tienes sale al pie del menú y en <code>python -m facturas version</code>.</p>
+  </section>
+</main>
+</body>
+</html>

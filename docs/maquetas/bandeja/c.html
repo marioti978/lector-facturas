@@ -1,0 +1,73 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maqueta C · Inicio</title><link rel="stylesheet" href="maqueta.css"></head><body>
+<nav id="secciones" aria-label="Secciones del programa">
+  <ul><li><a href="#" aria-current="page">Inicio <span class="cuenta">6</span></a></li></ul>
+  <p>Día a día</p><ul><li><a href="#">Facturas</a></li><li><a href="#">Banco</a></li><li><a href="#">Emitir</a></li></ul>
+  <p>Impuestos</p><ul><li><a href="#">Trimestre</a></li><li><a href="#">Año</a></li></ul>
+  <p>Cuentas</p><ul><li><a href="#">Tesorería</a></li><li><a href="#">Contabilidad</a></li></ul>
+  <p>Despacho</p><ul><li><a href="#">Propuestas del agente</a></li><li><a href="#">Portal del cliente</a></li></ul>
+  <label>Aspecto<select onchange="document.documentElement.dataset.tema=this.value"><option value="">Como el sistema</option><option value="claro">Claro</option><option value="oscuro">Oscuro</option></select></label>
+</nav>
+<div class="hoja"><div class="maqueta"><strong>Maqueta, datos inventados</strong> <a href="a.html">A: la bandeja es el inicio</a> · <a href="b.html">B: pantalla nueva «Para decidir»</a> · <a href="c.html" aria-current=page>C: bandeja y asistente juntos</a></div><header><h1>Inicio</h1><span class="cliente">Bar La Esquina · 4T 2026</span>
+  <div class="ordenes" role="search"><span>Buscar, ir a una pantalla o preguntar…</span><kbd>Ctrl</kbd><kbd>K</kbd></div></header>
+<div class="partido"><main><div class="hoy"><h2>6 cosas para decidir</h2><p>2 antes de presentar el 4T · la IA ya ha mirado todo lo que llegó ayer</p></div>
+<article class="tarjeta abierta">
+<div class="cabeza"><span class="tipo">Factura dudosa</span><span class="gravedad g-antes">Antes de presentar</span>
+<span class="importe">412,40 €</span></div>
+<div class="cabeza"><h3>Distribuciones Norte, S.L. · F-2026/1187 · 12/12/2026</h3></div>
+<div class="propone"><p class="quien">La IA propone</p>
+<p>El desglose no cuadra con el total por 18,40 €: falta una línea de envases al 21 %.</p>
+<dl class="cambio"><dt>Base 21 %</dt><dd><del>172,07</del></dd><dd><ins>187,28</ins></dd>
+<dt>IVA 21 %</dt><dd><del>36,13</del></dd><dd><ins>39,32</ins></dd><dt>Total</dt><dd><del>394,00</del></dd><dd><ins>412,40 = total impreso</ins></dd></dl>
+<ul class="porque"><li>Línea 14 del PDF: «Envases retornables 18,40»</li><li>Así cuadran sus últimas 9 facturas (ficha del proveedor)</li></ul></div>
+<div class="acciones"><button class="si">Aceptar <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver la factura →</a></div></article>
+<article class="tarjeta cerrada">
+<div class="cabeza"><span class="tipo">Banco</span><span class="gravedad g-revisa">Revisa</span><span class="importe">−86,90 €</span></div>
+<div class="cabeza"><h3>Cargo 15/12 «RECIBO ELEC SUR 0042»</h3></div>
+<p class="resumen"><span style="color:var(--ia)">La IA propone:</span> paga la factura FE-88213 de Eléctrica del Sur (mismo importe, nombra al proveedor).</p>
+<div class="acciones"><button class="si">Casar <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver el cargo →</a></div></article>
+<article class="tarjeta cerrada">
+<div class="cabeza"><span class="tipo">Agente · tipo de gasto</span><span class="gravedad g-revisa">Revisa</span></div>
+<div class="cabeza"><h3>Cafés Molina: sin tipo de gasto</h3></div>
+<p class="resumen"><span style="color:var(--ia)">Propone claude@eva:</span> «Compras de mercaderías» (café en grano; 7 facturas este año).</p>
+<div class="acciones"><button class="si">Aceptar <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver el proveedor →</a></div></article>
+<article class="tarjeta cerrada">
+<div class="cabeza"><span class="tipo">Falta algo</span><span class="gravedad g-revisa">Revisa</span></div>
+<div class="cabeza"><h3>No ha llegado la factura de noviembre de Teléfonos Mar</h3></div>
+<p class="resumen"><span style="color:var(--ia)">La IA propone:</span> pedírsela al cliente por el portal (llega todos los meses, 29,95 €).</p>
+<div class="acciones"><button class="si">Pedírsela <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver los meses →</a></div></article>
+<article class="tarjeta cerrada">
+<div class="cabeza"><span class="tipo">Plazo</span><span class="gravedad g-saber">Para saber</span><span class="importe">1.284,52 € a pagar</span></div>
+<div class="cabeza"><h3>303 y 130 del 4T: hasta el 30 de enero</h3></div>
+<p class="resumen">Saldrían 1.284,52 € (303) y 312,10 € (130) con lo que hay hoy. Quedan las cuatro de arriba por decidir.</p>
+<div class="acciones"><a class="detalle" href="#">Ver el trimestre →</a></div></article>
+<article class="tarjeta cerrada">
+<div class="cabeza"><span class="tipo">Factura dudosa</span><span class="gravedad g-saber">Para saber</span><span class="importe">54,00 €</span></div>
+<div class="cabeza"><h3>Ferretería Ríos · ticket sin NIF del bar</h3></div>
+<p class="resumen"><span style="color:var(--ia)">La IA propone:</span> apartarla como gasto sin IVA deducible (factura simplificada).</p>
+<div class="acciones"><button class="si">Aceptar <kbd>A</kbd></button><button>Corregir <kbd>C</kbd></button>
+<button>Apartar <kbd>X</kbd></button><a class="detalle" href="#">Ver el ticket →</a></div></article>
+</main>
+<aside class="asistente" aria-label="Asistente">
+<header><h2>Asistente</h2><span class="gasto">0,14 € de 10,00 € este mes</span></header>
+<div class="charla">
+<p class="yo">¿Por qué el 303 sale más alto que en el 3T?</p>
+<div class="ella"><p class="quien">Claude · con los datos del programa</p>
+<p>Sale 1.284,52 €, 402,10 € más que el 3T. Casi todo es por dos cosas:</p>
+<p>· Ventas de diciembre: +3.120 € de base al 10 % (cenas de empresa), +312 € de IVA.<br>
+· Menos IVA soportado: la factura de la cámara frigorífica (3T) era un bien de inversión de 2.400 € y este trimestre no hay nada parecido.</p>
+<ul class="fuentes"><li><a href="#">Casilla 27</a></li><li><a href="#">Casilla 29</a></li><li><a href="#">Ingresos dic.</a></li><li><a href="#">Frío Levante F-311</a></li></ul>
+<div class="mini"><p>Además, la factura de Distribuciones Norte no cuadra: con la corrección, el 303 baja 3,19 €.</p>
+<div class="acciones" style="margin:0"><button>Ver la propuesta</button></div></div></div>
+<p class="yo">¿Qué falta para cerrar el año?</p>
+<p class="pensando">Mirando la lista del cierre</p>
+</div>
+<div class="escribir"><input value="" placeholder="Pregunta sobre este cliente…" aria-label="Pregunta"><button>Enviar</button></div>
+<p class="sale">Lo que preguntas y las cifras que usa salen hacia Anthropic. Propone; decides tú.</p>
+</aside></div>
+<button class="flotante">✦ Preguntar</button></div>
+</body></html>

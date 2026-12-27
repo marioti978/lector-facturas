@@ -1,0 +1,18 @@
+{
+  "perfil": "Fontanero en el régimen especial del criterio de caja: IVA al cobrar y al pagar, cobros parciales y facturas de 2025 que se cobran, pagan o vencen en 2026",
+  "año": 2026,
+  "303": {
+    "1": {"07": 14000, "09": 2940, "28": 5000, "29": 1050, "45": 1050, "46": 1890, "71": 1890, "62": 10000, "63": 2100, "74": 2000, "75": 420},
+    "2": {"07": 3000, "09": 630, "28": 0, "29": 0, "46": 630, "71": 630, "62": 0, "63": 0, "74": 1000, "75": 210},
+    "3": {"07": 8000, "09": 1680, "46": 1680, "71": 1680, "62": 5000, "63": 1050, "74": 0, "75": 0},
+    "4": {"07": 2000, "09": 420, "46": 420, "71": 420, "62": 8000, "63": 1680}
+  },
+  "390": {"05": 0, "06": 0, "647": 27000, "648": 5670, "34": 5670, "47": 5670, "48": 5000, "49": 1050, "64": 1050, "65": 4620, "86": 4620,
+          "95": 4620, "99": 0, "653": 23000, "108": 23000, "654": 23000, "655": 4830, "656": 3000, "657": 630},
+  "347": [{"nif": "H00012013", "clave": "B", "caja": true, "total": 27830, "cobrado": 32670},
+          {"nif": "B00012021", "clave": "A", "caja": true, "total": 2420, "cobrado": 6050}],
+  "avisos": {
+    "3": ["Comunidad de Propietarios Ficticia 2026-020 sin fecha de cobro: se dan por cobradas el día de la factura"],
+    "4": ["Herramientas Imaginarias SL HI-26-55 sin pago en el banco ni escrito: su IVA no se deduce hasta que se pague"]
+  }
+}

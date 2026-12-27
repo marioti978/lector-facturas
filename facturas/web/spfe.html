@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recibidas por la SPFE</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Facturas recibidas por la SPFE</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/emitir">Emitir</a></p>
+</header>
+<main id="spfe" inert>
+  <p class="tenue">Las facturas que te mandan tus proveedores por la solución pública de facturación electrónica de la AEAT. Lo
+    descargado entra en «Facturas» como cualquier factura electrónica. El pago, o el rechazo si no la aceptas, se comunica aquí:
+    es obligatorio para quien recibe la factura.</p>
+  <p id="estado"></p>
+  <form id="consulta" class="fila" autocomplete="off">
+    <label>Expedidas desde<input type="date" name="desde"></label>
+    <label>hasta<input type="date" name="hasta"></label>
+    <button type="submit" class="usar" id="consultar">Consultar la SPFE</button>
+    <button type="button" class="usar" id="descargar">Descargar las nuevas</button>
+  </form>
+  <div class="tabla" id="recibidas"></div>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/spfe.js"></script>
+</body>
+</html>

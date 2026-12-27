@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asiento</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body class="lanzador">
+<header><h1>Asiento</h1></header>
+<main id="lanzador">
+  <section id="caducidad" hidden>
+    <h2>Actualiza el programa</h2>
+    <p><span id="caducidad-texto"></span> <a href="/ayuda#actualizar">Cómo</a></p>
+  </section>
+  <section id="novedades" hidden>
+    <h2 id="novedades-titulo">Novedades</h2>
+    <div id="novedades-lista"></div>
+  </section>
+  <section id="nivel" hidden>
+    <h2>Antes de empezar: ¿cómo quieres verlo?</h2>
+    <form id="preguntas">
+      <fieldset><legend>¿Llevas las cuentas de otras personas o negocios?</legend>
+        <label class="marca"><input type="radio" name="otros" value="" checked> No, solo las mías</label>
+        <label class="marca"><input type="radio" name="otros" value="si"> Sí</label></fieldset>
+      <fieldset><legend>¿Has presentado tú alguna vez los impuestos de un trimestre?</legend>
+        <label class="marca"><input type="radio" name="experiencia" value="nunca" checked> Nunca</label>
+        <label class="marca"><input type="radio" name="experiencia" value="alguna"> Sí, alguna vez</label>
+        <label class="marca"><input type="radio" name="experiencia" value="casillas"> Sí, y me manejo con los modelos y sus casillas</label></fieldset>
+      <button type="submit" class="principal">Seguir</button>
+    </form>
+    <p id="nivel-dicho" class="tenue">Con esto el programa enseña más o menos cosas y las dice con más o menos jerga. Las cuentas son las mismas, y se cambia cuando quieras.</p>
+  </section>
+  <section id="quien" hidden>
+    <h2>¿Quién eres?</h2>
+    <label>Persona del despacho<select id="usuario"></select></label>
+    <p id="sin-elegir" class="tenue" hidden>Elígelo para ver tus clientes. Cada persona ve los suyos, y lo que hace queda a su nombre.</p>
+  </section>
+  <section id="sec-crear" hidden>
+    <details>
+      <summary>Crear un despacho con todos tus clientes</summary>
+      <p>Si llevas las cuentas de varios, salen todos juntos, de lo más urgente a lo menos; a cada uno le puedes pedir papeles por su portal y llevar sus honorarios, y las
+        personas que trabajan contigo ven los suyos.</p>
+      <form id="crear-despacho" class="fila-abrir"><label>Nombre del despacho, como lo verán tus clientes<input name="nombre" maxlength="80" required></label>
+        <button type="submit" class="principal">Crearlo</button></form>
+      <p class="tenue">Los que ya llevas se añaden después, con un botón. Todo sigue en este ordenador.</p>
+    </details>
+  </section>
+  <section id="sec-clientes" hidden>
+    <h2>Clientes del despacho</h2>
+    <p id="revision-estado" class="tenue" role="status"></p>
+    <label id="buscar-cliente" hidden>Buscar un cliente<input type="search" id="busca" autocomplete="off"></label>
+    <ul id="clientes" class="abrir-lista"></ul>
+    <p id="busca-nada" class="tenue" hidden>Ningún cliente con eso.</p>
+    <p id="ir-despacho" hidden><a href="/despacho">El despacho: sus personas, su marca y su carpeta</a></p>
+  </section>
+  <section id="sec-recientes">
+    <h2>Abiertos hace poco</h2>
+    <ul id="recientes" class="abrir-lista"></ul>
+    <p id="mas-recientes" hidden></p>
+  </section>
+  <section id="sec-otra">
+    <h2>Abrir otra carpeta</h2>
+    <p class="tenue" id="otra-dicho">La de un cliente que ya se lleva con este programa: de otro ordenador, de una copia…</p>
+    <form id="abrir-otra" class="fila-abrir"><label>Carpeta<input name="carpeta" spellcheck="false" required></label>
+      <button type="button" class="elegir">Elegir…</button><button type="submit" class="principal">Abrir</button></form>
+  </section>
+  <section id="sec-nueva">
+    <h2 id="nueva-titulo">Empezar un cliente nuevo</h2>
+    <p class="tenue" id="nueva-dicho">Se crea su carpeta, si no existe, y en ella se guardan sus facturas y sus cuentas.</p>
+    <form id="abrir-nueva" class="fila-abrir">
+      <label>Nombre del negocio<input name="nombre" required></label>
+      <label>NIF<input name="nif" spellcheck="false" required></label>
+      <label id="nueva-inicio">Día en que empezó (el de su alta en Hacienda), si se sabe<input name="inicio" type="date"></label>
+      <label class="entera">Carpeta donde se guarda todo<input name="carpeta" spellcheck="false" required></label>
+      <button type="button" class="elegir">Elegir otra…</button><button type="submit" class="principal">Empezar</button>
+      <fieldset id="lleva" class="personas" hidden><legend>¿Quién lo lleva?</legend></fieldset>
+    </form>
+    <p id="mismo-nif" role="alert" hidden></p>
+  </section>
+  <section id="sec-ejemplos" hidden>
+    <h2>Verlo con datos inventados</h2>
+    <p class="tenue">Negocios de mentira con todo puesto hasta hoy. Toca lo que quieras: no cuentan para nada, no sale nada de este ordenador y se
+      pueden empezar de cero. <a href="/ayuda#ejemplo">Qué probar en cada uno</a></p>
+    <ul id="ejemplos" class="abrir-lista"></ul>
+  </section>
+  <section id="sec-despacho" hidden></section>
+</main>
+<p id="aviso" role="status"></p>
+<footer class="tenue"><a href="/ayuda">Ayuda</a> · <span id="version"></span></footer>
+<script src="/despacho.js"></script>
+<script src="/lanzador.js"></script>
+</body>
+</html>

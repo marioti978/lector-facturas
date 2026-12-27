@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Declaración responsable</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="titulo">DECLARACIÓN RESPONSABLE DEL SISTEMA INFORMÁTICO DE FACTURACIÓN</h1>
+  <p class="ir"><a href="/emitir">Emitir</a></p>
+</header>
+<main id="declaracion" inert>
+  <p id="estado"></p>
+  <p><a class="usar" href="/api/declaracion.pdf" download="declaracion-responsable.pdf">Descargar en PDF</a></p>
+  <ul id="falta"></ul>
+  <dl id="apartados"></dl>
+  <section id="cambios">
+    <h2>Cambios de cada versión</h2>
+    <p class="tenue">Cada versión lleva su propia declaración responsable: al cambiar de versión hay que suscribir la nueva antes de emitir.</p>
+    <div id="cambios-lista"></div>
+  </section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/declaracion.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tesorería</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Tesorería</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a> <a href="/contabilidad">Contabilidad</a></p>
+</header>
+<main id="tesoreria" inert>
+  <section>
+    <p class="guia solo-paso">Una cuenta aproximada de cuánto dinero tendrás en el banco los próximos meses, para que los impuestos no te
+      pillen sin saldo. Sale de los movimientos del banco que hayas subido; si no has subido ninguno, escribe abajo cuánto tienes hoy.</p>
+    <h2>Cuánto dinero habrá en el banco</h2>
+    <p id="saldo" class="cifra"></p>
+    <p id="base"></p>
+    <p id="por_cobrar"></p>
+    <ul id="avisos"></ul>
+    <div class="tabla" id="meses"></div>
+    <p id="limites">Es una estimación: lo que suele entrar y salir cada mes según los movimientos del banco, y los impuestos en su fecha con lo que ya se sabe de
+      cada trimestre. Un trimestre que aún no ha acabado se estira a los días que le faltan; si acaba de empezar o todavía no tiene ventas
+      apuntadas, se cuenta lo que salió en el anterior.</p>
+  </section>
+  <form id="escrito" autocomplete="off">
+    <h2 data-llano="Si no has subido movimientos del banco hace poco">Si el extracto no está al día</h2>
+    <label data-llano="Cuánto tienes hoy en el banco">Saldo de hoy<input name="saldo" inputmode="decimal"></label>
+    <label>Fecha<input name="fecha" type="date"></label>
+    <label data-llano="Lo mínimo que quieres tener siempre">Reserva que quieres tener siempre<input name="colchon" inputmode="decimal"></label>
+  </form>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/tesoreria.js"></script>
+</body>
+</html>

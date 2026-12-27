@@ -1,0 +1,29 @@
+{
+ "perfil": "Fisioterapeuta que empieza en 2026: todo exento de IVA y el 130 solo los trimestres en que menos del 70 % lleva retención",
+ "año": 2026,
+ "303": {"1": {"27": 0, "28": 0, "29": 0, "46": 0, "71": 0}, "2": {"27": 0, "45": 0, "71": 0}, "3": {"71": 0}, "4": {"27": 0, "45": 0, "46": 0, "71": 0}},
+ "sin 130": {"1": "empiezo", "2": "", "3": "empiezo", "4": ""},
+ "130": {
+  "1": {"01": 4500, "02": 1487.55, "03": 3012.45},
+  "2": {"01": 12000, "02": 3377.92, "03": 8622.08, "04": 1724.42, "05": 0, "06": 630, "07": 1094.42, "12": 1094.42, "13": 100, "14": 994.42, "15": 0, "16": 172.44, "17": 821.98, "19": 821.98},
+  "3": {"01": 16000, "02": 4863.65, "03": 11136.35},
+  "4": {"01": 25000, "02": 7567.84, "03": 17432.16, "04": 3486.43, "05": 921.98, "06": 1155, "07": 1409.45, "12": 1409.45, "13": 100, "14": 1309.45, "15": 0, "16": 348.64, "17": 960.81, "19": 960.81}
+ },
+ "115": {"1": {"02": 900, "03": 171, "05": 171}, "4": {"02": 900, "03": 171, "05": 171}},
+ "180": [{"nif": "B00001214", "importe": 3600, "retencion": 684}],
+ "190": [],
+ "347": [],
+ "390": {"47": 0, "64": 0, "86": 0, "99": 0},
+ "libros": {"actividad": "A05"},
+ "avisos": {
+  "1": ["Todo lo que haces está exento de IVA: no se presenta el 303 ni el 390", "en este ha llevado retención el 100 % de lo facturado y no hay que presentarlo"],
+  "2": ["en este ha llevado retención el 60 % de lo facturado y hay que presentarlo"],
+  "3": ["en este ha llevado retención el 75 % de lo facturado y no hay que presentarlo"],
+  "4": ["en este ha llevado retención el 50 % de lo facturado y hay que presentarlo"]
+ },
+ "avisos_año": ["Todo lo que haces está exento de IVA: no se presenta el 390"],
+ "renta": {
+  "d1": {"0171": 25000, "0176": 0, "0183": 200, "0186": 960, "0192": 3600, "0205": 798, "0208": 72.93, "0218": 5630.93, "0221": 19369.07, "0222": 1936.91, "0223": 7567.84, "0224": 17432.16},
+  "cuota": {"0599": 1155, "0604": 1782.79}
+ }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisar facturas</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Facturas</h1>
+  <nav id="estados" aria-label="Estado de las facturas"></nav>
+  <button type="button" class="principal" id="anadir">Añadir facturas</button>
+  <input type="file" id="archivo" accept=".pdf,.jpg,.jpeg,.png,.heic,.webp,.tif,.tiff,.xml,.xsig" multiple hidden>
+  <button type="button" class="usar" data-movil>Desde el móvil</button>
+  <div id="anadido" role="status" hidden></div>
+  <div id="sin-leer" role="status" hidden></div>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main inert>
+  <ul id="lista" aria-label="Facturas"></ul>
+  <section id="papel" aria-label="Factura original">
+    <div id="lupa"><button type="button" id="menos" aria-label="Alejar">−</button><button type="button" id="mas" aria-label="Acercar">+</button></div>
+    <div id="hojas"></div>
+    <div id="separar" hidden></div>
+  </section>
+  <form id="ficha" autocomplete="off" novalidate>
+    <p id="vacio"></p>
+    <div id="casillas">
+      <p class="guia solo-paso">Compara estos datos con la factura que estás viendo. Lo que el programa no tiene claro va marcado: corrígelo si hace
+        falta y pulsa «Está bien». Si no es una factura (un albarán, un presupuesto, publicidad), «No es una factura».</p>
+      <p id="fichero" tabindex="-1"></p>
+      <p id="decidio" class="tenue" hidden></p>
+      <div id="choque" role="alert" tabindex="-1" hidden></div>
+      <ul id="generales"></ul>
+      <p id="varias" hidden></p>
+      <p class="de-dua tenue">El documento de una importación (el <b>DUA</b>): con él se deduce el IVA que se pagó en la aduana. <a href="/ayuda#aduana">Qué es</a></p>
+      <label class="no-dua" data-campo="emisor" data-llano="Quién te la manda (el proveedor)">Proveedor<input name="emisor"></label>
+      <label class="no-dua" data-campo="nif_emisor" data-llano="Su NIF">NIF del proveedor<input name="nif_emisor"></label>
+      <label data-campo="numero_factura"><span class="no-dua">Número de factura</span><span class="de-dua">Número del DUA o MRN (18 letras y cifras)</span><input name="numero_factura"></label>
+      <label data-campo="fecha"><span class="no-dua">Fecha</span><span class="de-dua">Fecha de admisión</span><input name="fecha" type="date"></label>
+      <fieldset data-campo="iva">
+        <legend data-llano="El IVA de la factura: una línea por cada tipo">Desglose de IVA</legend>
+        <table>
+          <thead><tr><th data-llano="IVA %">Tipo %</th><th data-llano="Sin IVA">Base</th><th data-llano="IVA en euros">Cuota</th><td></td></tr></thead>
+          <tbody id="lineas"></tbody>
+        </table>
+        <button type="button" id="otra">Añadir línea</button>
+        <label id="es-tique" class="marca" hidden><input type="checkbox" name="tique"> Es un tique o una factura simplificada, sin mi NIF o sin el IVA aparte: todo es gasto, y su IVA no se resta</label>
+      </fieldset>
+      <label class="de-dua" data-campo="arancel">Aranceles y lo demás que se paga con él, sin el IVA<input name="arancel" inputmode="decimal"></label>
+      <div class="par">
+        <label data-campo="recargo">Recargo de equivalencia<input name="recargo" inputmode="decimal"></label>
+        <label class="no-dua" data-campo="retencion">Retención de IRPF<input name="retencion" inputmode="decimal"></label>
+      </div>
+      <button type="button" class="usar solo-paso" data-ver-todo>Esta factura lleva recargo de equivalencia o retención</button>
+      <label data-campo="total" class="total no-dua" data-llano="Total de la factura">Total<input name="total" inputmode="decimal"></label>
+      <p id="suma"></p>
+      <div id="botones">
+        <button type="submit" id="aprobar"></button>
+        <button type="button" id="apartar">No es una factura</button>
+        <button type="button" id="recuperar">Volver a revisar</button>
+        <p id="atajos" class="de-mas"><kbd>Ctrl</kbd> + <kbd>Intro</kbd> aprueba. <kbd>Alt</kbd> + <kbd>↓</kbd> o <kbd>↑</kbd> pasa a la siguiente o a la anterior.</p>
+      </div>
+    </div>
+  </form>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/pantalla.js"></script>
+</body>
+</html>

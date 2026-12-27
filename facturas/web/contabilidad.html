@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contabilidad</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Contabilidad</h1>
+  <label class="año">Año <select id="año"></select></label>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="contabilidad" inert>
+  <nav id="indice" aria-label="Apartados de esta página"></nav>
+  <p class="guia solo-llano">Esto es la contabilidad completa del negocio: el libro diario, el balance y las cuentas del año. Se hace sola con
+    lo que ya has apuntado en las otras pantallas, así que aquí no tienes que escribir nada. Para los impuestos de un autónomo normalmente no
+    hace falta mirarla; en una sociedad sí es obligatoria, y conviene repasarla con una gestoría.</p>
+  <p class="tenue">Por partida doble, con el Plan General de Contabilidad de pymes. Sale sola de las facturas, los ingresos, los gastos sin factura,
+    el banco y los bienes: lo que se corrige allí se corrige aquí. Borrador para revisar: no es asesoría fiscal ni contable, y el programa no presenta nada.</p>
+  <section id="falta-caja" class="siempre" hidden>
+    <h2 data-cual="falta">Falta por mirar</h2>
+    <p class="tenue">Puede cambiar estas cuentas. Que cuadren con los modelos no lo dice: lo que falta aquí falta también en ellos.</p>
+    <ul id="falta"></ul>
+  </section>
+  <section class="siempre">
+    <h2 data-cual="cuadres">¿Cuadra con los modelos?</h2>
+    <ul id="comprobaciones"></ul>
+    <ul id="avisos-contables"></ul>
+    <p><button type="button" id="excel" class="usar">Preparar el Excel (diario, mayor, balance…)</button></p>
+  </section>
+  <section class="siempre">
+    <h2 data-cual="cierre">Cerrar el año</h2>
+    <p id="cierre-cuantos"></p>
+    <ul id="cierre-falta" class="puntos"></ul>
+    <details id="cierre-hecho" hidden><summary></summary><ul class="puntos"></ul></details>
+    <div id="cierre-saber" hidden><h3>Lo que se hace fuera de aquí</h3><ul class="puntos"></ul></div>
+  </section>
+  <section id="dia-caja" class="fila-enlace">
+    <label>Balance, resultados y sumas<select id="dia"></select></label>
+    <p id="dia-nota" class="tenue" hidden>Como si se cerrara ese día: falta lo que se apunta al acabar el año (el impuesto de una sociedad y las existencias).</p>
+  </section>
+  <div class="dos">
+    <section><h2 data-cual="balance" id="balance-titulo">Balance a 31 de diciembre</h2><div id="balance"></div></section>
+    <section><h2 data-cual="resultados">Pérdidas y ganancias</h2><div id="pyg"></div></section>
+  </div>
+  <section>
+    <h2 data-cual="sumas">Sumas y saldos</h2>
+    <p class="tenue">Pulsa una cuenta, aquí o en el balance, para ver su mayor: todos sus apuntes.</p>
+    <div class="tabla" id="sumas"></div>
+  </section>
+  <section id="mayor-caja" hidden>
+    <h2 id="mayor-titulo" data-cual="mayor"></h2>
+    <div class="fila-enlace"><label id="mayor-de" hidden>De quién<select></select></label> <button type="button" id="mayor-cerrar" class="usar">Cerrar el mayor</button></div>
+    <div class="tabla" id="mayor"></div>
+  </section>
+  <section>
+    <h2 data-cual="diario">Libro diario</h2>
+    <details id="diario-caja">
+      <summary class="usar">Ver el diario: todos los asientos del año</summary>
+      <div class="fila-enlace">
+        <label>Desde<input type="date" id="diario-desde"></label>
+        <label>Hasta<input type="date" id="diario-hasta"></label>
+        <label class="ancha">Buscar<input type="search" id="diario-buscar" placeholder="una cuenta, un proveedor o cliente, un concepto, un importe…"></label>
+      </div>
+      <p id="diario-cuantos" class="tenue" role="status"></p>
+      <div class="tabla" id="diario"></div>
+    </details>
+  </section>
+  <section>
+    <h2 data-cual="apertura">Apertura</h2>
+    <p id="apertura-origen" class="tenue"></p>
+    <ul id="cotejo"></ul>
+    <details id="apertura-caja">
+      <summary class="usar">Escribir la apertura a mano (para empezar con el balance de cierre de otro programa)</summary>
+      <p class="tenue">Una línea por cuenta con su saldo a 1 de enero: al debe lo del activo, al haber el capital, las deudas y el resultado de antes.
+        Si se escribe, manda sobre lo calculado.</p>
+      <p class="tenue escribe">¿Vienes de otro programa? Trae su balance de sumas y saldos a 31 de diciembre del año anterior (Excel o CSV): cada
+        subcuenta va a su cuenta y las líneas salen aquí abajo para revisarlas. <span data-sociedad>Si es de antes de cerrar, con sus gastos e ingresos, de él sale también la columna del
+        año anterior de las cuentas anuales.</span> No se guarda hasta que pulses «Guardar la apertura».</p>
+      <p class="escribe"><button type="button" id="saldos-elegir" class="usar">Traer los saldos de otro programa</button>
+        <input type="file" id="saldos-archivo" accept=".xlsx,.xlsm,.csv,.txt" hidden></p>
+      <ul id="saldos-avisos"></ul>
+      <div class="tabla" id="apertura"></div>
+      <p id="apertura-suma" class="suma" role="status"></p>
+      <div id="anterior-caja" data-sociedad>
+        <h3 id="anterior-titulo"></h3>
+        <p class="tenue">Solo para la columna de ese año en la cuenta de resultados: no cambian las cuentas de este. Su resultado tiene que ser el de la 129 de la apertura.</p>
+        <div class="tabla" id="anterior"></div>
+        <p id="anterior-suma" class="suma" role="status"></p>
+      </div>
+      <p class="escribe"><button type="button" id="apertura-guardar" class="aceptar">Guardar la apertura</button>
+        <button type="button" id="apertura-quitar" class="usar" hidden>Quitar la apertura escrita y volver a la calculada</button></p>
+      <div id="apertura-mal" class="no-vale" role="alert"></div>
+    </details>
+  </section>
+  <section>
+    <h2 data-cual="ajustes">Asientos de ajuste</h2>
+    <p class="tenue">Lo que no sale solo de facturas, banco y bienes: periodificaciones, provisiones, correcciones… Cuentas del plan de pymes
+      (grupos 1 a 7), y el debe igual al haber. En una sociedad entran en el resultado y en el 200; en un autónomo, no están en los libros ni en el 130.</p>
+    <ul id="ajustes"></ul>
+    <details id="ajuste-caja" class="escribe">
+      <summary class="usar">Escribir un asiento de ajuste</summary>
+      <div class="fila-enlace"><label>Fecha<input id="ajuste-fecha" type="date"></label><label class="ancha">Concepto<input id="ajuste-concepto" maxlength="120"></label></div>
+      <div class="tabla" id="ajuste-lineas"></div>
+      <p id="ajuste-suma" class="suma" role="status"></p>
+      <label class="marca" data-sociedad><input type="checkbox" id="ajuste-no-deduce"> No cuenta en el Impuesto sobre Sociedades: un gasto que no se deduce (una multa, un recargo) o un ingreso que no tributa</label>
+      <p><button type="button" id="ajuste-guardar" class="aceptar">Guardar el asiento</button> <button type="button" id="ajuste-dejar" class="usar" hidden>Dejarlo como estaba</button></p>
+      <div id="ajuste-mal" class="no-vale" role="alert"></div>
+    </details>
+  </section>
+  <section id="impuesto-caja" hidden>
+    <h2 data-cual="impuesto">Impuesto sobre Sociedades</h2>
+    <p class="tenue">Borrador. Los tipos son los de la Ley 7/2024 para cada año; la reserva de capitalización, las bonificaciones y las deducciones (su importe) y la modalidad de los 202 se escriben en «Datos del año».
+      Un gasto que no se deduce se marca en su asiento de ajuste, en su línea de «Gastos sin factura» o, si salió del banco, al decir qué es.
+      Se presenta el 200 del 1 al 25 de julio del año siguiente; los pagos fraccionados (202), del 1 al 20 de abril, octubre y diciembre.
+      Entre corchetes, la casilla de cada renglón en el modelo de 2025, el último que hay.</p>
+    <div id="impuesto-corregir"></div>
+    <div class="dos"><div id="m200" class="tabla"></div><div id="m202" class="tabla"></div></div>
+  </section>
+  <section id="ca-caja" hidden>
+    <h2 data-cual="cuentas-anuales">Cuentas anuales para el Registro Mercantil (modelo de pymes)</h2>
+    <p class="tenue">Con los códigos de las casillas del modelo (Resolución de 19 de mayo de 2026). Solo salen las líneas con importe. El Excel lleva
+      además la memoria y la certificación del acuerdo.</p>
+    <ul id="ca-errores"></ul>
+    <div class="dos"><div id="ca-balance" class="tabla"></div><div id="ca-pyg" class="tabla"></div></div>
+    <p><button type="button" id="ca-excel" class="usar">Preparar el Excel de las cuentas anuales</button></p>
+    <h3 data-cual="reparto">Aplicación del resultado</h3>
+    <p id="reparto-dicho" class="tenue"></p>
+    <ul id="reparto-avisos"></ul>
+    <div class="tabla" id="reparto"></div>
+    <p id="reparto-suma" class="suma" role="status"></p>
+    <p class="escribe" id="reparto-botones"><button type="button" id="reparto-guardar" class="aceptar">Guardar el reparto</button>
+      <button type="button" id="reparto-quitar" class="usar">Volver a la propuesta</button></p>
+    <div id="reparto-mal" class="no-vale" role="alert"></div>
+  </section>
+  <section id="dep-caja" hidden>
+    <h2 data-cual="deposito">Depósito en el Registro Mercantil</h2>
+    <p class="tenue">Prepara el ZIP del depósito digital (DEPOSITO.XBRL con la taxonomía del PGC 2007, DEPOSITO.XML y la memoria) y la
+      certificación del acuerdo con su huella, para firmarla. Se presenta en la sede del Colegio de Registradores; aquí no se presenta nada.</p>
+    <ul id="dep-falta"></ul>
+    <h3>La sociedad y quien presenta</h3>
+    <form id="dep-datos" autocomplete="off"></form>
+    <h3>La junta que aprobó las cuentas y quien lo certifica</h3>
+    <p class="tenue">Con esto sale la certificación entera, lista para firmar. Se escribe cuando las cuentas ya están aprobadas.</p>
+    <form id="dep-junta" autocomplete="off"></form>
+    <h3>Administradores que firman las cuentas (uno por línea)</h3>
+    <textarea id="dep-admin" rows="3" aria-label="Administradores que firman las cuentas, uno por línea"></textarea>
+    <h3>Titular real (hasta 3 personas con más del 25 %; si no hay, los administradores)</h3>
+    <label>Tipo de declaración <select id="dep-actualizacion"><option value="1">Primera presentación</option><option value="2">Cambio de titular real</option>
+      <option value="3">Rectificación de una declaración anterior</option></select></label>
+    <div class="tabla" id="dep-titulares"></div>
+    <h3>Memoria (lo que va entre corchetes hay que completarlo)</h3>
+    <p class="tenue">Lo que no toques sigue a las cuentas y a los datos de arriba: si cambian, cambia también. Lo que escribas tú se queda como lo dejes.</p>
+    <div id="dep-memoria"></div>
+    <p class="escribe"><button type="button" id="dep-guardar" class="aceptar">Guardar los datos del depósito</button>
+      <button type="button" id="dep-preparar" class="usar">Preparar el depósito</button></p>
+    <div id="deposito-mal" class="no-vale" role="alert"></div>
+    <div id="dep-resultado" role="status"></div>
+  </section>
+  <section>
+    <h2 data-cual="otro-programa">Llevarlo a otro programa</h2>
+    <p class="tenue">El diario del año con subcuentas de las cifras del otro programa (cada proveedor y cliente, la suya, siempre la misma),
+      sin la regularización ni el cierre, que los hace el otro al cerrar. Sage 50 lo lee con su importador de asientos; a3 y otros, desde
+      el Excel. Los registros de IVA no van: se dan de alta allí.</p>
+    <div class="fila-enlace">
+      <label>Cifras de las subcuentas<input id="digitos" inputmode="numeric" value="8" size="3"></label>
+      <button type="button" id="sage50" class="usar">Diario para Sage 50</button>
+      <button type="button" id="diario-excel" class="usar">Diario en Excel para a3 y otros</button>
+    </div>
+  </section>
+  <datalist id="plan"></datalist>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/contabilidad.js"></script>
+</body>
+</html>

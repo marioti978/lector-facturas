@@ -1,0 +1,478 @@
+{
+ "modelo": "130",
+ "desde": 2019,
+ "fuente": "DR130e15v12.xlsx",
+ "paginas": [
+  {
+   "hoja": "DR 13000",
+   "total": null,
+   "campos": [
+    {
+     "n": 1,
+     "pos": "1",
+     "lon": "2",
+     "tipo": "An",
+     "desc": "Constante.",
+     "contenido": "\"<T\"",
+     "casilla": ""
+    },
+    {
+     "n": 2,
+     "pos": "3",
+     "lon": "3",
+     "tipo": "An",
+     "desc": "Modelo",
+     "contenido": "\"130\"",
+     "casilla": ""
+    },
+    {
+     "n": 3,
+     "pos": "6",
+     "lon": "1",
+     "tipo": "An",
+     "desc": "Constante.",
+     "contenido": "\"0\"",
+     "casilla": ""
+    },
+    {
+     "n": 4,
+     "pos": "7",
+     "lon": "4",
+     "tipo": "An",
+     "desc": "Ejercicio devengo. (AAAA)",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 5,
+     "pos": "11",
+     "lon": "2",
+     "tipo": "An",
+     "desc": "Período. (PP)",
+     "contenido": "1T\" … \"4T\"",
+     "casilla": ""
+    },
+    {
+     "n": 6,
+     "pos": "13",
+     "lon": "5",
+     "tipo": "An",
+     "desc": "Constante.",
+     "contenido": "\"0000>\"",
+     "casilla": ""
+    },
+    {
+     "n": 7,
+     "pos": "18",
+     "lon": "5",
+     "tipo": "An",
+     "desc": "Constante",
+     "contenido": "\"<AUX>\"",
+     "casilla": ""
+    },
+    {
+     "n": 8,
+     "pos": "23",
+     "lon": "70",
+     "tipo": "An",
+     "desc": "Reservado para la Administración. Rellenar con blancos",
+     "contenido": "BLANCOS",
+     "casilla": ""
+    },
+    {
+     "n": 9,
+     "pos": "93",
+     "lon": "4",
+     "tipo": "An",
+     "desc": "Versión del Programa (Nota 1)",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 10,
+     "pos": "97",
+     "lon": "4",
+     "tipo": "An",
+     "desc": "Reservado para la Administración. Rellenar con blancos",
+     "contenido": "BLANCOS",
+     "casilla": ""
+    },
+    {
+     "n": 11,
+     "pos": "101",
+     "lon": "9",
+     "tipo": "An",
+     "desc": "NIF Empresa Desarrollo (Nota 1)",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 12,
+     "pos": "110",
+     "lon": "213",
+     "tipo": "An",
+     "desc": "Reservado para la Administración. Rellenar con blancos",
+     "contenido": "BLANCOS",
+     "casilla": ""
+    },
+    {
+     "n": 13,
+     "pos": "323",
+     "lon": "6",
+     "tipo": "An",
+     "desc": "Constante",
+     "contenido": "\"</AUX>\"",
+     "casilla": ""
+    },
+    {
+     "n": 14,
+     "pos": "329",
+     "lon": "Variable",
+     "tipo": "An",
+     "desc": "Contenido del fichero. Aquí se debe incluir el contenido de las páginas correspondientes a la declaración según el formato descrito para cada página en este mismo documento",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 15,
+     "pos": "***",
+     "lon": "18",
+     "tipo": "An",
+     "desc": "Constante. </T1230+Ejercicio+periodo+0000>",
+     "contenido": "\"</T1300AAAAPP0000>\"",
+     "casilla": ""
+    }
+   ]
+  },
+  {
+   "hoja": "DR 13001",
+   "total": 600,
+   "campos": [
+    {
+     "n": 1,
+     "pos": "1",
+     "lon": "2",
+     "tipo": "An",
+     "desc": "Inicio del identificador de modelo y página",
+     "contenido": "Constante \"<T\"",
+     "casilla": ""
+    },
+    {
+     "n": 2,
+     "pos": "3",
+     "lon": "3",
+     "tipo": "Num",
+     "desc": "Modelo",
+     "contenido": "Constante \"130\"",
+     "casilla": ""
+    },
+    {
+     "n": 3,
+     "pos": "6",
+     "lon": "2",
+     "tipo": "Num",
+     "desc": "Página",
+     "contenido": "Constante \"01\"",
+     "casilla": ""
+    },
+    {
+     "n": 4,
+     "pos": "8",
+     "lon": "4",
+     "tipo": "An",
+     "desc": "Fin de identificador de modelo",
+     "contenido": "Constante \"000>\"",
+     "casilla": ""
+    },
+    {
+     "n": 5,
+     "pos": "12",
+     "lon": "1",
+     "tipo": "A",
+     "desc": "Indicador de página complementaria",
+     "contenido": "En blanco",
+     "casilla": ""
+    },
+    {
+     "n": 6,
+     "pos": "13",
+     "lon": "1",
+     "tipo": "A",
+     "desc": "Tipo de declaración",
+     "contenido": "Ver nota 1",
+     "casilla": ""
+    },
+    {
+     "n": 7,
+     "pos": "14",
+     "lon": "9",
+     "tipo": "An",
+     "desc": "Declarante (1). Sujeto pasivo. NIF",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 8,
+     "pos": "23",
+     "lon": "60",
+     "tipo": "An",
+     "desc": "Declarante (1). Sujeto pasivo. Apellidos",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 9,
+     "pos": "83",
+     "lon": "20",
+     "tipo": "An",
+     "desc": "Declarante (1). Sujeto pasivo. Nombre",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 10,
+     "pos": "103",
+     "lon": "4",
+     "tipo": "Num",
+     "desc": "Devengo (2). Ejercicio",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 11,
+     "pos": "107",
+     "lon": "2",
+     "tipo": "An",
+     "desc": "Devengo (2). Periodo",
+     "contenido": "\"1T\" … \"4T\"",
+     "casilla": ""
+    },
+    {
+     "n": 12,
+     "pos": "109",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [01] Ingresos computables correspondientes al conjunto …",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "01"
+    },
+    {
+     "n": 13,
+     "pos": "126",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [02] Gastos fiscalmente deducibles (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "02"
+    },
+    {
+     "n": 14,
+     "pos": "143",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [03 ]Rendimiento neto ([01] - [02]).",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "03"
+    },
+    {
+     "n": 15,
+     "pos": "160",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [04] 20 por 100 del importe de la casilla [03].",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "04"
+    },
+    {
+     "n": 16,
+     "pos": "177",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [05] A deducir : De los trim. anteriores, suma de los importes (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "05"
+    },
+    {
+     "n": 17,
+     "pos": "194",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [06] A deducir: Retenciones e ingresos a cta. soportados (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "06"
+    },
+    {
+     "n": 18,
+     "pos": "211",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). I. Actividades econ. Estim. Directa - [07] Pago fraccionado previo del trimestre ([04]-[05]-[06])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "07"
+    },
+    {
+     "n": 19,
+     "pos": "228",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). II. Actividades agrícolas, ganaderas, etc. - [08] Volumen de ingresos del trimestre (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "08"
+    },
+    {
+     "n": 20,
+     "pos": "245",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). II. Actividades agrícolas, ganaderas, etc. - [09] 2 por 100 del importe de la casilla [08]",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "09"
+    },
+    {
+     "n": 21,
+     "pos": "262",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). II. Actividades agrícolas, ganaderas, etc. - [10] A deducir: Retenciones e Ingresos a cuenta (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "10"
+    },
+    {
+     "n": 22,
+     "pos": "279",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). II. Actividades agrícolas, ganaderas, etc. - [11] Pago fraccionado previo del trimestre (…) ([09]-[10])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "11"
+    },
+    {
+     "n": 23,
+     "pos": "296",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). III. Total Liquidación - [12] Suma de pagos fraccionados del trimestre ([07]+[11])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "12"
+    },
+    {
+     "n": 24,
+     "pos": "313",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). III. Total Liquidación - [13] A deducir: Minorac. por aplic. de la deducc. art. 110,3 del Reglam. del Impto.",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "13"
+    },
+    {
+     "n": 25,
+     "pos": "330",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). III. Total Liquidación - [14] Diferencia ([12]-[13])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "14"
+    },
+    {
+     "n": 26,
+     "pos": "347",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). III. Total Liquidación - [15] A deducir: Resultados negativos ejercicios anteriores",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "15"
+    },
+    {
+     "n": 27,
+     "pos": "364",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). III. Total Liquidación - [16] A deducir: cantidades al pago adquis. o rehab. vivienda habitual (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "16"
+    },
+    {
+     "n": 28,
+     "pos": "381",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). III. Total Liquidación - [17] Total ([14]-[15]-[16])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "17"
+    },
+    {
+     "n": 29,
+     "pos": "398",
+     "lon": "17",
+     "tipo": "Num",
+     "desc": "Liquidación (3). III. Total Liquidación - [18] A deducir (exclus. complementaria) Resultado anteriores liquidaciones (…)",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "18"
+    },
+    {
+     "n": 30,
+     "pos": "415",
+     "lon": "17",
+     "tipo": "N",
+     "desc": "Liquidación (3). III. Total Liquidación - [19] Resultado de la autoliquidación ([17]-[18])",
+     "contenido": "[quince enteros + dos decimales]",
+     "casilla": "19"
+    },
+    {
+     "n": 31,
+     "pos": "432",
+     "lon": "1",
+     "tipo": "An",
+     "desc": "Declaración complementaria.",
+     "contenido": "blanco o \"X\"",
+     "casilla": ""
+    },
+    {
+     "n": 32,
+     "pos": "433",
+     "lon": "13",
+     "tipo": "An",
+     "desc": "Número de justificante de la declaración anterior",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 33,
+     "pos": "446",
+     "lon": "34",
+     "tipo": "An",
+     "desc": "Domiciliación IBAN",
+     "contenido": "",
+     "casilla": ""
+    },
+    {
+     "n": 34,
+     "pos": "480",
+     "lon": "96",
+     "tipo": "An",
+     "desc": "Reservado AEAT",
+     "contenido": "En blanco",
+     "casilla": ""
+    },
+    {
+     "n": 35,
+     "pos": "576",
+     "lon": "13",
+     "tipo": "An",
+     "desc": "Reservado para la Administración. Sello electronico",
+     "contenido": "En blanco",
+     "casilla": ""
+    },
+    {
+     "n": 36,
+     "pos": "589",
+     "lon": "12",
+     "tipo": "An",
+     "desc": "Indicador de fin de registro.",
+     "contenido": "Constante \"</T13001000>\"",
+     "casilla": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../aspecto/comun.css"><link rel="stylesheet" href="../aspecto/c/estilo.css"><link rel="stylesheet" href="niveles.css">
+<title>Niveles: el mismo programa para quien empieza y para un despacho</title></head><body class="diseno">
+<h1>Niveles: el mismo programa para quien empieza y para un despacho</h1>
+<p>Propuesta del 21-dic. Un solo programa y un solo cálculo; el nivel cambia <b>qué se ve</b>, <b>cómo se dice</b> y <b>cuánta guía hay</b>.
+Datos inventados; el nivel se cambia en la barra negra de arriba.</p>
+<div class="abrir"><a href="inicio.html?nivel=1">Inicio</a><a href="trimestre.html?nivel=1">Trimestre</a></div>
+
+<h2>Los cuatro niveles</h2>
+<table><thead><tr><th></th><th>Paso a paso<br><small class="tenue">principiante</small></th><th>Sencillo<br><small class="tenue">aficionado</small></th>
+<th>Completo<br><small class="tenue">semiprofesional</small></th><th>Profesional</th></tr></thead><tbody>
+<tr><th>Quién es</th><td>Acaba de darse de alta. No sabe qué es un 303.</td><td>Autónomo que se lo lleva él mismo hace años: sabe qué paga, no las casillas.</td>
+<td>Lleva sus cuentas o las de una pyme; conoce cada modelo y sus casillas.</td><td>Despacho o asesor con cartera de clientes.</td></tr>
+<tr><th>Qué se ve</th><td>Inicio, gastos, hacer una factura e impuestos del trimestre.</td><td>Más «Para decidir», banco, año y tesorería.</td>
+<td>Todo lo de su régimen: contabilidad, almacén, copias.</td><td>Más lo del despacho, SII, SPFE, ficheros para la sede, validar, diario.</td></tr>
+<tr><th>Cómo se dice</th><td>Frases: «has cobrado tanto de IVA y pagado tanto». El modelo, entre paréntesis.</td><td>Nombre llano con el modelo al lado; casillas sin número.</td>
+<td>Modelos y casillas con su número, como ahora.</td><td>Igual, con claves, cuentas y normas.</td></tr>
+<tr><th>Cuánta guía</th><td>Una cifra, una fecha y los pasos por orden; una cosa cada vez.</td><td>Explicación arriba de cada pantalla y «cómo se presenta».</td>
+<td>Al pulsar una casilla, de dónde sale.</td><td>Ninguna; atajos y densidad.</td></tr>
+<tr><th>Avisos</th><td colspan="4">«Antes de presentar» y «Revisa» salen siempre, en todos los niveles. Solo «Para saber» se pliega en «Paso a paso».</td></tr>
+<tr><th>Salida</th><td colspan="2">«Prepararlo todo para enseñárselo a un asesor» (la entrega que ya existe).</td><td colspan="2">Exportar a otros programas, agente por MCP.</td></tr>
+</tbody></table>
+
+<h2>Lo que no cambia con el nivel</h2>
+<ul><li><b>Las cuentas.</b> Las mismas casillas, avisos y ficheros; el nivel es solo la pantalla. Las pruebas y los casos calculados a mano valen para los cuatro.</li>
+<li><b>Lo grave.</b> Ningún nivel esconde un aviso «Antes de presentar» ni una pantalla donde haya algo esperando en «Para decidir».</li>
+<li><b>Lo que le toca al cliente.</b> Eso sigue saliendo del régimen (módulos, recargo, sociedad…); el nivel recorta sobre eso, nunca añade.</li>
+<li><b>Nada se cierra con llave.</b> Ctrl + K llega a todo y un enlace directo a una pantalla siempre abre. El nivel no es un permiso (eso son los
+usuarios del despacho: titular, contable, consulta) ni lo que se ha pagado (eso es la licencia).</li></ul>
+
+<h2>Cómo se elige</h2>
+<ul><li>Es de la <b>persona</b>, no de la carpeta: en el ordenador de un autónomo, junto a los últimos abiertos; en un despacho, en cada usuario.</li>
+<li>La primera vez, la puerta hace dos preguntas («¿Llevas las cuentas de otras personas?», «¿Has presentado tú algún trimestre?») y propone uno. En un despacho, «Profesional».</li>
+<li>Se cambia al pie del menú («Cómo lo quieres ver»), al lado de «Aspecto», en cualquier momento.</li>
+<li>Si el negocio tiene algo que no cabe en un nivel bajo (prorrata, ventas a la UE, bienes de inversión, sociedad), el programa lo dice y ofrece subir: no lo esconde.</li></ul>
+
+<h2>Cómo se haría</h2>
+<ul><li>Una sola tabla (<code>niveles</code>): cada pantalla, apartado y renglón, desde qué nivel sale. El menú y las pantallas la leen de <code>/api/perfil</code>, como ya hacen con el régimen.</li>
+<li>Dos textos por casilla y por aviso (el técnico de ahora y el llano), en un solo sitio, para que también los use el agente al explicar.</li>
+<li>«Paso a paso» es lo único nuevo de verdad: el inicio con los pasos (sale de «Para decidir», que ya ordena por gravedad) y el trimestre por pasos.</li>
+<li>Comprobación: las capturas de perfiles, una vez más por nivel, y una prueba de que ningún nivel deja fuera un aviso grave.</li></ul>
+</body></html>

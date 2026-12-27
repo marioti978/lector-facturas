@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venir de otro programa</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Venir de otro programa</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/trimestre">Trimestre</a> <a href="/anual">Año</a></p>
+</header>
+<main id="venir" inert>
+  <p>Si hasta ahora lo llevaba otro programa o una gestoría, deja aquí lo que te den. Se mira qué es cada fichero, qué trae de cada trimestre y
+    si cuadra con lo que se presentó. No se guarda nada hasta que pulses «Traerlo», y antes se hace una copia de los datos.</p>
+  <ol id="lo-que-hace-falta">
+    <li><b>Lo que ya se presentó este año</b>: los PDF que da Hacienda al presentar el 303, el 130, el 111 y el 115 o, en módulos, los ficheros de cada
+      declaración (.txt). Con ellos se sigue donde lo dejaron: lo que ya se ha pagado a cuenta y el IVA que quedó a compensar.</li>
+    <li><b>Los libros registro, en Excel</b>: el del IVA y el del IRPF (ventas e ingresos, compras y gastos). Todos los programas los sacan en el
+      formato de Hacienda; si lo llevabas en una hoja de cálculo, también vale, con un título en cada columna, y de Contasimple, su
+      <a href="/ayuda#de-contasimple">«Exportación avanzada»</a>. De ellos salen las ventas, las compras y los gastos de esos meses, que hacen falta para los
+      resúmenes del año y la renta.</li>
+  </ol>
+  <p class="tenue">Sin los libros se puede seguir con los trimestres que vienen; lo presentado sí hace falta.
+    <a href="/ayuda#venir-de-otro">De dónde se saca cada cosa</a></p>
+  <div id="barra">
+    <button type="button" id="elegir">Elegir los ficheros</button>
+    <input type="file" id="archivo" accept=".pdf,.xlsx,.xlsm,.xls,.csv,.txt,.htm,.html" multiple hidden>
+    <span class="tenue" id="mirando" role="status"></span>
+    <span class="tenue" id="arrastrar">También puedes arrastrarlos hasta aquí.</span>
+  </div>
+  <ul id="dejados"></ul>
+  <section id="como-es" hidden>
+    <h2>Cómo es el negocio</h2>
+    <p id="como-dicho"></p>
+    <div id="como">
+      <label data-llano="¿De quién es el negocio?">Forma<select name="forma"></select></label>
+      <label data-llano="Cómo pagas el IVA">Régimen de IVA<select name="regimen_iva"></select></label>
+      <label data-llano="Cómo calculas el IRPF">Método del IRPF<select name="metodo_irpf"></select></label>
+      <label data-llano="¿Pagas el IVA cuando cobras? (criterio de caja)">Criterio de caja<select name="criterio_caja"></select></label>
+    </div>
+    <p class="tenue" id="como-se-sabe"></p>
+  </section>
+  <section id="lo-que-traen" hidden>
+    <h2>Lo que traen</h2>
+    <ul id="avisos-venir" class="avisos-plazo"></ul>
+    <div class="tabla" id="por-trimestres"></div>
+    <label class="marca" id="con-lo-escrito" hidden><input type="checkbox" id="sustituir"><span>Cambiar lo que ya hay por lo de estos libros: todas las ventas y los gastos sin
+      factura escritos en esos trimestres, y las compras que vinieron de otro libro y no has corregido</span></label>
+    <p><button type="button" id="traer" class="si">Traerlo</button> <button type="button" id="vaciar" class="usar">Quitarlo todo</button></p>
+  </section>
+  <section id="traido" hidden>
+    <h2>Hecho</h2>
+    <ul id="contado"></ul>
+    <h2 id="titulo-queda">Lo que queda por hacer</h2>
+    <ul id="queda"></ul>
+    <p><span id="seguir"></span> <button type="button" id="deshacer" class="usar">Deshacerlo</button></p>
+  </section>
+  <p class="tenue" id="de-contabilidad" hidden>Si llevas la contabilidad por partida doble, los saldos con que empieza el año se traen aparte, del balance
+    de sumas y saldos de aquel programa: en <a href="/contabilidad">«Contabilidad»</a>, «Traer los saldos de otro programa».</p>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/venir.js"></script>
+</body>
+</html>

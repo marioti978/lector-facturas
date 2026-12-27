@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Inicio</h1>
+  <p class="ir"><a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="resumen" inert>
+  <div id="paso" hidden></div>
+  <section>
+    <h2>Lo que toca presentar</h2>
+    <ul id="plazos"></ul>
+    <details id="marcados" hidden><summary></summary><ul></ul></details>
+    <p id="de-otro" hidden>¿Antes lo llevaba una gestoría u otro programa? <a href="/venir">Trae lo que ya está hecho</a>: lo presentado, las ventas y las compras.</p>
+    <p id="nota" class="tenue"></p>
+    <p class="tenue"><a id="al-calendario" href="/api/plazos.ics" download="Plazos.ics">Llevarlos a tu calendario</a>: los del próximo año, con un aviso una semana
+      antes y otro la víspera. Van los modelos y los días, sin importes. <a href="/ayuda#plazos-al-calendario">Cómo se hace</a></p>
+  </section>
+  <section>
+    <h2>Lo que queda por mirar</h2>
+    <ul id="pendiente"></ul>
+  </section>
+  <section id="copias">
+    <h2>Copias de los datos</h2>
+    <p class="tenue">Una al día al abrir el programa y otra antes de cada cambio grande. Volver a una deja todo como estaba entonces, salvo
+      las facturas emitidas, que no se pueden deshacer. Antes de volver se hace otra copia, así que también se puede deshacer. Están en la misma carpeta: por si se estropea el
+      ordenador, guarda de vez en cuando la carpeta entera en otro sitio (un disco USB, por ejemplo).</p>
+    <ul id="lista-copias"></ul>
+    <p><button type="button" id="copiar" class="usar">Hacer una copia ahora</button></p>
+  </section>
+  <section id="conservar">
+    <h2>Entregar los datos</h2>
+    <p class="tenue">Todo lo del negocio en un ZIP (las facturas tal como llegaron, sus libros en Excel, la base de datos, cada tabla en CSV y lo preparado), para
+      guardarlo en otro sitio o dárselo a quien lo pida (al cambiar de gestoría, por ejemplo). Se guarda junto a su carpeta, no dentro.</p>
+    <p id="plazo-conservar"></p>
+    <ul id="avisos-conservar" class="tenue"></ul>
+    <p><button type="button" id="entregar" class="usar">Preparar la entrega</button></p>
+    <p id="entregas" class="tenue"></p>
+  </section>
+  <section id="el-negocio">
+    <h2>El negocio</h2>
+    <p class="tenue">Como sale en las facturas que emites, en los libros y en lo que se prepara para Hacienda. <a href="/ayuda#nombre-y-nif">Cuándo se puede cambiar</a></p>
+    <form id="quien-es">
+      <label>Nombre o razón social<input name="nombre" maxlength="120" required></label>
+      <label>NIF<input name="nif" maxlength="20" required></label>
+      <button type="submit" class="usar">Guardar</button>
+    </form>
+  </section>
+  <p id="traer-libros" class="tenue" hidden>¿Tienes ventas, compras o lo ya presentado en otro programa, en una gestoría o en un Excel? Se traen en <a href="/venir">«Venir de otro programa»</a>.</p>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/resumen.js"></script>
+</body>
+</html>

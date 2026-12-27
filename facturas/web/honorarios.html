@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honorarios</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Honorarios</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/emitir">Emitir</a> <a href="/honorarios">Honorarios</a></p>
+</header>
+<main id="honorarios" inert>
+  <section>
+    <h2>Por facturar</h2>
+    <p>Cada periodo ya empezado de cada cliente, con su cuota. Se emiten desde esta carpeta, la del despacho, con VERI*FACTU como cualquier
+      factura: revisa la lista antes. La de un periodo ya acabado lleva su último día como fecha de la operación.</p>
+    <div id="pendientes"></div>
+  </section>
+  <section>
+    <h2>Facturado</h2>
+    <p>La transferencia que nombra la factura y es de su importe la cobra sola, al añadir el extracto en «Banco»; la que solo nombra al cliente se propone. De lo
+      demás, marca el día. Lo que pasa de <span id="vencida"></span> días sin cobrar sale en el tablero del despacho.</p>
+    <div id="emitidas"></div>
+  </section>
+  <section>
+    <h2>Remesa SEPA (cobro domiciliado)</h2>
+    <p>Lo facturado sin cobrar a clientes con domiciliación (IBAN y mandato SEPA firmado) va en una remesa de adeudos directos: un fichero
+      XML (pain.008) para subir a la banca electrónica del despacho, con la fecha de cargo. Cuando el banco la abone, se marca y sus
+      facturas quedan cobradas. Un recibo devuelto se marca desde el día del cargo, aquí o en «Banco», y su factura vuelve a estar sin cobrar.</p>
+    <form id="acreedor" class="fila" autocomplete="off">
+      <label>IBAN del despacho<input name="iban" size="30"></label>
+      <label>BIC (opcional)<input name="bic" size="12"></label>
+      <label>Sufijo del acreedor (lo da el banco)<input name="sufijo" size="4" placeholder="000"></label>
+      <button type="submit" class="usar">Guardar la cuenta</button>
+    </form>
+    <div id="remesar"></div>
+    <div id="remesas"></div>
+  </section>
+  <section>
+    <h2>Cuota de cada cliente</h2>
+    <p>Importe sin IVA de cada periodo. Al cambiarlo se pregunta desde cuándo vale: lo de antes sigue a su precio, también lo que esté sin facturar. La
+      retención, si el despacho es un profesional (persona física) y el cliente una empresa o un
+      profesional: 15 % (7 % los tres primeros años). El domicilio, si no se escribe, el que tiene puesto el cliente para emitir. Para
+      domiciliar: su IBAN, la referencia del mandato SEPA que firmó y su fecha.</p>
+    <div id="cuotas"></div>
+  </section>
+  <p id="limites">Borrador para revisar: no es asesoría fiscal ni contable, y el programa no presenta nada.</p>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/honorarios.js"></script>
+</body>
+</html>

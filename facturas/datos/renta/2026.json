@@ -1,0 +1,920 @@
+{
+ "año": 2026,
+ "fuentes": {
+  "modelo": "Orden HAC/277/2026 (BOE-A-2026-7041), modelo 100 del ejercicio 2025: las casillas; el de 2026 aún no está aprobado",
+  "ley": "Ley 35/2006 del IRPF, texto consolidado (arts. 32, 56 a 61, 63, 66, 74 y 76): https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+  "rdl_43_2026": "RDL 43/2026 (BOE-A-2026-24701): difícil justificación del 10 % con tope de 3.000 € y reducción de módulos del 10 % en 2026 (pendiente de convalidar)",
+  "comunidades": "Manual práctico de Renta 2025 (AEAT), cap. 14 y 15, y «Tributación Autonómica. Medidas 2026» (Ministerio de Hacienda); comprobado a 20-12-2026",
+  "deducciones": "Ley 35/2006, arts. 52 (planes), 81 (maternidad), 81 bis (familia), 84 (conjunta) y 69.1; Ley 49/2002, art. 19 (donativos): textos consolidados del BOE a 20-12-2026"
+ },
+ "estatal": {
+  "general": [
+   [
+    12450,
+    9.5
+   ],
+   [
+    20200,
+    12
+   ],
+   [
+    35200,
+    15
+   ],
+   [
+    60000,
+    18.5
+   ],
+   [
+    300000,
+    22.5
+   ],
+   [
+    null,
+    24.5
+   ]
+  ],
+  "ahorro": [
+   [
+    6000,
+    9.5
+   ],
+   [
+    50000,
+    10.5
+   ],
+   [
+    200000,
+    11.5
+   ],
+   [
+    300000,
+    13.5
+   ],
+   [
+    null,
+    15
+   ]
+  ]
+ },
+ "minimos": {
+  "contribuyente": 5550,
+  "mas65": 1150,
+  "mas75": 1400,
+  "descendientes": [
+   2400,
+   2700,
+   4000,
+   4500
+  ],
+  "menor3": 2800,
+  "ascendientes": 1150,
+  "ascendiente75": 1400,
+  "discapacidad": [
+   3000,
+   9000
+  ],
+  "asistencia": 3000
+ },
+ "reducciones": {
+  "dependiente": {
+   "fija": 2000,
+   "base": 6498,
+   "desde": 14047.5,
+   "hasta": 19747.5,
+   "coef": 1.14,
+   "otras_rentas": 6500,
+   "discapacidad": [
+    3500,
+    7750
+   ]
+  },
+  "bajas": {
+   "limite": 12000,
+   "hasta": 8000,
+   "importe": 1620,
+   "coef": 0.405,
+   "tope_con_trabajo": 3700
+  },
+  "inicio": {
+   "pct": 20,
+   "tope": 100000
+  },
+  "conjunta": {
+   "matrimonio": 3400,
+   "monoparental": 2150
+  },
+  "planes": {
+   "general": 1500,
+   "autonomos": 4250,
+   "pct": 30
+  }
+ },
+ "comunidades": {
+  "andalucia": {
+   "nombre": "Andalucía",
+   "escala": [
+    [
+     13000,
+     9.5
+    ],
+    [
+     21100,
+     12
+    ],
+    [
+     35200,
+     15
+    ],
+    [
+     60000,
+     18.5
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5790,
+    "mas65": 1200,
+    "mas75": 1460,
+    "descendientes": [
+     2510,
+     2820,
+     4170,
+     4700
+    ],
+    "menor3": 2920,
+    "ascendientes": 1200,
+    "ascendiente75": 1460,
+    "discapacidad": [
+     3130,
+     9390
+    ],
+    "asistencia": 3130
+   },
+   "norma": "Art. 23 (escala) y art. 3 (mínimos) Ley 5/2021, de 20 de octubre, de Tributos Cedidos de Andalucía; escala de 2025, sin cambio publicado para 2026",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-andalucia.html",
+   "duda": "El proyecto de Ley del Presupuesto de Andalucía para 2027 (en el Parlamento, sin publicar en BOJA a 20-dic-2026) baja 0,25 puntos los cuatro primeros tramos con efectos desde el 1-ene-2026 («escala_pendiente»). Las cifras salen de prensa y despachos; el texto oficial del proyecto no se pudo descargar. Si se publica antes de fin de año, la escala de 2026 será la pendiente.",
+   "escala_pendiente": [
+    [
+     13000,
+     9.25
+    ],
+    [
+     21100,
+     11.75
+    ],
+    [
+     35200,
+     14.75
+    ],
+    [
+     60000,
+     18.25
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "aragon": {
+   "nombre": "Aragón",
+   "escala": [
+    [
+     13072.5,
+     9.5
+    ],
+    [
+     21210,
+     12
+    ],
+    [
+     36960,
+     15
+    ],
+    [
+     52500,
+     18.5
+    ],
+    [
+     60000,
+     20.5
+    ],
+    [
+     80000,
+     23
+    ],
+    [
+     90000,
+     24
+    ],
+    [
+     130000,
+     25
+    ],
+    [
+     null,
+     25.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 110-1 Texto Refundido aprobado por Decreto Legislativo 1/2005, de 26 de septiembre (Aragón); Hacienda: Aragón no aprobó ninguna norma con efectos en 2026",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-aragon.html"
+  },
+  "asturias": {
+   "nombre": "Principado de Asturias",
+   "escala": [
+    [
+     12450,
+     9
+    ],
+    [
+     17707.2,
+     12
+    ],
+    [
+     33007.2,
+     14
+    ],
+    [
+     53407.2,
+     19.2
+    ],
+    [
+     70000,
+     21.5
+    ],
+    [
+     90000,
+     22.5
+    ],
+    [
+     175000,
+     25
+    ],
+    [
+     null,
+     26
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 6105,
+    "mas65": 1265,
+    "mas75": 1540,
+    "descendientes": [
+     2640,
+     2970,
+     4400,
+     4950
+    ],
+    "menor3": 3080,
+    "ascendientes": 1265,
+    "ascendiente75": 1540,
+    "discapacidad": [
+     3300,
+     9900
+    ],
+    "asistencia": 3300
+   },
+   "norma": "Art. 2 Texto Refundido aprobado por Decreto Legislativo 2/2014, de 22 de octubre, en la redacción de la Ley del Principado de Asturias 3/2025, de 19 de noviembre (con efectos ya en 2025)",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-principado-asturias.html",
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "baleares": {
+   "nombre": "Illes Balears",
+   "escala": [
+    [
+     10000,
+     9
+    ],
+    [
+     18000,
+     11.25
+    ],
+    [
+     30000,
+     14.25
+    ],
+    [
+     48000,
+     17.5
+    ],
+    [
+     70000,
+     19
+    ],
+    [
+     90000,
+     21.75
+    ],
+    [
+     120000,
+     22.75
+    ],
+    [
+     175000,
+     23.75
+    ],
+    [
+     null,
+     24.75
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5550,
+    "mas65": 1820,
+    "mas75": 1540,
+    "descendientes": [
+     2400,
+     2970,
+     4400,
+     4950
+    ],
+    "menor3": 2800,
+    "ascendientes": 1265,
+    "ascendiente75": 1540,
+    "discapacidad": [
+     3300,
+     9900
+    ],
+    "asistencia": 3300
+   },
+   "norma": "Arts. 1 (escala) y 2 (mínimos) Texto Refundido aprobado por Decreto Legislativo 1/2014, de 6 de junio (Illes Balears)",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-illes-balears.html",
+   "nota": "Mínimo del contribuyente: 5.550 si tiene 65 años o menos; si tiene más de 65, la norma sube el general a 6.105 y le suma 1.265 (7.370 en total), y +1.540 más de 75. Por eso «mas65» es 1.820 (555 + 1.265). Primer descendiente y menor de 3 años: estatales.",
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "canarias": {
+   "nombre": "Canarias",
+   "escala": [
+    [
+     13748,
+     9
+    ],
+    [
+     19422,
+     11.5
+    ],
+    [
+     35924,
+     14
+    ],
+    [
+     57566,
+     18.5
+    ],
+    [
+     93268,
+     23.5
+    ],
+    [
+     123745,
+     25
+    ],
+    [
+     null,
+     26
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5606,
+    "mas65": 1162,
+    "mas75": 1414,
+    "descendientes": [
+     2424,
+     2727,
+     4040,
+     4545
+    ],
+    "menor3": 2828,
+    "ascendientes": 1162,
+    "ascendiente75": 1414,
+    "discapacidad": [
+     3030,
+     9090
+    ],
+    "asistencia": 3030
+   },
+   "norma": "Art. 18 bis (escala, redacción de la disp. final undécima de la Ley 9/2025, de 23 de diciembre, de Presupuestos de Canarias para 2026, BOC 29-12-2025) y art. 18 quater (mínimos) del Texto Refundido aprobado por Decreto Legislativo 1/2009, de 21 de abril",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-canarias.html",
+   "duda": "El Proyecto de Ley de Presupuestos de Canarias para 2027 (BOPC núm. 388, 3-nov-2026, en trámite) deflacta la escala con efecto desde el 1-ene-2026 («escala_pendiente», cifras del texto del proyecto). Si se aprueba y publica, la escala de 2026 será la pendiente. Además, el anexo I de Hacienda 2026 da el último tramo desde 121.200 €, contra 123.745 € del Manual 2025, KPMG y la Ley 9/2025: se ha tomado 123.745. En la escala del proyecto, la columna de cuota íntegra difiere en céntimos de la que sale de los tipos (1.265,78 frente a 1.265,76…).",
+   "escala_pendiente": [
+    [
+     14064,
+     9
+    ],
+    [
+     19869,
+     11.5
+    ],
+    [
+     36750,
+     14
+    ],
+    [
+     58890,
+     18.5
+    ],
+    [
+     95413,
+     23.5
+    ],
+    [
+     126591,
+     25
+    ],
+    [
+     null,
+     26
+    ]
+   ],
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "cantabria": {
+   "nombre": "Cantabria",
+   "escala": [
+    [
+     13000,
+     8.5
+    ],
+    [
+     21000,
+     11
+    ],
+    [
+     35200,
+     14.5
+    ],
+    [
+     60000,
+     18
+    ],
+    [
+     90000,
+     22.5
+    ],
+    [
+     null,
+     24.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 1 Texto Refundido de la Ley de Medidas Fiscales en materia de tributos cedidos, aprobado por Decreto Legislativo 62/2008, de 19 de junio (Cantabria)",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-cantabria.html"
+  },
+  "castilla_la_mancha": {
+   "nombre": "Castilla-La Mancha",
+   "escala": [
+    [
+     12450,
+     9.5
+    ],
+    [
+     20200,
+     12
+    ],
+    [
+     35200,
+     15
+    ],
+    [
+     60000,
+     18.5
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 13 bis Ley 8/2013, de 21 de noviembre, de Medidas Tributarias de Castilla-La Mancha",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-castilla-mancha.html"
+  },
+  "castilla_y_leon": {
+   "nombre": "Castilla y León",
+   "escala": [
+    [
+     12450,
+     9
+    ],
+    [
+     20200,
+     12
+    ],
+    [
+     35200,
+     14
+    ],
+    [
+     53407.2,
+     18.5
+    ],
+    [
+     null,
+     21.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 1 Texto Refundido aprobado por Decreto Legislativo 1/2013, de 12 de septiembre (Castilla y León); regula los mínimos con los mismos importes que el Estado",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-castilla-leon.html",
+   "nota": "El proyecto de ley de medidas para 2027 baja el primer tramo al 8,75 %, con efectos desde el 1-ene-2027 (no afecta a 2026)."
+  },
+  "cataluna": {
+   "nombre": "Cataluña",
+   "escala": [
+    [
+     12500,
+     9.5
+    ],
+    [
+     22000,
+     12.5
+    ],
+    [
+     33000,
+     16
+    ],
+    [
+     53000,
+     19
+    ],
+    [
+     90000,
+     21.5
+    ],
+    [
+     120000,
+     23.5
+    ],
+    [
+     175000,
+     24.5
+    ],
+    [
+     null,
+     25.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Arts. 611-1 (escala) y 611-2 (mínimo del contribuyente, igual al estatal) del libro sexto del Código tributario de Catalunya, Decreto Legislativo 1/2024, de 12 de marzo",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-cataluna.html"
+  },
+  "extremadura": {
+   "nombre": "Extremadura",
+   "escala": [
+    [
+     12450,
+     7.75
+    ],
+    [
+     20200,
+     9.75
+    ],
+    [
+     24200,
+     16
+    ],
+    [
+     35200,
+     17.5
+    ],
+    [
+     60000,
+     21
+    ],
+    [
+     80200,
+     23.5
+    ],
+    [
+     99200,
+     24
+    ],
+    [
+     120200,
+     24.5
+    ],
+    [
+     null,
+     25
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 1 Texto Refundido aprobado por Decreto Legislativo 1/2018, de 10 de abril, en la redacción de la Ley 2/2026, de 3 de agosto, de Presupuestos de Extremadura para 2026 (DOE núm. 149, 4-8-2026), con efectos desde el 1-ene-2026",
+   "fuente": "https://www.hacienda.gob.es/SGFAL/FinanciacionTerritorial/Autonomica/Capitulo-II-Tributacion-Autonomica-2026.pdf"
+  },
+  "galicia": {
+   "nombre": "Galicia",
+   "escala": [
+    [
+     12985.35,
+     9
+    ],
+    [
+     21068.6,
+     11.65
+    ],
+    [
+     35200,
+     14.9
+    ],
+    [
+     60000,
+     18.4
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5789,
+    "mas65": 1199,
+    "mas75": 1460,
+    "descendientes": [
+     2503,
+     2816,
+     4172,
+     4694
+    ],
+    "menor3": 2920,
+    "ascendientes": 1199,
+    "ascendiente75": 1460,
+    "discapacidad": [
+     3129,
+     9387
+    ],
+    "asistencia": 3129
+   },
+   "norma": "Art. 4 Texto Refundido aprobado por Decreto Legislativo 1/2011, de 28 de julio (Galicia); escala de 2025",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-galicia.html",
+   "duda": "La ley de medidas fiscales y administrativas para 2027, aprobada por el Parlamento de Galicia el 14-dic-2026 y aún sin publicar en el DOG, baja 0,25 puntos los cuatro primeros tramos con efectos desde el 1-ene-2026 («escala_pendiente», cifras del texto del proyecto en la web de la Xunta). Cuando salga en el DOG, la escala de 2026 será la pendiente; hay que comprobar que el texto final no cambió.",
+   "escala_pendiente": [
+    [
+     12985.35,
+     8.75
+    ],
+    [
+     21068.6,
+     11.4
+    ],
+    [
+     35200,
+     14.65
+    ],
+    [
+     60000,
+     18.15
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "madrid": {
+   "nombre": "Comunidad de Madrid",
+   "escala": [
+    [
+     13362.22,
+     8.5
+    ],
+    [
+     19004.63,
+     10.7
+    ],
+    [
+     35425.68,
+     12.8
+    ],
+    [
+     57320.4,
+     17.4
+    ],
+    [
+     null,
+     20.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5956.65,
+    "mas65": 1234.26,
+    "mas75": 1502.58,
+    "descendientes": [
+     2575.85,
+     2897.83,
+     4400,
+     4950
+    ],
+    "menor3": 3005.16,
+    "ascendientes": 1234.26,
+    "ascendiente75": 1502.58,
+    "discapacidad": [
+     3219.81,
+     9659.44
+    ],
+    "asistencia": 3219.81
+   },
+   "norma": "Arts. 1 (escala) y 1 bis (mínimos) Texto Refundido aprobado por Decreto Legislativo 1/2010, de 21 de octubre (Madrid)",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-madrid.html",
+   "nota": "La rebaja de medio punto anunciada en 2026 es para el ejercicio 2027.",
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "murcia": {
+   "nombre": "Región de Murcia",
+   "escala": [
+    [
+     12450,
+     9.5
+    ],
+    [
+     20200,
+     11.2
+    ],
+    [
+     34000,
+     13.3
+    ],
+    [
+     60000,
+     17.9
+    ],
+    [
+     null,
+     22.5
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": "estatales",
+   "norma": "Art. 2 Texto Refundido aprobado por Decreto Legislativo 1/2010, de 5 de noviembre (Región de Murcia); Hacienda: no aprobó ninguna norma con efectos en 2026",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-region-murcia.html"
+  },
+  "rioja": {
+   "nombre": "La Rioja",
+   "escala": [
+    [
+     12450,
+     8
+    ],
+    [
+     20200,
+     10.6
+    ],
+    [
+     35200,
+     13.6
+    ],
+    [
+     40000,
+     17.8
+    ],
+    [
+     50000,
+     18.3
+    ],
+    [
+     60000,
+     19
+    ],
+    [
+     120000,
+     24.5
+    ],
+    [
+     null,
+     27
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 5550,
+    "mas65": 1150,
+    "mas75": 1400,
+    "descendientes": [
+     2400,
+     2700,
+     4000,
+     4500
+    ],
+    "menor3": 2800,
+    "ascendientes": 1150,
+    "ascendiente75": 1400,
+    "discapacidad": [
+     3000,
+     9000
+    ],
+    "discapacidad_descendientes": [
+     3300,
+     9900
+    ],
+    "asistencia": 3000
+   },
+   "norma": "Arts. 31 (escala, redacción de la Ley 13/2023) y 31 bis (mínimo por discapacidad de descendientes) Ley 10/2017, de 27 de octubre (La Rioja)",
+   "fuente": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-general/gravamen-autonomico/comunidad-autonoma-rioja.html",
+   "nota": "Todos los mínimos son los estatales salvo la discapacidad de los descendientes: 3.300 / 9.900 («discapacidad_descendientes»); la asistencia sigue en 3.000. La Ley 9/2025 de La Rioja prevé deflactar escala y mínimos si el IPC de diciembre supera el 3 %, mediante una ley posterior: no hay ninguna para 2026.",
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  },
+  "valencia": {
+   "nombre": "Comunitat Valenciana",
+   "escala": [
+    [
+     12000,
+     8.8
+    ],
+    [
+     22000,
+     11.7
+    ],
+    [
+     32000,
+     14.6
+    ],
+    [
+     42000,
+     17
+    ],
+    [
+     52000,
+     19.4
+    ],
+    [
+     62000,
+     21.9
+    ],
+    [
+     72000,
+     24.4
+    ],
+    [
+     100000,
+     26.1
+    ],
+    [
+     150000,
+     27.35
+    ],
+    [
+     200000,
+     28.35
+    ],
+    [
+     null,
+     29.35
+    ]
+   ],
+   "ahorro": "estatal",
+   "minimos": {
+    "contribuyente": 6105,
+    "mas65": 1265,
+    "mas75": 1540,
+    "descendientes": [
+     2640,
+     2970,
+     4400,
+     4950
+    ],
+    "menor3": 3080,
+    "ascendientes": 1265,
+    "ascendiente75": 1540,
+    "discapacidad": [
+     3300,
+     9900
+    ],
+    "asistencia": 3300
+   },
+   "norma": "Art. 2 Ley 13/1997, de 23 de diciembre, en la redacción del art. 18 de la Ley 5/2026, de 31 de julio, de medidas fiscales (DOGV núm. 10425, 10-8-2026), con efectos desde el 1-ene-2026; la escala de 2027 sale de su disposición transitoria tercera. Los mínimos (art. 2 bis Ley 13/1997) no cambian",
+   "fuente": "https://boe.es/ccaa/dogv/2026/10425/r00001-00125.pdf",
+   "fuente_minimos": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c14-adecuacion-impuesto-circunstancias-personales/minimo-autonomico-personal-familiar/cuadro-minimos-personales-familiares-estatal-autonomicos.html"
+  }
+ },
+ "deducciones": {
+  "maternidad": 1200,
+  "guarderia": 1000,
+  "familia": 1200,
+  "por_hijo_de_mas": 600,
+  "donativos": {
+   "tramo": 250,
+   "pct_tramo": 80,
+   "pct_recurrente": 45,
+   "pct_resto": 40,
+   "limite": 10
+  }
+ }
+}

@@ -1,0 +1,49 @@
+<!doctype html><html lang="es" data-nivel="3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../aspecto/comun.css"><link rel="stylesheet" href="../aspecto/c/estilo.css"><link rel="stylesheet" href="niveles.css"><title>Niveles · Trimestre</title></head>
+<body class="op-c" data-pantalla="trimestre.html"><div class="maqueta"></div><nav id="secciones" aria-label="Secciones"></nav>
+<div class="hoja"><header><h1 data-llano="Impuestos del trimestre">Trimestre</h1><nav class="periodos" aria-label="Trimestre"><button data-llano="Ene-mar">1T</button><button data-llano="Abr-jun">2T</button><button data-llano="Jul-sep">3T</button><button aria-current="true" data-llano="Oct-dic">4T</button><select><option>2026</option></select></nav><button class="buscar" type="button"><span data-llano="Buscar…">Buscar o ir a…</span><kbd>Ctrl K</kbd></button></header><main id="trimestre"><div class="trabajo">
+<p class="camino" data-n="1"><b>1. Lo que has cobrado</b><span>2. Gastos sin factura</span><span>3. Datos de tu negocio</span><span>4. El resultado</span></p>
+<nav class="partes" aria-label="Partes" data-n="2 3 4"><button aria-current="true" data-llano="Lo cobrado">Ingresos <span>3</span></button><button>Gastos sin factura <span>2</span></button>
+<button>Tipo de gasto <span class="mal">1 sin tipo</span></button><button data-llano="Datos de tu negocio">Datos del año</button></nav>
+<p class="explica" data-n="1">Apunta aquí lo que has cobrado en el bar cada mes, <b>con el IVA incluido</b>: el programa separa el IVA. Las facturas que
+hagas desde «Hacer una factura» entran solas y no hay que apuntarlas.</p>
+<p class="explica" data-n="2 3 4">Lo que has cobrado este trimestre que no sale de facturas emitidas aquí: la caja de cada mes, por ejemplo.</p>
+<table class="tabla"><thead><tr><th>Fecha</th><th data-llano="Qué es">Concepto</th><th class="num" data-n="2 3 4">Base</th><th class="num" data-n="2 3 4">IVA</th><th class="num" data-llano="Cobrado, con IVA">Total</th></tr></thead><tbody>
+<tr><td>31/10/2026</td><td>Caja de octubre (10 %)</td><td class="num" data-n="2 3 4">8.420,00</td><td class="num" data-n="2 3 4">842,00</td><td class="num">9.262,00</td></tr>
+<tr><td>30/11/2026</td><td>Caja de noviembre (10 %)</td><td class="num" data-n="2 3 4">7.905,50</td><td class="num" data-n="2 3 4">790,55</td><td class="num">8.696,05</td></tr>
+<tr><td>20/12/2026</td><td>Caja de diciembre hasta hoy (10 %)</td><td class="num" data-n="2 3 4">9.640,00</td><td class="num" data-n="2 3 4">964,00</td><td class="num">10.604,00</td></tr></tbody>
+<tfoot><tr><td></td><td>Total</td><td class="num" data-n="2 3 4">25.965,50</td><td class="num" data-n="2 3 4">2.596,55</td><td class="num">28.562,05</td></tr></tfoot></table>
+<div class="botones" style="margin-top:10px"><button class="usar" type="button" data-llano="+ Apuntar otro cobro">+ Añadir una línea</button>
+<button class="principal" type="button" data-n="1">Siguiente: gastos sin factura →</button></div></div>
+<aside class="resultado">
+<ul class="avisos"><li class="aviso-antes"><span class="gravedad">Antes de presentar</span> <span data-llano="Hay 2 facturas de gastos sin mirar: todavía no cuentan y pagarías de más.">Facturas sin revisar, que no están en las cuentas (2).</span> <a href="#" data-n="1 2">Mirarlas</a></li>
+<li class="aviso-revisa"><span class="gravedad">Revisa</span> «Teléfonos Mar» llega cada mes y no hay nada de noviembre.</li>
+<li class="aviso-ojo" data-n="2 3 4"><span class="gravedad">Para saber</span> En el banco hay un cargo de este trimestre sin explicar (5,00 €).</li></ul>
+<details class="mas" data-n="1"><summary>1 cosa más, solo para que lo sepas</summary>En el banco hay un cargo de este trimestre sin explicar (5,00 €).</details>
+
+<section class="modelo"><h2 data-llano="IVA del trimestre · modelo 303">Modelo 303</h2><p class="cifra">1.284,52 € <span>a pagar</span></p>
+<p class="frase" data-n="1">Has cobrado <b>2.596,55 €</b> de IVA a tus clientes y has pagado <b>1.312,03 €</b> de IVA en tus compras. La diferencia es
+lo que le pagas a Hacienda. <a href="#">Ver las cuentas</a></p>
+<div data-n="2 3 4">
+<details class="renglon"><summary><i>27</i><span data-llano="IVA que has cobrado">Total IVA cobrado</span><b>2.596,55</b></summary><ul><li><small>31/10</small><span>Caja de octubre</span><b>842,00</b></li><li><small>30/11</small><span>Caja de noviembre</span><b>790,55</b></li><li><small>20/12</small><span>Caja de diciembre</span><b>964,00</b></li></ul></details>
+<div class="renglon" data-n="3 4"><div><i>28</i><span>Compras y gastos: base</span><b>11.920,30</b></div></div>
+<div class="renglon"><div><i>29</i><span data-llano="IVA que has pagado en tus compras">IVA que se deduce</span><b>1.312,03</b></div></div>
+<div class="renglon importante"><div><i>71</i><span data-llano="A pagar">Resultado</span><b>1.284,52</b></div></div></div></section>
+
+<section class="modelo"><h2 data-llano="IRPF a cuenta · modelo 130">Modelo 130</h2><p class="cifra">312,10 € <span>a pagar</span></p>
+<p class="frase" data-n="1">Es un adelanto de tu renta: el 20 % de lo que llevas ganado este año (<b>16.109,45 €</b>), menos lo que ya adelantaste
+en los tres trimestres anteriores. <a href="#">Ver las cuentas</a></p>
+<div data-n="2 3 4">
+<div class="renglon"><div><i>01</i><span data-llano="Lo cobrado desde enero">Ingresos desde enero</span><b>98.410,20</b></div></div>
+<div class="renglon"><div><i>02</i><span data-llano="Lo gastado desde enero">Gastos desde enero</span><b>82.300,75</b></div></div>
+<div class="renglon importante"><div><i>19</i><span data-llano="A pagar">Resultado</span><b>312,10</b></div></div></div></section>
+
+<section class="modelo" data-n="1 2"><h2>Lo que has retenido · modelos 111 y 115</h2><p class="cifra">351,00 € <span>a pagar</span></p>
+<p class="frase">180,00 € de las nóminas y 171,00 € del alquiler del local: lo descontaste al pagar y ahora se lo ingresas a Hacienda.</p></section>
+<section class="modelo" data-n="3 4"><h2>Modelos 111 y 115</h2>
+<div class="renglon"><div><i>28</i><span>111 · retenciones e ingresos a cuenta</span><b>180,00</b></div></div>
+<div class="renglon"><div><i>03</i><span>115 · retenciones del alquiler</span><b>171,00</b></div></div></section>
+
+<div class="botones"><button class="principal" type="button" data-llano="Preparar lo que hay que presentar">Preparar los Excel</button><button class="usar" type="button">Ya lo he presentado</button></div>
+<p class="enlaces" data-n="1 2"><a href="#">Cómo se presenta en la web de Hacienda, paso a paso</a></p>
+<p class="enlaces" data-n="4"><a href="#">Ficheros para la sede (303, 130, 111, 115)</a> · <a href="#">Validar en la AEAT</a> · <a href="#">Libros registro</a> · <a href="#">Diario del trimestre</a></p>
+</aside></main></div><script src="niveles.js"></script></body></html>

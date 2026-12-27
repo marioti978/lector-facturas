@@ -1,0 +1,65 @@
+{
+  "perfil": "Despacho con tres clientes (perfiles 1, 2 y 4), tres personas y el agente de cada una por MCP",
+  "año": 2026,
+  "despacho": {
+    "clientes.eva": [
+      "abogada",
+      "bar",
+      "tienda"
+    ],
+    "clientes.luis": [
+      "abogada",
+      "bar"
+    ],
+    "clientes.marta": [
+      "tienda"
+    ],
+    "proponer.eva": true,
+    "proponer.luis": true,
+    "proponer.marta": false,
+    "luis_ve_la_tienda": false,
+    "marta_propone": false,
+    "tablero.eva": 3,
+    "abogada.303.4T.71": 1449,
+    "abogada.130.4T.19": 103.58,
+    "bar.111.2T.28": 450,
+    "tienda.130.3T.19": 360.81,
+    "abogada.303.4T.09.explicada": [
+      1680,
+      3
+    ],
+    "abogada.por_revisar": [
+      [
+        "Papelería Ficticia SL",
+        [
+          "NIF del emisor no válido o no está"
+        ]
+      ]
+    ],
+    "antes_de_aceptar.303.4T.71": 1449,
+    "aceptadas": [
+      "aceptada",
+      "aceptada"
+    ],
+    "despues.303.4T.71": 1428,
+    "despues.130.4T.19": 85.58,
+    "despues.por_revisar": 0,
+    "registro.rechazadas": [
+      [
+        "agente:claude@luis",
+        "facturas"
+      ],
+      [
+        "agente:claude@marta",
+        "proponer_peticion"
+      ]
+    ],
+    "registro.sin_importes": true,
+    "propuesta.estado": "pendiente",
+    "propuesta2.estado": "pendiente"
+  },
+  "fuentes": {
+    "permisos": "docs/agente-mcp.md: titular, todo; contable, sus clientes, propone y decide; consulta, sus clientes, solo mirar (su agente no ve las herramientas de proponer). Cada llamada queda en registro.jsonl, sin importes.",
+    "cifras": "Las de los perfiles profesional, bar y recargo. Al aceptar la factura de papelería (100 + 21): el 303 del 4T baja 21 y el 130 del 4T se rehace a mano en CALCULO.md."
+  }
+}

@@ -1,0 +1,3337 @@
+{
+ "año": 2026,
+ "norma": "Orden HAC/1425/2025, de 9 de diciembre (BOE-A-2025-25272)",
+ "reduccion": 5,
+ "actividades": {
+  "419.1": {
+   "epigrafe": "419.1",
+   "actividad": "Industrias del pan y de la bollería",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 6248.22
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14530.89
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 49.13
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 629.86
+    }
+   ],
+   "exceso": 41602.3,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 1693.54
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 7.09
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 30.47
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 6
+  },
+  "419.2": {
+   "epigrafe": "419.2",
+   "actividad": "Industrias de la bollería, pastelería y galletas",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 6657.63
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13485.32
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 45.35
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 541.68
+    }
+   ],
+   "exceso": 33760.53,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3064.67
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 8.86
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 59.34
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 6
+  },
+  "419.3": {
+   "epigrafe": "419.3",
+   "actividad": "Industrias de elaboración de masas fritas",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4238.96
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 12301.18
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 25.82
+    }
+   ],
+   "exceso": 19670.55,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2550.92
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 10.63
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10,
+   "tope_personas": 6
+  },
+  "423.9": {
+   "epigrafe": "423.9",
+   "actividad": "Elaboración de patatas fritas, palomitas de maíz y similares",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4390.12
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 12723.18
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 26.45
+    }
+   ],
+   "exceso": 19670.55,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2550.92
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 10.63
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10,
+   "tope_personas": 6
+  },
+  "641": {
+   "epigrafe": "641",
+   "actividad": "Comercio al por menor de frutas, verduras, hortalizas y tubérculos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2387.18
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10581.66
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 57.94
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 88.18
+    },
+    {
+     "n": 5,
+     "definicion": "Carga elementos de transporte.",
+     "unidad": "Kilogramo.",
+     "importe": 1.01
+    }
+   ],
+   "exceso": 16867.67,
+   "tope_personas": 5
+  },
+  "642.1, 2, 3 y 4": {
+   "epigrafe": "642.1, 2, 3 y 4",
+   "actividad": "Comercio al por menor de carne y despojos; de productos y derivados cárnicos elaborados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2355.68
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10991.07
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 35.9
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 81.88
+    },
+    {
+     "n": 5,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 39.05
+    }
+   ],
+   "exceso": 21635.71,
+   "tope_personas": 5
+  },
+  "642.5": {
+   "epigrafe": "642.5",
+   "actividad": "Comercio al por menor de huevos, aves, conejos de granja, caza; y de productos derivados de los mismos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3382.36
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 11337.49
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 25.19
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 27.08
+    },
+    {
+     "n": 5,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 58.57
+    }
+   ],
+   "exceso": 20136.65,
+   "tope_personas": 4
+  },
+  "642.5 (Comerciantes minoristas matriculados en el epígrafe 642.5 por el asado de pollos)": {
+   "epigrafe": "642.5",
+   "actividad": "Comerciantes minoristas matriculados en el epígrafe 642.5 por el asado de pollos",
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado asado de pollos.",
+     "unidad": "Persona.",
+     "importe": 673.16
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 13.29
+    },
+    {
+     "n": 3,
+     "definicion": "Capacidad del asador.",
+     "unidad": "Pieza.",
+     "importe": 62.89
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10
+  },
+  "642.6": {
+   "epigrafe": "642.6",
+   "actividad": "Comercio al por menor, en casquerías, de vísceras y despojos procedentes de animales de abasto, frescos y congelados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2254.9
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 11098.14
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 27.71
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 69.28
+    },
+    {
+     "n": 5,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 35.9
+    }
+   ],
+   "exceso": 16237.81,
+   "tope_personas": 5
+  },
+  "643.1 y 2": {
+   "epigrafe": "643.1 y 2",
+   "actividad": "Comercio al por menor de pescados y otros productos de la pesca y de la acuicultura y de caracoles",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3823.25
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13296.36
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 36.53
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 113.37
+    },
+    {
+     "n": 5,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 Kwh.",
+     "importe": 28.98
+    }
+   ],
+   "exceso": 24551.97,
+   "tope_personas": 5
+  },
+  "644.1": {
+   "epigrafe": "644.1",
+   "actividad": "Comercio al por menor de pan, pastelería, confitería y similares y de leche y productos lácteos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado de fabricación.",
+     "unidad": "Persona.",
+     "importe": 6248.22
+    },
+    {
+     "n": 2,
+     "definicion": "Resto personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1058.17
+    },
+    {
+     "n": 3,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14530.89
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local de fabricación.",
+     "unidad": "Metro cuadrado.",
+     "importe": 49.13
+    },
+    {
+     "n": 5,
+     "definicion": "Resto superficie local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 34.01
+    },
+    {
+     "n": 6,
+     "definicion": "Resto superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 125.97
+    },
+    {
+     "n": 7,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 629.86
+    }
+   ],
+   "exceso": 43605.26,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2090.35
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 8.86
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 40.75
+    },
+    {
+     "n": 4,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 6
+  },
+  "644.2": {
+   "epigrafe": "644.2",
+   "actividad": "Despachos de pan, panes especiales y bollería",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado de fabricación.",
+     "unidad": "Persona.",
+     "importe": 6134.85
+    },
+    {
+     "n": 2,
+     "definicion": "Resto personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1039.27
+    },
+    {
+     "n": 3,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14266.34
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local de fabricación.",
+     "unidad": "Metro cuadrado.",
+     "importe": 48.5
+    },
+    {
+     "n": 5,
+     "definicion": "Resto superficie local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 33.38
+    },
+    {
+     "n": 6,
+     "definicion": "Resto superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 125.97
+    },
+    {
+     "n": 7,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 629.86
+    }
+   ],
+   "exceso": 42925.01,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2090.35
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 8.86
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 40.75
+    },
+    {
+     "n": 4,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 6
+  },
+  "644.3": {
+   "epigrafe": "644.3",
+   "actividad": "Comercio al por menor de productos de pastelería, bollería y confitería",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado de fabricación.",
+     "unidad": "Persona.",
+     "importe": 6367.89
+    },
+    {
+     "n": 2,
+     "definicion": "Resto personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1014.08
+    },
+    {
+     "n": 3,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 12912.15
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local de fabricación.",
+     "unidad": "Metro cuadrado.",
+     "importe": 43.46
+    },
+    {
+     "n": 5,
+     "definicion": "Resto superficie local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 34.01
+    },
+    {
+     "n": 6,
+     "definicion": "Resto superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 113.37
+    },
+    {
+     "n": 7,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 522.78
+    }
+   ],
+   "exceso": 33760.53,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3064.67
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 8.86
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del horno.",
+     "unidad": "100 decímetros cuadrados.",
+     "importe": 59.34
+    },
+    {
+     "n": 4,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 6
+  },
+  "644.6": {
+   "epigrafe": "644.6",
+   "actividad": "Comercio al por menor de masas fritas, con o sin coberturas o rellenos, patatas fritas, productos de aperitivos, frutos secos, golosinas, preparados de chocolate y bebidas refrescantes",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado de fabricación.",
+     "unidad": "Persona.",
+     "importe": 6852.88
+    },
+    {
+     "n": 2,
+     "definicion": "Resto personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2254.9
+    },
+    {
+     "n": 3,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13214.47
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local de fabricación.",
+     "unidad": "Metro cuadrado.",
+     "importe": 27.71
+    },
+    {
+     "n": 5,
+     "definicion": "Resto superficie local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 21.41
+    },
+    {
+     "n": 6,
+     "definicion": "Resto superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 36.53
+    }
+   ],
+   "exceso": 19670.55,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2550.92
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 10.63
+    },
+    {
+     "n": 3,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10,
+   "tope_personas": 6
+  },
+  "647.1": {
+   "epigrafe": "647.1",
+   "actividad": "Comercio al por menor de cualquier clase de productos alimenticios y de bebidas en establecimientos con vendedor",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1026.67
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10839.9
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 20.15
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 68.65
+    },
+    {
+     "n": 5,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 8.81
+    }
+   ],
+   "exceso": 15822.1,
+   "tope_personas": 5
+  },
+  "647.2 y 3": {
+   "epigrafe": "647.2 y 3",
+   "actividad": "Comercio al por menor de cualquier clase de productos alimenticios y de bebidas en régimen de autoservicio o mixto en establecimientos cuya sala de ventas tenga una superficie inferior a 400 metros cuadrados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1788.8
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10827.31
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 23.31
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 32.75
+    }
+   ],
+   "exceso": 25219.62,
+   "tope_personas": 4
+  },
+  "651.1": {
+   "epigrafe": "651.1",
+   "actividad": "Comercio al por menor de productos textiles, confecciones para el hogar, alfombras y similares y artículos de tapicería",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3010.74
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13812.85
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 38.42
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 35.28
+    },
+    {
+     "n": 5,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 107.07
+    }
+   ],
+   "exceso": 23638.67,
+   "tope_personas": 4
+  },
+  "651.2": {
+   "epigrafe": "651.2",
+   "actividad": "Comercio al por menor de toda clase de prendas para el vestido y tocado",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2569.83
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13995.51
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 49.13
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 56.69
+    }
+   ],
+   "exceso": 24848.0,
+   "tope_personas": 5
+  },
+  "651.3 y 5": {
+   "epigrafe": "651.3 y 5",
+   "actividad": "Comercio al por menor de lencería, corsetería y prendas especiales",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2198.21
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 11998.85
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 47.87
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 75.58
+    }
+   ],
+   "exceso": 19626.46,
+   "tope_personas": 3
+  },
+  "651.4": {
+   "epigrafe": "651.4",
+   "actividad": "Comercio al por menor de artículos de mercería y paquetería",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1902.18
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10291.93
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 28.98
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100kWh.",
+     "importe": 58.57
+    }
+   ],
+   "exceso": 14862.05,
+   "tope_personas": 4
+  },
+  "651.6": {
+   "epigrafe": "651.6",
+   "actividad": "Comercio al por menor de calzado, artículos de piel e imitación o productos sustitutivos, cinturones, carteras, bolsos, maletas y artículos de viaje en general",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3130.41
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13453.83
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 27.71
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 52.27
+    }
+   ],
+   "exceso": 24306.32,
+   "tope_personas": 5
+  },
+  "652.2 y 3": {
+   "epigrafe": "652.2 y 3",
+   "actividad": "Comercio al por menor de productos de droguería, perfumería y cosmética, limpieza, pinturas, barnices, disolventes, papeles y otros productos para la decoración y de productos químicos, y de artículos para la higiene y el aseo personal",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3722.48
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 12786.18
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 31.49
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 18.27
+    },
+    {
+     "n": 5,
+     "definicion": "Superficie del local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 55.43
+    }
+   ],
+   "exceso": 25333.0,
+   "tope_personas": 4
+  },
+  "653.1": {
+   "epigrafe": "653.1",
+   "actividad": "Comercio al por menor de muebles",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4075.2
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16200.02
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 50.39
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 16.38
+    }
+   ],
+   "exceso": 30718.31,
+   "tope_personas": 4
+  },
+  "653.2": {
+   "epigrafe": "653.2",
+   "actividad": "Comercio al por menor de material y aparatos eléctricos, electrónicos, electrodomésticos y otros aparatos de uso doméstico accionados por otro tipo de energía distinta de la eléctrica, así como muebles de cocina",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2884.77
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14656.86
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 100.78
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 36.53
+    },
+    {
+     "n": 5,
+     "definicion": "Superficie local no independiente.",
+     "unidad": "Metro cuadrado.",
+     "importe": 113.37
+    }
+   ],
+   "exceso": 26189.61,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado reparación.",
+     "unidad": "Persona.",
+     "importe": 5819.91
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie taller reparación.",
+     "unidad": "Metro cuadrado.",
+     "importe": 5.71
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 3
+  },
+  "653.3": {
+   "epigrafe": "653.3",
+   "actividad": "Comercio al por menor de artículos de menaje, ferretería, adorno, regalo, o reclamo (incluyendo bisutería y pequeños electrodomésticos)",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3709.88
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 15116.66
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 51.02
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 21.41
+    }
+   ],
+   "exceso": 24470.09,
+   "tope_personas": 4
+  },
+  "653.4 y 5": {
+   "epigrafe": "653.4 y 5",
+   "actividad": "Comercio al por menor de materiales de construcción, artículos y mobiliario de saneamiento, puertas, ventanas, persianas, etc",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3061.12
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16527.55
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 94.48
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 8.81
+    }
+   ],
+   "exceso": 26454.15,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 12317.71
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 239.74
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 9.1
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 3
+  },
+  "653.9": {
+   "epigrafe": "653.9",
+   "actividad": "Comercio al por menor de otros artículos para el equipamiento del hogar n.c.o.p",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4950.71
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 20061.07
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 81.88
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 39.68
+    }
+   ],
+   "exceso": 32765.35,
+   "tope_personas": 3
+  },
+  "654.2": {
+   "epigrafe": "654.2",
+   "actividad": "Comercio al por menor de accesorios y piezas de recambio para vehículos terrestres",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3098.92
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17018.84
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 201.55
+    },
+    {
+     "n": 4,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 617.26
+    }
+   ],
+   "exceso": 32815.74,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 15558.35
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 272.8
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 620.03
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 4
+  },
+  "654.5": {
+   "epigrafe": "654.5",
+   "actividad": "Comercio al por menor de toda clase de maquinaria (excepto aparatos del hogar, de oficina, médicos, ortopédicos, ópticos y fotográficos)",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 9422.71
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 18858.03
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 39.05
+    },
+    {
+     "n": 4,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 132.27
+    }
+   ],
+   "exceso": 31367.06,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 18021.89
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 74.41
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 82.66
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 3
+  },
+  "654.6": {
+   "epigrafe": "654.6",
+   "actividad": "Comercio al por menor de cubiertas, bandas o bandajes y cámaras de aire para toda clase de vehículos, excepto las actividades de comercio al por mayor de los artículos citados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2746.19
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14222.25
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 119.67
+    },
+    {
+     "n": 4,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 377.92
+    }
+   ],
+   "exceso": 26970.63,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 14152.98
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 206.67
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 372.02
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 4
+  },
+  "659.2": {
+   "epigrafe": "659.2",
+   "actividad": "Comercio al por menor de muebles de oficina y de máquinas y equipos de oficina",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4157.08
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16521.25
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 56.69
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 17.01
+    }
+   ],
+   "exceso": 30718.31,
+   "tope_personas": 4
+  },
+  "659.3": {
+   "epigrafe": "659.3",
+   "actividad": "Comercio al por menor de aparatos e instrumentos médicos, ortopédicos, ópticos y fotográficos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 7174.12
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 19273.74
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 119.67
+    },
+    {
+     "n": 4,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 1070.76
+    }
+   ],
+   "exceso": 35524.14,
+   "tope_personas": 3
+  },
+  "659.3 (Comerciantes minoristas matriculados en el epígrafe 659.3 por el servicio de recogida de negativos y otro material fotográfico impresionado para su procesado en laboratorio de terceros y la entrega de las correspondientes copias y ampliaciones)": {
+   "epigrafe": "659.3",
+   "actividad": "Comerciantes minoristas matriculados en el epígrafe 659.3 por el servicio de recogida de negativos y otro material fotográfico impresionado para su procesado en laboratorio de terceros y la entrega de las correspondientes copias y ampliaciones",
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado recogida material fotográfico.",
+     "unidad": "Persona.",
+     "importe": 14533.25
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 30.59
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4
+  },
+  "659.4 (Comercio al por menor de libros, periódicos, artículos de papelería y escritorio y artículos de dibujo y bellas artes, excepto en quioscos situados en la vía pública)": {
+   "epigrafe": "659.4",
+   "actividad": "Comercio al por menor de libros, periódicos, artículos de papelería y escritorio y artículos de dibujo y bellas artes, excepto en quioscos situados en la vía pública",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4648.37
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17176.3
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 57.94
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 30.86
+    },
+    {
+     "n": 5,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 535.38
+    }
+   ],
+   "exceso": 25207.02,
+   "tope_personas": 3
+  },
+  "659.4 (Comercio al por menor de prensa, revistas y libros en quioscos situados en la vía pública)": {
+   "epigrafe": "659.4",
+   "actividad": "Comercio al por menor de prensa, revistas y libros en quioscos situados en la vía pública",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3476.83
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17220.39
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 403.11
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 844.02
+    }
+   ],
+   "exceso": 28860.22,
+   "tope_personas": 2
+  },
+  "659.4 (Comerciantes minoristas matriculados en el epígrafe 659.4 por el servicio de publicidad exterior y comercialización de tarjetas para el transporte público, tarjetas de uso telefónico y otras similares, así como loterías)": {
+   "epigrafe": "659.4",
+   "actividad": "Comerciantes minoristas matriculados en el epígrafe 659.4 por el servicio de publicidad exterior y comercialización de tarjetas para el transporte público, tarjetas de uso telefónico y otras similares, así como loterías",
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Importe total de las comisiones o contraprestaciones percibidas por estas operaciones.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 75.0,
+   "ingreso_a_cuenta": null,
+   "dudosa": true
+  },
+  "659.6": {
+   "epigrafe": "659.6",
+   "actividad": "Comercio al por menor de juguetes, artículos de deporte, prendas deportivas de vestido, calzado y tocado, armas, cartuchería y artículos de pirotecnia",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2916.26
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13258.56
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 138.57
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 32.75
+    }
+   ],
+   "exceso": 24948.78,
+   "tope_personas": 3
+  },
+  "659.7": {
+   "epigrafe": "659.7",
+   "actividad": "Comercio al por menor de semillas, abonos, flores y plantas y pequeños animales",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4988.5
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16124.43
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 258.24
+    }
+   ],
+   "exceso": 23978.8,
+   "tope_personas": 4
+  },
+  "662.2": {
+   "epigrafe": "662.2",
+   "actividad": "Comercio al por menor de toda clase de artículos, incluyendo alimentación y bebidas, en establecimientos distintos de los especificados en el Grupo 661 y en el epígrafe 662.1",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4868.82
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 9429.01
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 28.98
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 37.79
+    }
+   ],
+   "exceso": 16395.27,
+   "tope_personas": 3
+  },
+  "663.1": {
+   "epigrafe": "663.1",
+   "actividad": "Comercio al por menor fuera de un establecimiento comercial permanente de productos alimenticios, incluso bebidas y helados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1398.29
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13989.21
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 113.37
+    }
+   ],
+   "exceso": 14379.72,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 5881.32
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia fiscal del vehículo.",
+     "unidad": "CVF.",
+     "importe": 43.4
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 2
+  },
+  "663.2": {
+   "epigrafe": "663.2",
+   "actividad": "Comercio al por menor fuera de un establecimiento comercial permanente de artículos textiles y de confección",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2991.84
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13982.91
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 239.34
+    }
+   ],
+   "exceso": 19059.58,
+   "tope_personas": 2
+  },
+  "663.3": {
+   "epigrafe": "663.3",
+   "actividad": "Comercio al por menor fuera de un establecimiento comercial permanente de calzado, pieles y artículos de cuero",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2613.92
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 11186.32
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 151.16
+    }
+   ],
+   "exceso": 17081.82,
+   "tope_personas": 2
+  },
+  "663.4": {
+   "epigrafe": "663.4",
+   "actividad": "Comercio al por menor fuera de un establecimiento comercial permanente de artículos de droguería y cosméticos y de productos químicos en general",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3678.39
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 12641.3
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 113.37
+    }
+   ],
+   "exceso": 16886.56,
+   "tope_personas": 2
+  },
+  "663.9": {
+   "epigrafe": "663.9",
+   "actividad": "Comercio al por menor fuera de un establecimiento comercial permanente de otras clases de mercancías n.c.o.p",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 5448.29
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10537.57
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 283.44
+    }
+   ],
+   "exceso": 18354.14,
+   "tope_personas": 2
+  },
+  "671.4": {
+   "epigrafe": "671.4",
+   "actividad": "Restaurantes de dos tenedores",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3709.88
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17434.55
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 201.55
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 585.77
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 1077.06
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 3810.65
+    }
+   ],
+   "exceso": 51617.08,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2993.81
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "Kw. Contratado.",
+     "importe": 150.57
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 168.29
+    },
+    {
+     "n": 4,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 239.15
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 841.46
+    },
+    {
+     "n": 6,
+     "definicion": "Importe total de las comisiones por loterías y por máquinas de apuestas deportivas.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 10
+  },
+  "671.5": {
+   "epigrafe": "671.5",
+   "actividad": "Restaurantes de un tenedor",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3602.8
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16174.82
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 125.97
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 220.45
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 1077.06
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 3810.65
+    }
+   ],
+   "exceso": 38081.38,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2400.36
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "Kw. Contratado.",
+     "importe": 70.86
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 124.0
+    },
+    {
+     "n": 4,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 239.15
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 841.46
+    },
+    {
+     "n": 6,
+     "definicion": "Importe total de las comisiones por loterías y por máquinas de apuestas deportivas.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 10
+  },
+  "672.1, 2 y 3": {
+   "epigrafe": "672.1, 2 y 3",
+   "actividad": "Cafeterías",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1448.68
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 13743.56
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 478.69
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 377.92
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 957.39
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 3747.67
+    }
+   ],
+   "exceso": 39070.26,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2356.07
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 124.0
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 70.86
+    },
+    {
+     "n": 4,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 221.43
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 832.6
+    },
+    {
+     "n": 6,
+     "definicion": "Importe total de las comisiones por loterías y por máquinas de apuestas deportivas.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 4,
+   "tope_personas": 8
+  },
+  "673.1": {
+   "epigrafe": "673.1",
+   "actividad": "Cafés y bares de categoría especial",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4056.3
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 15538.66
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 321.23
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 233.04
+    },
+    {
+     "n": 5,
+     "definicion": "Longitud de barra.",
+     "unidad": "Metro.",
+     "importe": 371.62
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 957.39
+    },
+    {
+     "n": 7,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 2903.66
+    }
+   ],
+   "exceso": 30586.03,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3294.97
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 69.09
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 60.23
+    },
+    {
+     "n": 4,
+     "definicion": "Longitud de la barra.",
+     "unidad": "Metro.",
+     "importe": 77.95
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 221.43
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 655.45
+    },
+    {
+     "n": 7,
+     "definicion": "Importe total de las comisiones por loterías y por máquinas de apuestas deportivas.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 6.0,
+   "ingreso_a_cuenta": 2,
+   "tope_personas": 8
+  },
+  "673.2": {
+   "epigrafe": "673.2",
+   "actividad": "Otros cafés y bares",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1643.93
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 11413.08
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 94.48
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas",
+     "unidad": "Mesa.",
+     "importe": 119.67
+    },
+    {
+     "n": 5,
+     "definicion": "Longitud de barra.",
+     "unidad": "Metro.",
+     "importe": 163.76
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 806.23
+    },
+    {
+     "n": 7,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 2947.75
+    }
+   ],
+   "exceso": 19084.78,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2577.52
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW Contratado.",
+     "importe": 47.83
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 56.69
+    },
+    {
+     "n": 4,
+     "definicion": "Longitud de la barra.",
+     "unidad": "Metro.",
+     "importe": 62.89
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 177.15
+    },
+    {
+     "n": 6,
+     "definicion": "Máquinas tipo «B».",
+     "unidad": "Máquina tipo «B».",
+     "importe": 655.45
+    },
+    {
+     "n": 7,
+     "definicion": "Importe total de las comisiones por loterías y por máquinas de apuestas deportivas.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 6.0,
+   "ingreso_a_cuenta": 2,
+   "tope_personas": 8
+  },
+  "675": {
+   "epigrafe": "675",
+   "actividad": "Servicios en quioscos, cajones, barracas u otros locales análogos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2802.88
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14461.6
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 107.07
+    },
+    {
+     "n": 4,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 26.45
+    }
+   ],
+   "exceso": 16596.83,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 4357.86
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 50.48
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 4.06
+    },
+    {
+     "n": 4,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 3.0,
+   "ingreso_a_cuenta": 1,
+   "tope_personas": 3
+  },
+  "676": {
+   "epigrafe": "676",
+   "actividad": "Servicios en chocolaterías, heladerías y horchaterías",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2418.67
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 20016.97
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 541.68
+    },
+    {
+     "n": 4,
+     "definicion": "Mesas.",
+     "unidad": "Mesa.",
+     "importe": 220.45
+    },
+    {
+     "n": 5,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A».",
+     "importe": 806.23
+    }
+   ],
+   "exceso": 25528.25,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3817.55
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado",
+     "importe": 141.72
+    },
+    {
+     "n": 3,
+     "definicion": "Mesas.",
+     "unidad": "Mesa",
+     "importe": 46.05
+    },
+    {
+     "n": 4,
+     "definicion": "Máquinas tipo «A».",
+     "unidad": "Máquina tipo «A»",
+     "importe": 177.15
+    },
+    {
+     "n": 5,
+     "definicion": "Importe total de las comisiones por loterías.",
+     "unidad": "Euro",
+     "importe": 0.21
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 3
+  },
+  "681": {
+   "epigrafe": "681",
+   "actividad": "Servicio de hospedaje en hoteles y moteles de una o dos estrellas",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 6223.02
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 20438.98
+    },
+    {
+     "n": 3,
+     "definicion": "Número de plazas.",
+     "unidad": "Plaza.",
+     "importe": 371.62
+    }
+   ],
+   "exceso": 61512.19,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado",
+     "unidad": "Persona.",
+     "importe": 2604.09
+    },
+    {
+     "n": 2,
+     "definicion": "Número de plazas",
+     "unidad": "Plaza.",
+     "importe": 53.14
+    },
+    {
+     "n": 3,
+     "definicion": "Importe total de las comisiones",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 10
+  },
+  "682": {
+   "epigrafe": "682",
+   "actividad": "Servicio de hospedaje en hostales y pensiones",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 5145.96
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17541.62
+    },
+    {
+     "n": 3,
+     "definicion": "Número de plazas.",
+     "unidad": "Plaza.",
+     "importe": 270.85
+    }
+   ],
+   "exceso": 32840.94,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2533.22
+    },
+    {
+     "n": 2,
+     "definicion": "Número de plazas.",
+     "unidad": "Plaza.",
+     "importe": 55.8
+    }
+   ],
+   "minima": 20.0,
+   "ingreso_a_cuenta": 6,
+   "tope_personas": 8
+  },
+  "683": {
+   "epigrafe": "683",
+   "actividad": "Servicio de hospedaje en fondas y casas de huéspedes",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4478.31
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14587.57
+    },
+    {
+     "n": 3,
+     "definicion": "Número de plazas.",
+     "unidad": "Plaza.",
+     "importe": 132.27
+    }
+   ],
+   "exceso": 16256.7,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 1762.62
+    },
+    {
+     "n": 2,
+     "definicion": "Número de plazas.",
+     "unidad": "Plaza.",
+     "importe": 29.22
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 8
+  },
+  "691.1": {
+   "epigrafe": "691.1",
+   "actividad": "Reparación de artículos eléctricos para el hogar",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4314.54
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 15538.66
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 17.01
+    }
+   ],
+   "exceso": 21585.33,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 5819.91
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 5.71
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 3
+  },
+  "691.2": {
+   "epigrafe": "691.2",
+   "actividad": "Reparación de vehículos automóviles, bicicletas y otros vehículos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4157.08
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17094.42
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 27.08
+    }
+   ],
+   "exceso": 33729.04,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 8556.27
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 16.54
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 5
+  },
+  "691.9 (Reparación de calzado)": {
+   "epigrafe": "691.9",
+   "actividad": "Reparación de calzado",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1845.5
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10014.78
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 125.97
+    }
+   ],
+   "exceso": 16552.74,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3000.89
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 Kwh.",
+     "importe": 36.37
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 2
+  },
+  "691.9 (Reparación de otros bienes de consumo n.c.o.p. (excepto reparación de calzado, restauración de obras de arte, muebles, antigüedades e instrumentos musicales))": {
+   "epigrafe": "691.9",
+   "actividad": "Reparación de otros bienes de consumo n.c.o.p. (excepto reparación de calzado, restauración de obras de arte, muebles, antigüedades e instrumentos musicales)",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4094.1
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16187.42
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 45.35
+    }
+   ],
+   "exceso": 24803.91,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 5381.76
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 13.23
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 2
+  },
+  "692": {
+   "epigrafe": "692",
+   "actividad": "Reparación de maquinaria industrial",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4409.02
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 18146.29
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 94.48
+    }
+   ],
+   "exceso": 30352.99,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 9721.9
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 53.75
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 2
+  },
+  "699": {
+   "epigrafe": "699",
+   "actividad": "Otras reparaciones n.c.o.p",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3703.58
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 15230.03
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 88.18
+    }
+   ],
+   "exceso": 23607.18,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 7671.69
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 46.31
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10,
+   "tope_personas": 2
+  },
+  "721.1 y 3": {
+   "epigrafe": "721.1 y 3",
+   "actividad": "Transporte urbano colectivo y de viajeros por carretera",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2981.02
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16016.97
+    },
+    {
+     "n": 3,
+     "definicion": "Número de asientos.",
+     "unidad": "Asiento.",
+     "importe": 121.4
+    }
+   ],
+   "exceso": 35196.62,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 1700.62
+    },
+    {
+     "n": 2,
+     "definicion": "Número de asientos.",
+     "unidad": "Asiento.",
+     "importe": 79.72
+    }
+   ],
+   "minima": 1.0,
+   "ingreso_a_cuenta": 1,
+   "tope_vehiculos": 5
+  },
+  "721.2": {
+   "epigrafe": "721.2",
+   "actividad": "Transporte por autotaxis",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado",
+     "unidad": "Persona.",
+     "importe": 1346.27
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado",
+     "unidad": "Persona.",
+     "importe": 7656.89
+    },
+    {
+     "n": 3,
+     "definicion": "Distancia recorrida",
+     "unidad": "1.000 kilómetros",
+     "importe": 45.08
+    }
+   ],
+   "exceso": null,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 903.46
+    },
+    {
+     "n": 2,
+     "definicion": "Distancia recorrida.",
+     "unidad": "1.000 kilómetros.",
+     "importe": 8.78
+    }
+   ],
+   "minima": 10.0,
+   "ingreso_a_cuenta": 5,
+   "tope_vehiculos": 3
+  },
+  "722": {
+   "epigrafe": "722",
+   "actividad": "Transporte de mercancías por carretera",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2728.59
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10090.99
+    },
+    {
+     "n": 3,
+     "definicion": "Carga vehículos.",
+     "unidad": "Tonelada.",
+     "importe": 126.21
+    }
+   ],
+   "exceso": 33640.86,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado",
+     "unidad": "Persona.",
+     "importe": 4149.99
+    },
+    {
+     "n": 2,
+     "definicion": "Carga vehículos",
+     "unidad": "Tonelada.",
+     "importe": 388.55
+    }
+   ],
+   "minima": 10.0,
+   "ingreso_a_cuenta": 5,
+   "tope_vehiculos": 4
+  },
+  "751.5": {
+   "epigrafe": "751.5",
+   "actividad": "Engrase y lavado de vehículos",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4667.27
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 19191.86
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 30.23
+    }
+   ],
+   "exceso": 28280.74,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 8556.27
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 16.54
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 5
+  },
+  "757": {
+   "epigrafe": "757",
+   "actividad": "Servicios de mudanzas",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2566.32
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10175.13
+    },
+    {
+     "n": 3,
+     "definicion": "Carga vehículos.",
+     "unidad": "Tonelada.",
+     "importe": 48.08
+    }
+   ],
+   "exceso": 33640.86,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 5712.43
+    },
+    {
+     "n": 2,
+     "definicion": "Carga vehículos.",
+     "unidad": "Tonelada.",
+     "importe": 256.27
+    }
+   ],
+   "minima": 10.0,
+   "ingreso_a_cuenta": 5,
+   "tope_vehiculos": 4
+  },
+  "849.5": {
+   "epigrafe": "849.5",
+   "actividad": "Transporte de mensajería y recadería, cuando la actividad se realice exclusivamente con medios de transporte propios",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 2728.59
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 10090.99
+    },
+    {
+     "n": 3,
+     "definicion": "Carga vehículos.",
+     "unidad": "Tonelada.",
+     "importe": 126.21
+    }
+   ],
+   "exceso": 33640.86,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 4149.99
+    },
+    {
+     "n": 2,
+     "definicion": "Carga vehículos.",
+     "unidad": "Tonelada.",
+     "importe": 388.55
+    }
+   ],
+   "minima": 10.0,
+   "ingreso_a_cuenta": 5,
+   "tope_vehiculos": 5
+  },
+  "933.1": {
+   "epigrafe": "933.1",
+   "actividad": "Enseñanza de conducción de vehículos terrestres, acuáticos, aeronáuticos, etc",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3067.42
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 20596.45
+    },
+    {
+     "n": 3,
+     "definicion": "Número de vehículos.",
+     "unidad": "Vehículo.",
+     "importe": 774.72
+    },
+    {
+     "n": 4,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 258.24
+    }
+   ],
+   "exceso": 47233.25,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3000.89
+    },
+    {
+     "n": 2,
+     "definicion": "Número de vehículos.",
+     "unidad": "Vehículo.",
+     "importe": 256.27
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia fiscal vehículo.",
+     "unidad": "CVF.",
+     "importe": 107.47
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 4
+  },
+  "933.9": {
+   "epigrafe": "933.9",
+   "actividad": "Otras actividades de enseñanza, tales como idiomas corte y confección, mecanografía, taquigrafía, preparación de exámenes y oposiciones y similares n.c.o.p",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1253.49
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 15727.62
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 62.36
+    }
+   ],
+   "exceso": 33697.55,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado",
+     "unidad": "Persona.",
+     "importe": 2413.95
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local",
+     "unidad": "Metro cuadrado.",
+     "importe": 2.64
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 5
+  },
+  "967.2": {
+   "epigrafe": "967.2",
+   "actividad": "Escuelas y servicios de perfeccionamiento del deporte",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 7035.55
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14215.95
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 34.01
+    }
+   ],
+   "exceso": 37067.3,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3441.1
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 5.58
+    }
+   ],
+   "minima": 3.0,
+   "ingreso_a_cuenta": 2,
+   "tope_personas": 3
+  },
+  "971.1": {
+   "epigrafe": "971.1",
+   "actividad": "Tinte, limpieza en seco, lavado y planchado de ropas hechas y de prendas y artículos del hogar usados",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4553.9
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 16773.19
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 45.98
+    }
+   ],
+   "exceso": 37224.77,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 3844.13
+    },
+    {
+     "n": 2,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 14.06
+    }
+   ],
+   "minima": 48.0,
+   "ingreso_a_cuenta": 15,
+   "tope_personas": 4
+  },
+  "972.1": {
+   "epigrafe": "972.1",
+   "actividad": "Servicios de peluquería de señora y caballero",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 3161.9
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 9649.47
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 94.48
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 81.88
+    }
+   ],
+   "exceso": 18051.81,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2562.75
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 41.33
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 17.48
+    }
+   ],
+   "minima": 13.0,
+   "ingreso_a_cuenta": 5,
+   "tope_personas": 6
+  },
+  "972.2": {
+   "epigrafe": "972.2",
+   "actividad": "Salones e institutos de belleza",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 1788.8
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 14896.21
+    },
+    {
+     "n": 3,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 88.18
+    },
+    {
+     "n": 4,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 kWh.",
+     "importe": 55.43
+    }
+   ],
+   "exceso": 26945.44,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 2562.75
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 41.33
+    },
+    {
+     "n": 3,
+     "definicion": "Consumo de energía eléctrica.",
+     "unidad": "100 Wh.",
+     "importe": 17.36
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10,
+   "tope_personas": 6
+  },
+  "973.3": {
+   "epigrafe": "973.3",
+   "actividad": "Servicios de copias de documentos con máquinas fotocopiadoras",
+   "irpf": [
+    {
+     "n": 1,
+     "definicion": "Personal asalariado.",
+     "unidad": "Persona.",
+     "importe": 4125.59
+    },
+    {
+     "n": 2,
+     "definicion": "Personal no asalariado.",
+     "unidad": "Persona.",
+     "importe": 17044.03
+    },
+    {
+     "n": 3,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 541.68
+    }
+   ],
+   "exceso": 24192.95,
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 13136.13
+    },
+    {
+     "n": 2,
+     "definicion": "Potencia eléctrica.",
+     "unidad": "KW contratado.",
+     "importe": 239.74
+    }
+   ],
+   "minima": 30.0,
+   "ingreso_a_cuenta": 9,
+   "tope_personas": 4
+  },
+  "642.1, 2 y 3": {
+   "epigrafe": "642.1, 2 y 3",
+   "actividad": "Elaboración de productos de charcutería por minoristas de carne",
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Personal empleado.",
+     "unidad": "Persona.",
+     "importe": 1753.76
+    },
+    {
+     "n": 2,
+     "definicion": "Superficie del local.",
+     "unidad": "Metro cuadrado.",
+     "importe": 2.21
+    }
+   ],
+   "minima": 32.0,
+   "ingreso_a_cuenta": 10
+  },
+  "647.1, 2 y 3, 652.2 y 3 y 662.2": {
+   "epigrafe": "647.1, 2 y 3, 652.2 y 3 y 662.2",
+   "actividad": "Comerciantes minoristas matriculados en los epígrafes 647.1, 2 y 3, 652.2 y 3 y 662.2 por el servicio de comercialización de loterías",
+   "iva": [
+    {
+     "n": 1,
+     "definicion": "Importe total de las comisiones percibidas por estas operaciones.",
+     "unidad": "Euro.",
+     "importe": 0.21
+    }
+   ],
+   "minima": 75.0,
+   "ingreso_a_cuenta": null,
+   "dudosa": true
+  }
+ }
+}

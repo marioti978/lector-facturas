@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal del cliente</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Portal del cliente</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/propuestas">Propuestas</a> <a href="/contabilidad">Contabilidad</a></p>
+</header>
+<main id="portal" inert>
+  <section>
+    <h2>Enlace del cliente</h2>
+    <p id="estado" class="tenue"></p>
+    <p id="nuevo-enlace"></p>
+    <p><label>Dirección con la que el cliente llega al portal <input id="base" placeholder="https://portal.tudespacho.es"></label></p>
+    <p><button type="button" id="crear" class="aceptar">Crear un enlace nuevo</button> <button type="button" id="anular" class="usar">Anular el enlace</button></p>
+    <p class="tenue">El portal se sirve aparte con <code>python -m facturas portal servir</code>. Por defecto solo responde en este ordenador: para
+      que el cliente llegue desde fuera hay que publicarlo detrás de HTTPS. El enlace es secreto: quien lo tenga ve los impuestos de este cliente
+      y puede mandarle ficheros.</p>
+  </section>
+  <section>
+    <h2>Pedir algo al cliente</h2>
+    <p class="tenue">Lo que el programa ve que falta. Lo pedido así se cierra solo cuando llega (la factura de ese mes, la del cargo, el
+      extracto nuevo).</p>
+    <ul id="sugerencias"></ul>
+    <p><button type="button" id="pedir-todo" class="usar" hidden>Pedírselo todo</button></p>
+    <p><label>Otra petición <input id="texto" maxlength="500" placeholder="Por ejemplo: la factura del gestor de marzo"></label>
+      <button type="button" id="pedir" class="usar">Pedírselo</button></p>
+  </section>
+  <section>
+    <h2>Lo pedido</h2>
+    <ul id="peticiones"></ul>
+    <details id="mensaje-caja" hidden>
+      <summary class="usar">Mensaje para el cliente con lo pendiente</summary>
+      <p class="tenue">Para mandarlo por donde habléis (correo, mensajería). Desde aquí no se envía nada.</p>
+      <textarea id="mensaje" rows="10" readonly aria-label="Mensaje para el cliente"></textarea>
+      <p><button type="button" id="copiar" class="usar">Copiar el mensaje</button></p>
+    </details>
+  </section>
+  <section>
+    <h2>Lo que ha mandado</h2>
+    <p id="sin-leer" class="tenue"></p>
+    <ul id="subidas"></ul>
+  </section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/portal.js"></script>
+</body>
+</html>

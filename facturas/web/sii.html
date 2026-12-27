@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SII</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Suministro Inmediato de Información (SII)</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a></p>
+</header>
+<main id="sii" inert>
+  <p class="tenue">Los libros del IVA en la sede de la AEAT: cada factura emitida o recibida se manda en cuatro días (sin sábados,
+    domingos ni festivos nacionales). Aquí se ve lo que falta por mandar; lo que cambia después se manda como modificación y lo que
+    desaparece, como baja. Se envía con el certificado desbloqueado en «Emitir».</p>
+  <form id="filtro-sii" class="fila" autocomplete="off">
+    <label>Año<select id="año"></select></label>
+    <button type="button" class="usar" id="enviar">Enviar lo pendiente a la AEAT</button>
+  </form>
+  <p id="estado"></p>
+  <ul id="avisos-sii"></ul>
+  <div class="tabla" id="pendientes"></div>
+  <h2>Lo último que respondió la AEAT</h2>
+  <div class="tabla" id="respuestas"></div>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/sii.js"></script>
+</body>
+</html>

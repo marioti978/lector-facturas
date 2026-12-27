@@ -1,0 +1,4 @@
+anthropic>=2.21,<3
+openpyxl>=3.1,<4
+xlrd>=2.0,<3
+segno>=1.6,<2

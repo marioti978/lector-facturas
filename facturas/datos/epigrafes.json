@@ -1,0 +1,5372 @@
+{
+"011": [
+[
+"A02",
+"Explotación extensiva de ganado bovino"
+],
+[
+"A05",
+"Doctores y Licenciados en Ciencias Biológicas"
+],
+[
+"A04",
+"Directores de cine y teatro"
+]
+],
+"012": [
+[
+"A02",
+"Explotación intensiva de ganado bovino de leche"
+],
+[
+"A05",
+"Ingenieros Agrónomos y de Montes"
+],
+[
+"A04",
+"Ayudantes de dirección"
+]
+],
+"013": [
+[
+"A02",
+"Explotación intensiva de ganado bovino de cebo"
+],
+[
+"A05",
+"Veterinarios"
+],
+[
+"A04",
+"Actores de cine y teatro"
+]
+],
+"014": [
+[
+"A04",
+"Extras especializados, dobles, comparsas y meritorios"
+]
+],
+"015": [
+[
+"A04",
+"Operadores de cámaras de cine, de television y video"
+]
+],
+"016": [
+[
+"A04",
+"Humoristas, caricatos, excentricos, charlistas, recitadores, ilusionistas, etc."
+]
+],
+"017": [
+[
+"A04",
+"Apuntadores y regidores"
+]
+],
+"018": [
+[
+"A04",
+"Artistas de circo"
+]
+],
+"019": [
+[
+"A04",
+"Otras actividades relacionadas con el cine, el teatro y el circo, no clasificadas en otras partes"
+]
+],
+"021": [
+[
+"A02",
+"Explotación extensiva de ganado ovino"
+],
+[
+"A05",
+"Técnicos en Biología, Agronomía y Silvicultura"
+],
+[
+"A04",
+"Directores coreográficos"
+]
+],
+"022": [
+[
+"A02",
+"Explotación intensiva de ganado ovino de cría"
+],
+[
+"A05",
+"Ingenieros Técnicos Agrícolas e Ingenieros Técnicos Forestales"
+],
+[
+"A04",
+"Bailarines"
+]
+],
+"023": [
+[
+"A02",
+"Explotación intensiva de ganado ovino de cebo"
+],
+[
+"A05",
+"Ingenieros Técnicos Topógrafos"
+]
+],
+"024": [
+[
+"A02",
+"Explotación de ganado caprino"
+],
+[
+"A05",
+"Auxiliares y Ayudantes en Veterinaria (Sexadores de pollos, Castradores,etc.)."
+]
+],
+"029": [
+[
+"A04",
+"Otras actividades relacionadas con el baile, no clasificadas en otras partes"
+]
+],
+"031": [
+[
+"A02",
+"Explotación extensiva de ganado porcino"
+],
+[
+"A04",
+"Maestros y Directores de música"
+]
+],
+"032": [
+[
+"A02",
+"Explotación intensiva de ganado porcino de cría"
+],
+[
+"A04",
+"Intérpretes de instrumentos musicales"
+]
+],
+"033": [
+[
+"A02",
+"Explotación intensiva de ganado porcino de cebo"
+],
+[
+"A04",
+"Cantantes"
+]
+],
+"034": [
+[
+"A04",
+"Compositores, letristas, arreglistas y adaptadores musicales"
+]
+],
+"039": [
+[
+"A04",
+"Otras actividades relacionadas con la música, no clasificadas en otras partes"
+]
+],
+"041": [
+[
+"A04",
+"Jugadores y entrenadores de futbol"
+]
+],
+"0411": [
+[
+"A02",
+"Reproductoras de puesta"
+]
+],
+"0412": [
+[
+"A02",
+"Ponedoras de huevos a partir de los cuatro meses edad"
+]
+],
+"042": [
+[
+"A04",
+"Jugadores, entrenadores y preparadores de tenis y de golf"
+]
+],
+"0421": [
+[
+"A02",
+"Reproductoras de carne"
+]
+],
+"0422": [
+[
+"A02",
+"Pollos y patos para carne"
+]
+],
+"0423": [
+[
+"A02",
+"Pavos, faisanes y palmípedas reproductoras"
+]
+],
+"0424": [
+[
+"A02",
+"Pavos, faisanes y palmípedas para carne"
+]
+],
+"0425": [
+[
+"A02",
+"Codornices para carne"
+]
+],
+"043": [
+[
+"A04",
+"Pilotos, entrenadores y preparadores de motociclismo y automovilismo"
+]
+],
+"044": [
+[
+"A04",
+"Boxeadores, entrenadores y preparadores de boxeo"
+]
+],
+"045": [
+[
+"A04",
+"Jugadores, entrenadores y preparadores de baloncesto"
+]
+],
+"046": [
+[
+"A04",
+"Corredores, entrenadores y preparadores de ciclismo"
+]
+],
+"047": [
+[
+"A04",
+"Jugadores, entrenadores y preparadores de balonmano, voleibol, pelota y otros deportistas de la hipica, lucha, etc."
+]
+],
+"048": [
+[
+"A04",
+"Árbitros de espectáculos deportivos"
+]
+],
+"049": [
+[
+"A04",
+"Otras actividades relacionadas con el deporte, no clasificadas en otras partes"
+]
+],
+"051": [
+[
+"A02",
+"Cunicultura"
+],
+[
+"A04",
+"Matadores de toros"
+]
+],
+"052": [
+[
+"A04",
+"Rejoneadores"
+]
+],
+"053": [
+[
+"A04",
+"Subalternos"
+]
+],
+"054": [
+[
+"A04",
+"Jefes de cuadrillas cómicas y similares"
+]
+],
+"055": [
+[
+"A04",
+"Otro personal cuadrillas cómicas y similares"
+]
+],
+"059": [
+[
+"A04",
+"Otras actividades relacionadas con espectáculos taurinos, no clasificados en otras partes"
+]
+],
+"061": [
+[
+"A02",
+"Explotaciones de ganado caballar, mular y asnal"
+]
+],
+"062": [
+[
+"A02",
+"Apicultura"
+]
+],
+"069": [
+[
+"A02",
+"Otras explotaciones ganaderas"
+]
+],
+"071": [
+[
+"A02",
+"Explotaciones mixtas"
+]
+],
+"099": [
+[
+"A05",
+"Otro profesionales relacionados con la agricultura, ganadería, caza, silvicultura y pesca no clasificados en otras partes"
+]
+],
+"111": [
+[
+"A05",
+"Doctores y Licenciados en Ciencias Físicas, en Ciencias Geofísicas y en Ciencias Geológicas, Ingenieros de Minas."
+]
+],
+"1111": [
+[
+"A03",
+"Extracción y preparación de hulla, excepto hulla subbituminosa"
+]
+],
+"1112": [
+[
+"A03",
+"Extracción y preparación de hulla subbituminosa (lignito negro)"
+]
+],
+"1113": [
+[
+"A03",
+"Preparación de hulla en factoría independiente o fuera del perímetro de la concesión o explotación minera"
+]
+],
+"1114": [
+[
+"A03",
+"Aglomeración de hulla"
+]
+],
+"112": [
+[
+"A05",
+"Ingenieros de Minas"
+]
+],
+"1121": [
+[
+"A03",
+"Extracción y preparación de antracita"
+]
+],
+"1122": [
+[
+"A03",
+"Preparación de antracita en factoría independiente o fuera del perímetro de la concesión o explotación minera"
+]
+],
+"1131": [
+[
+"A03",
+"Extracción y preparación lignito pardo"
+]
+],
+"1132": [
+[
+"A03",
+"Preparación de lignito pardo en factoría independiente o fuera del perímetro de la concesión o explotación minera"
+]
+],
+"114": [
+[
+"A03",
+"Fabricación de coque"
+]
+],
+"121": [
+[
+"A05",
+"Doctores y Licenciados en Ciencias Químicas"
+]
+],
+"1211": [
+[
+"A03",
+"Trabajos de testificación por diversos procedimientos en sondeos, determinación de las características de las formaciones atravesadas, profundidad y dirección del sondeo, buzamiento y dirección de las formaciones, etc."
+]
+],
+"1212": [
+[
+"A03",
+"Trabajos para desviación de sondeos y cimentación de pozos, fracturación o acidificación de rocas y pruebas de producción"
+]
+],
+"1213": [
+[
+"A03",
+"Trabajos de tomas de medida de presión de fondo de pozos, apertura y cierre de los mismos para realizar aquellas, medición en superficie de temperatura, presión, caudal, etc., y servicios de cable para conexión entre elementos en pozo y en superficie."
+]
+],
+"1219": [
+[
+"A03",
+"Otras actividades relacionadas con la prospección de petróleo y gas natural y trabajos auxiliares de investigación minera, tales como los de geofísica petrolera, control de geología de sondeos, etc."
+]
+],
+"1221": [
+[
+"A03",
+"Extracción de crudos de petróleo"
+]
+],
+"1222": [
+[
+"A03",
+"Distribución de crudos de petróleo"
+]
+],
+"1231": [
+[
+"A03",
+"Extracción y depuración de gas natural"
+]
+],
+"1232": [
+[
+"A03",
+"Distribución de gas natural"
+]
+],
+"124": [
+[
+"A03",
+"Extracción de pizarras bituminosas"
+]
+],
+"130": [
+[
+"A03",
+"Refino de petróleo"
+]
+],
+"131": [
+[
+"A05",
+"Ingenieros Técnicos de Minas, Facultativos y Peritos"
+]
+],
+"141": [
+[
+"A03",
+"Extracción y preparación de minerales radiactivos"
+]
+],
+"142": [
+[
+"A03",
+"Preparación de minerales radiactivos en factoría independiente o fuera del perímetro de la concesión o explotación minera"
+]
+],
+"1431": [
+[
+"A03",
+"Transformación de minerales radiactivos"
+]
+],
+"1432": [
+[
+"A03",
+"Tratamiento de residuos radiactivos"
+]
+],
+"1433": [
+[
+"A03",
+"Almacenamiento de residuos radiactivos"
+]
+],
+"1511": [
+[
+"A03",
+"Producción de energía hidroeléctrica"
+]
+],
+"1512": [
+[
+"A03",
+"Producción de energía termoeléctrica convencional"
+]
+],
+"1513": [
+[
+"A03",
+"Producción de energía electronuclear"
+]
+],
+"1514": [
+[
+"A03",
+"Producción de energía no especificada en los epígrafes anteriores, abarcando la energía procedente de mareas, energía solar, etc."
+]
+],
+"1515": [
+[
+"A03",
+"Transporte y distribución de energía eléctrica"
+]
+],
+"1516": [
+[
+"A03",
+"Comercialización de energía eléctrica"
+]
+],
+"152": [
+[
+"A03",
+"Fabricación, distribución y comercialización de gas"
+]
+],
+"1521": [
+[
+"A03",
+"Fabricación y Distribución de Gas"
+]
+],
+"1522": [
+[
+"A03",
+"Comercialización de Gas"
+]
+],
+"153": [
+[
+"A03",
+"Producción y distribución de vapor y agua caliente"
+]
+],
+"1611": [
+[
+"A03",
+"Captación, tratamiento y distribución de agua para núcleos urbanos"
+]
+],
+"1612": [
+[
+"A03",
+"Captación de agua para su suministro"
+]
+],
+"1613": [
+[
+"A03",
+"Tratamiento de agua para su suministro"
+]
+],
+"1614": [
+[
+"A03",
+"Distribución de agua para núcleos urbanos"
+]
+],
+"162": [
+[
+"A03",
+"Fabricación de hielo para la venta"
+]
+],
+"199": [
+[
+"A05",
+"Otros profesionales relacionados con las actividades propias de la energía, agua, minería e industria química no clasificados en otras partes"
+]
+],
+"211": [
+[
+"A05",
+"Ingenieros Aeronáuticos"
+]
+],
+"2111": [
+[
+"A03",
+"Extracción y preparación de minerales férreos"
+]
+],
+"2112": [
+[
+"A03",
+"Preparación de minerales férreos en factoría independiente o fuera del perímetro de la explotación o concesión minera"
+]
+],
+"212": [
+[
+"A05",
+"Ingenieros Navales"
+]
+],
+"2121": [
+[
+"A03",
+"Extracción y preparación minerales metálicos no férreos"
+]
+],
+"2122": [
+[
+"A03",
+"Preparación de minerales metálicos no férreos en factoría independiente o situada fuera del perímetro de la explotación o concesión minera"
+]
+],
+"213": [
+[
+"A05",
+"Ingenieros de Telecomunicación"
+]
+],
+"214": [
+[
+"A05",
+"Ingenieros de Armamento y Construcción, de Armas Navales y Electromecánicos del ICAI."
+]
+],
+"221": [
+[
+"A03",
+"Siderurgia integral"
+],
+[
+"A05",
+"Ingenieros Técnicos Aeronáuticos, Ayudantes y Peritos"
+]
+],
+"222": [
+[
+"A03",
+"Siderurgia no integral"
+],
+[
+"A05",
+"Ingenieros Técnicos de Telecomunicación, Ayudantes y Peritos"
+]
+],
+"223": [
+[
+"A03",
+"Fabricación de tubos de acero"
+],
+[
+"A05",
+"Ayudantes de Ingenieros de Armamento y Construcción, de Armas Navales e Ingenieros técnicos Electromecánicos de ICAI"
+]
+],
+"224": [
+[
+"A03",
+"Trefilado, estirado, perfilado y laminado en frio del acero"
+],
+[
+"A05",
+"Dibujantes técnicos"
+]
+],
+"225": [
+[
+"A05",
+"Técnicos en Telecomunicación"
+]
+],
+"2251": [
+[
+"A03",
+"Producción y primera transformación del aluminio"
+]
+],
+"2252": [
+[
+"A03",
+"Producción y primera transformación del cobre"
+]
+],
+"2259": [
+[
+"A03",
+"Producción y primera transformación otros metales no férreos no clasificados en otras partes"
+]
+],
+"226": [
+[
+"A05",
+"Técnicos en Sonido"
+]
+],
+"227": [
+[
+"A05",
+"Técnicos en Iluminación"
+]
+],
+"228": [
+[
+"A05",
+"Ingenieros Técnicos Navales, Ayudantes y Peritos"
+]
+],
+"2311": [
+[
+"A03",
+"Extracción de sustancias arcillosas"
+]
+],
+"2312": [
+[
+"A03",
+"Extracción de rocas y pizarras para la construcción"
+]
+],
+"2313": [
+[
+"A03",
+"Extracción de arenas y gravas para la construcción"
+]
+],
+"2314": [
+[
+"A03",
+"Extracción de yeso"
+]
+],
+"2319": [
+[
+"A03",
+"Extracción de otros materiales de construcción no clasificados en otras partes"
+]
+],
+"2321": [
+[
+"A03",
+"Extracción de sales potásicas"
+]
+],
+"2322": [
+[
+"A03",
+"Extracción de fosfatos y nitratos"
+]
+],
+"2331": [
+[
+"A03",
+"Extracción de sal marina"
+]
+],
+"2332": [
+[
+"A03",
+"Extracción de sal manantial y sal gema"
+]
+],
+"234": [
+[
+"A03",
+"Extracción de piritas y azufre"
+]
+],
+"2391": [
+[
+"A03",
+"Extracción de fluorita"
+]
+],
+"2392": [
+[
+"A03",
+"Extracción de turba"
+]
+],
+"2399": [
+[
+"A03",
+"Extracción de otros minerales no metálicos ni energéticos no clasificados en otras partes"
+]
+],
+"241": [
+[
+"A03",
+"Fabricación de productos de tierras cocidas para la construcción (excepto artículos refractarios)."
+]
+],
+"2421": [
+[
+"A03",
+"Fabricación de cementos artificiales"
+]
+],
+"2422": [
+[
+"A03",
+"Fabricación de cementos naturales"
+]
+],
+"2423": [
+[
+"A03",
+"Fabricación de cales y yesos"
+]
+],
+"2431": [
+[
+"A03",
+"Fabricación de hormigones preparados"
+]
+],
+"2432": [
+[
+"A03",
+"Fabricación de productos en fibrocemento"
+]
+],
+"2433": [
+[
+"A03",
+"Fabricación de otros artículos derivados del cemento, excepto pavimentos"
+]
+],
+"2434": [
+[
+"A03",
+"Fabricación pavimentos derivados del cemento"
+]
+],
+"2435": [
+[
+"A03",
+"Fabricación de artículos derivados del yeso y escayola"
+]
+],
+"244": [
+[
+"A03",
+"Industrias de la piedra natural"
+]
+],
+"245": [
+[
+"A03",
+"Fabricación de abrasivos"
+]
+],
+"2461": [
+[
+"A03",
+"Fabricación de vidrio plano"
+]
+],
+"2462": [
+[
+"A03",
+"Fabricación de vidrio hueco"
+]
+],
+"2463": [
+[
+"A03",
+"Fabricación de vidrio técnico"
+]
+],
+"2464": [
+[
+"A03",
+"Fabricación de fibra de vidrio"
+]
+],
+"2465": [
+[
+"A03",
+"Manipulado de vidrio"
+]
+],
+"2466": [
+[
+"A03",
+"Fabricación de fritas y esmaltes cerámicos"
+]
+],
+"2471": [
+[
+"A03",
+"Fabricación de artículos refractarios"
+]
+],
+"2472": [
+[
+"A03",
+"Fabricación de baldosas para pavimentación o revestimientos sin barnizar ni esmaltar"
+]
+],
+"2473": [
+[
+"A03",
+"Fabricación de baldosas para pavimentación o revestimiento barnizadas o esmaltadas"
+]
+],
+"2474": [
+[
+"A03",
+"Fabricación de vajillas, artículos del hogar y objetos de adorno de material cerámico"
+]
+],
+"2475": [
+[
+"A03",
+"Fabricación de aparatos sanitarios de loza, porcelana y gres"
+]
+],
+"2476": [
+[
+"A03",
+"Fabricación de aisladores y piezas de material cerámico para instalaciones eléctricas"
+]
+],
+"2479": [
+[
+"A03",
+"Fabricación otros productos cerámicos no clasificados en otras partes"
+]
+],
+"249": [
+[
+"A03",
+"Industria otros productos minerales no metálicos no clasificados en otras partes"
+]
+],
+"2511": [
+[
+"A03",
+"Fabricación de productos químicos orgánicos de origen petroquímico"
+]
+],
+"2512": [
+[
+"A03",
+"Fabricación de otros productos químicos orgánicos"
+]
+],
+"2513": [
+[
+"A03",
+"Fabricación de productos químicos inorgánicos excepto gases comprimidos"
+]
+],
+"2514": [
+[
+"A03",
+"Fabricación de primeras materias plásticas"
+]
+],
+"2515": [
+[
+"A03",
+"Fabricación de caucho y látex sintéticos"
+]
+],
+"2516": [
+[
+"A03",
+"Fabricación fibras artificiales y sintéticas"
+]
+],
+"2517": [
+[
+"A03",
+"Fabricación de ácido y anhídrico ftálico y maléico y de ácidos isoftálico y tereftálico."
+]
+],
+"2521": [
+[
+"A03",
+"Fabricación de abonos"
+]
+],
+"2522": [
+[
+"A03",
+"Fabricación de plaguicidas"
+]
+],
+"2531": [
+[
+"A03",
+"Fabricación de gases comprimidos"
+]
+],
+"2532": [
+[
+"A03",
+"Fabricación de colorantes y pigmentos"
+]
+],
+"2533": [
+[
+"A03",
+"Fabricación de pinturas, barnices y lacas"
+]
+],
+"2534": [
+[
+"A03",
+"Fabricación de tintas de imprenta"
+]
+],
+"2535": [
+[
+"A03",
+"Tratamiento aceites y grasas para usos industriales"
+]
+],
+"2536": [
+[
+"A03",
+"Fabricación de aceites esenciales y sustancias aromáticas, naturales y sintéticas"
+]
+],
+"2537": [
+[
+"A03",
+"Fabricación de colas y gelatinas y de productos auxiliares para la industria textil, del cuero y del caucho"
+]
+],
+"2538": [
+[
+"A03",
+"Fabricación de explosivos"
+]
+],
+"2539": [
+[
+"A03",
+"Fabricación de otros productos químicos de uso industrial no clasificados en otras partes"
+]
+],
+"2541": [
+[
+"A03",
+"Fabricación productos farmacéuticos de base"
+]
+],
+"2542": [
+[
+"A03",
+"Fabricación de especialidades y otros productos farmacéuticos"
+]
+],
+"2551": [
+[
+"A03",
+"Fabricación de jabones comunes, detergentes y lejías"
+]
+],
+"2552": [
+[
+"A03",
+"Fabricación de jabones de tocador y otros productos de perfumería y cosmética"
+]
+],
+"2553": [
+[
+"A03",
+"Fabricación de derivados de ceras y parafinas"
+]
+],
+"2554": [
+[
+"A03",
+"Fabricación de material fotográfico sensible"
+]
+],
+"2555": [
+[
+"A03",
+"Fabricación de artículos pirotécnicos, cerillas y fósforos"
+]
+],
+"2559": [
+[
+"A03",
+"Fabricación de otros productos químicos destinados principalmente al consumo final no clasificados en otras partes"
+]
+],
+"299": [
+[
+"A05",
+"Otros profesionales relacionados con las industrias de la aeronáutica, de la telecomunicación y de la mecánica de precisión no clasificados en otras partes"
+]
+],
+"311": [
+[
+"A05",
+"Ingenieros Industriales y Textiles"
+]
+],
+"3111": [
+[
+"A03",
+"Fundición de piezas de hierro y acero"
+]
+],
+"3112": [
+[
+"A03",
+"Fundición de piezas de metales no férreos y sus aleaciones"
+]
+],
+"312": [
+[
+"A03",
+"Forja, estampado, embutición, troquelado, corte y repulsado"
+]
+],
+"313": [
+[
+"A03",
+"Tratamiento y recubrimiento de los metales"
+]
+],
+"3141": [
+[
+"A03",
+"Carpintería metálica"
+]
+],
+"3142": [
+[
+"A03",
+"Fabricación de estructuras metálicas"
+]
+],
+"315": [
+[
+"A03",
+"Construcción de grandes depósitos y calderería gruesa"
+]
+],
+"3161": [
+[
+"A03",
+"Fabricación de herramientas manuales"
+]
+],
+"3162": [
+[
+"A03",
+"Fabricación de artículos de ferretería y cerrajería"
+]
+],
+"3163": [
+[
+"A03",
+"Tornillería y fabricación de artículos derivados del alambre"
+]
+],
+"3164": [
+[
+"A03",
+"Fabricación de artículos de menaje"
+]
+],
+"3165": [
+[
+"A03",
+"Fabricación de cocinas, calentadores y aparatos domésticos de calefacción, no eléctricos"
+]
+],
+"3166": [
+[
+"A03",
+"Fabricación de mobiliario metálico"
+]
+],
+"3167": [
+[
+"A03",
+"Fabricación de recipientes y envases metálicos"
+]
+],
+"3168": [
+[
+"A03",
+"Fabricación de armas ligeras y sus municiones"
+]
+],
+"3169": [
+[
+"A03",
+"Fabricación de otros artículos acabados en metales no clasificados en otras partes"
+]
+],
+"3191": [
+[
+"A03",
+"Mecánica general"
+]
+],
+"3199": [
+[
+"A03",
+"Talleres mecánicos no clasificados en otras partes"
+]
+],
+"321": [
+[
+"A05",
+"Ingenieros Técnicos Industriales y Textiles, Ayudantes y Peritos"
+]
+],
+"3211": [
+[
+"A03",
+"Construcción de máquinas agrícolas"
+]
+],
+"3212": [
+[
+"A03",
+"Construcción de tractores agrícolas"
+]
+],
+"322": [
+[
+"A05",
+"Técnicos en Artes Graficas"
+]
+],
+"3221": [
+[
+"A03",
+"Construcción de maquinas para trabajar los metales"
+]
+],
+"3222": [
+[
+"A03",
+"Construcción de maquinas para trabajar la madera y el corcho"
+]
+],
+"3223": [
+[
+"A03",
+"Fabricación de útiles, equipos, piezas y accesorios para maquinas- herramientas"
+]
+],
+"3231": [
+[
+"A03",
+"Construcción de maquinas textiles y sus accesorios"
+]
+],
+"3232": [
+[
+"A03",
+"Construcción de maquinas para las industrias del cuero y calzado"
+]
+],
+"3233": [
+[
+"A03",
+"Fabricación de máquinas de coser"
+]
+],
+"3241": [
+[
+"A03",
+"Construcción de máquinas para las industrias alimenticias, de bebidas y del tabaco"
+]
+],
+"3242": [
+[
+"A03",
+"Construcción de máquinas para la industria química"
+]
+],
+"3243": [
+[
+"A03",
+"Construcción de máquinas para las industrias de transformación del caucho y materias plásticas"
+]
+],
+"3251": [
+[
+"A03",
+"Construcción de máquinas y equipo para minería, construcción y obras públicas"
+]
+],
+"3252": [
+[
+"A03",
+"Construcción de máquinas y equipo para las industrias de productos minerales no metálicos"
+]
+],
+"3253": [
+[
+"A03",
+"Construcción de máquinas para la siderurgia y fundición"
+]
+],
+"3254": [
+[
+"A03",
+"Construcción de maquinaria de elevación y manipulación"
+]
+],
+"3261": [
+[
+"A03",
+"Fabricación de engranajes, cadenas de transmisión y otros órganos de transmisión"
+]
+],
+"3262": [
+[
+"A03",
+"Fabricación de rodamientos"
+]
+],
+"3291": [
+[
+"A03",
+"Construcción de máquinas para las industrias de papel, cartón y artes gráficas"
+]
+],
+"3292": [
+[
+"A03",
+"Construcción de máquinas de lavado y limpieza en seco"
+]
+],
+"3293": [
+[
+"A03",
+"Construcción de motores y turbinas (excepto los destinados al transporte)"
+]
+],
+"3294": [
+[
+"A03",
+"Construcción de maquinaria para la manipulación de fluidos"
+]
+],
+"3299": [
+[
+"A03",
+"Construcción de otras máquinas y equipos no clasificados en otras partes"
+]
+],
+"330": [
+[
+"A03",
+"Construcción de máquinas de oficina y ordenadores (incluida su instalación)."
+]
+],
+"341": [
+[
+"A03",
+"Fabricación de hilos y cables eléctricos"
+]
+],
+"342": [
+[
+"A03",
+"Fabricación de material eléctrico de utilización y equipamiento"
+]
+],
+"343": [
+[
+"A03",
+"Fabricación de pilas y acumuladores"
+]
+],
+"344": [
+[
+"A03",
+"Fabricación de contadores y aparatos de medida, control y verificación eléctricos."
+]
+],
+"345": [
+[
+"A03",
+"Fabricación de aparatos electrodomésticos"
+]
+],
+"346": [
+[
+"A03",
+"Fabricación de lámparas y material de alumbrado."
+]
+],
+"3511": [
+[
+"A03",
+"Fabricación de aparatos y equipos telefónico y telegráfico"
+]
+],
+"3512": [
+[
+"A03",
+"Fabricación de aparatos y equipo de radiocomunicación, radiodifusión y televisión"
+]
+],
+"352": [
+[
+"A03",
+"Fabricación de aparatos y equipo electromédico y de uso profesional y científico"
+]
+],
+"353": [
+[
+"A03",
+"Fabricación de aparatos y equipo electrónico de señalización, control y programación"
+]
+],
+"354": [
+[
+"A03",
+"Fabricación de componentes electrónicos y circuitos integrados"
+]
+],
+"3551": [
+[
+"A03",
+"Fabricación de receptores de radio y televisión y aparatos de registro y reproducción de sonido e imagen"
+]
+],
+"3552": [
+[
+"A03",
+"Edición de soportes grabados de sonido, de video y de informática"
+]
+],
+"361": [
+[
+"A03",
+"Construcción y montaje de vehículos automóviles y sus motores"
+]
+],
+"362": [
+[
+"A03",
+"Construcción de carrocerías, remolques y volquetes"
+]
+],
+"363": [
+[
+"A03",
+"Fabricación de equipo, componentes, accesorios y piezas de repuesto para vehículos automóviles."
+]
+],
+"371": [
+[
+"A03",
+"Construcción naval"
+]
+],
+"372": [
+[
+"A03",
+"Reparación y mantenimiento de buques"
+]
+],
+"381": [
+[
+"A03",
+"Construcción, reparación y mantenimiento de material ferroviario"
+]
+],
+"382": [
+[
+"A03",
+"Construcción, reparación y mantenimiento de aeronaves"
+]
+],
+"383": [
+[
+"A03",
+"Construcción de bicicletas, motocicletas y sus piezas de repuesto."
+]
+],
+"389": [
+[
+"A03",
+"Construcción de otro material transporte no clasificado en otras partes."
+]
+],
+"391": [
+[
+"A03",
+"Fabricación de instrumentos de precisión, medida y control"
+]
+],
+"3921": [
+[
+"A03",
+"Fabricación de material médico-quirúrgico"
+]
+],
+"3922": [
+[
+"A03",
+"Fabricación de aparatos de prótesis y ortopedia"
+]
+],
+"3931": [
+[
+"A03",
+"Fabricación de instrumentos ópticos y material fotográfico y cinematográfico (excepto monturas para gafas)."
+]
+],
+"3932": [
+[
+"A03",
+"Fabricación de monturas para gafas (excepto las de plástico)."
+]
+],
+"399": [
+[
+"A03",
+"Fabricación de relojes y otros instrumentos no clasificados en otras partes"
+],
+[
+"A05",
+"Otros profesionales relacionados con otras industrias manufactureras no clasificados en otras partes"
+]
+],
+"411": [
+[
+"A05",
+"Arquitectos"
+]
+],
+"4111": [
+[
+"A03",
+"Fabricación y envasado de aceite de oliva"
+]
+],
+"4112": [
+[
+"A03",
+"Fabricación de aceite de oliva"
+]
+],
+"4113": [
+[
+"A03",
+"Envasado de aceite de oliva"
+]
+],
+"412": [
+[
+"A05",
+"Ingenieros de Caminos, Canales y Puertos"
+]
+],
+"4121": [
+[
+"A03",
+"Extracción y envasado de aceites de semillas oleaginosas y de orujo de aceituna"
+]
+],
+"4122": [
+[
+"A03",
+"Obtención y envasado de aceites y grasas de animales marinos"
+]
+],
+"4123": [
+[
+"A03",
+"Refinado, hidrogenación, envasado y otros tratamientos similares de cuerpos grasos vegetales y animales"
+]
+],
+"4124": [
+[
+"A03",
+"Obtención y envasado de margarina y grasas alimenticias similares"
+]
+],
+"4131": [
+[
+"A03",
+"Sacrificio y despiece de ganado en general"
+]
+],
+"4132": [
+[
+"A03",
+"Fabricación de productos cárnicos de todas clases"
+]
+],
+"4133": [
+[
+"A03",
+"Salas de despiece autónomas, industrias de aprovechamiento y transformación de subproductos cárnicos para usos industriales y alimentación animal"
+]
+],
+"4134": [
+[
+"A03",
+"Incubación y venta de polluelos recién nacidos, mediante la compra de huevos fértiles"
+]
+],
+"4141": [
+[
+"A03",
+"Preparación de leche"
+]
+],
+"4142": [
+[
+"A03",
+"Preparación de leche en conserva"
+]
+],
+"4143": [
+[
+"A03",
+"Fabricación de queso y mantequilla"
+]
+],
+"4144": [
+[
+"A03",
+"Elaboración de helados y similares"
+]
+],
+"415": [
+[
+"A03",
+"Fabricación de jugos y conservas vegetales"
+]
+],
+"416": [
+[
+"A03",
+"Fabricación de conservas de pescado y otros productos marinos"
+]
+],
+"4171": [
+[
+"A03",
+"Fabricación de harinas y sémolas"
+]
+],
+"4172": [
+[
+"A03",
+"Fabricación de otros productos de molinería"
+]
+],
+"4181": [
+[
+"A03",
+"Fabricación de pastas alimenticias"
+]
+],
+"4182": [
+[
+"A03",
+"Fabricación de productos amiláceos"
+]
+],
+"4191": [
+[
+"A03",
+"Industria del pan y de la bollería"
+]
+],
+"4192": [
+[
+"A03",
+"Industrias de la bollería, pastelería y galletas"
+]
+],
+"4193": [
+[
+"A03",
+"Industria de elaboración de masas fritas"
+]
+],
+"420": [
+[
+"A03",
+"Industria del azúcar"
+]
+],
+"421": [
+[
+"A05",
+"Arquitectos Técnicos y Aparejadores"
+]
+],
+"4211": [
+[
+"A03",
+"Industria del cacao y chocolate"
+]
+],
+"4212": [
+[
+"A03",
+"Elaboración de productos de confitería"
+]
+],
+"422": [
+[
+"A05",
+"Ingenieros Técnicos de Obras Publicas, Ayudantes y Peritos"
+]
+],
+"4221": [
+[
+"A03",
+"Forrajes deshidratados, melazados, etc., para la alimentación animal"
+]
+],
+"4222": [
+[
+"A03",
+"Harinas de pescado y subproductos animales, productos derivados del reciclaje y transformación de residuos alimenticios y otros preparados para la elaboración de piensos"
+]
+],
+"4223": [
+[
+"A03",
+"Elaboración de piensos compuestos de cualquier clase, a excepción de los incluidos en el epígrafe 422.4"
+]
+],
+"4224": [
+[
+"A03",
+"Elaboración de piensos compuestos para perros, gatos y otros animales familiares"
+]
+],
+"4231": [
+[
+"A03",
+"Elaboración de café, te, y sucedáneos de café"
+]
+],
+"4232": [
+[
+"A03",
+"Elaboración de sopas preparadas, extractos y condimentos"
+]
+],
+"4233": [
+[
+"A03",
+"Elaboración de productos dietéticos y de régimen"
+]
+],
+"4239": [
+[
+"A03",
+"Elaboración de otros productos alimenticios no clasificados en otras partes"
+]
+],
+"4241": [
+[
+"A03",
+"Destilación y rectificación de alcoholes"
+]
+],
+"4242": [
+[
+"A03",
+"Obtención de aguardientes naturales"
+]
+],
+"4243": [
+[
+"A03",
+"Obtención de aguardientes compuestos, licores y aperitivos no procedentes de vino"
+]
+],
+"4251": [
+[
+"A03",
+"Elaboración y crianza de vinos"
+]
+],
+"4252": [
+[
+"A03",
+"Elaboración de vinos espumosos"
+]
+],
+"4253": [
+[
+"A03",
+"Elaboración de otros vinos especiales"
+]
+],
+"4259": [
+[
+"A03",
+"Otras industrias vinícolas no clasificados en otras partes"
+]
+],
+"426": [
+[
+"A03",
+"Sidrerías"
+]
+],
+"427": [
+[
+"A03",
+"Fabricación de cerveza y malta cervecera"
+]
+],
+"4281": [
+[
+"A03",
+"Preparación y envasado de aguas minerales naturales"
+]
+],
+"4282": [
+[
+"A03",
+"Fabricación de aguas gaseosas y otras bebidas analcohólicas"
+]
+],
+"4291": [
+[
+"A03",
+"Elaboración de cigarros, cigarrillos y otros productos del tabaco"
+]
+],
+"4292": [
+[
+"A03",
+"Primera transformación del tabaco sin elaboración de cigarros, cigarrillos, picadura, etc."
+]
+],
+"431": [
+[
+"A05",
+"Delineantes"
+]
+],
+"4311": [
+[
+"A03",
+"Preparación de las fibras de algodón (desmotado, cardado, peinado)."
+]
+],
+"4312": [
+[
+"A03",
+"Hilado y retorcido del algodón y sus mezclas"
+]
+],
+"4313": [
+[
+"A03",
+"Tejido del algodón y sus mezclas"
+]
+],
+"432": [
+[
+"A05",
+"Decoradores diseñadores de interiores"
+]
+],
+"4321": [
+[
+"A03",
+"Preparación de las fibras de lana (clasificación, lavado, cardado, peinado)"
+]
+],
+"4322": [
+[
+"A03",
+"Hilado y retorcido de la lana y sus mezclas."
+]
+],
+"4323": [
+[
+"A03",
+"Tejido de la lana y sus mezclas"
+]
+],
+"433": [
+[
+"A03",
+"Industria de la seda natural y sus mezclas y de las fibras artificiales y sintéticas"
+]
+],
+"434": [
+[
+"A03",
+"Industria de las fibras duras y sus mezclas"
+]
+],
+"4351": [
+[
+"A03",
+"Fabricación de géneros de punto en pieza"
+]
+],
+"4352": [
+[
+"A03",
+"Fabricación de calcetería"
+]
+],
+"4353": [
+[
+"A03",
+"Fabricación de prendas interiores y ropa de dormir de punto"
+]
+],
+"4354": [
+[
+"A03",
+"Fabricación de prendas exteriores de punto"
+]
+],
+"436": [
+[
+"A03",
+"Acabado de textiles"
+]
+],
+"4371": [
+[
+"A03",
+"Fabricación de alfombras y tapices"
+]
+],
+"4372": [
+[
+"A03",
+"Fabricación de tejidos impregnados"
+]
+],
+"4391": [
+[
+"A03",
+"Cordelería"
+]
+],
+"4392": [
+[
+"A03",
+"Fabricación de fieltros, tules, encajes, pasamanería, etc."
+]
+],
+"4393": [
+[
+"A03",
+"Fabricación de textiles con fibras de recuperación"
+]
+],
+"4399": [
+[
+"A03",
+"Otras industrias textiles no clasificadas en otras partes"
+]
+],
+"441": [
+[
+"A03",
+"Curticion y acabado de cueros y pieles"
+],
+[
+"A05",
+"Técnicos Superiores en Desarrollo de Proyectos Urbanísticos y Operaciones Topográficas"
+]
+],
+"4421": [
+[
+"A03",
+"Fabricación de artículos de marroquinería y viajes"
+]
+],
+"4422": [
+[
+"A03",
+"Fabricación de guantes de piel"
+]
+],
+"4429": [
+[
+"A03",
+"Fabricación otros artículos de cuero no clasificadas en otras partes"
+]
+],
+"451": [
+[
+"A03",
+"Fabricación en serie de calzado (excepto el de caucho y madera)"
+],
+[
+"A05",
+"Ingenieros en geodesia y cartografía"
+]
+],
+"452": [
+[
+"A03",
+"Fabricación de calzado de artesanía y a medida ( incluido el calzado ortopédico)"
+]
+],
+"453": [
+[
+"A03",
+"Confección en serie de toda clase de prendas de vestir y sus complementos"
+]
+],
+"454": [
+[
+"A03",
+"Confección a medida de prendas de vestir y sus complementos"
+]
+],
+"4551": [
+[
+"A03",
+"Confección de artículos textiles para el hogar y tapicería"
+]
+],
+"4559": [
+[
+"A03",
+"Confección de otros artículos textiles no clasificados en otras partes"
+]
+],
+"4561": [
+[
+"A03",
+"Peletería natural"
+]
+],
+"4562": [
+[
+"A03",
+"Peletería artificial"
+]
+],
+"461": [
+[
+"A03",
+"Aserrado y preparación industrial de la madera (aserrado, cepillado, pulido, lavado, etc.)."
+]
+],
+"4621": [
+[
+"A03",
+"Chapas de madera"
+]
+],
+"4622": [
+[
+"A03",
+"Maderas chapadas, contrachapadas y tableros celulares"
+]
+],
+"4623": [
+[
+"A03",
+"Tableros y paneles de fibras y de partículas"
+]
+],
+"4624": [
+[
+"A03",
+"Maderas mejoradas"
+]
+],
+"463": [
+[
+"A03",
+"Fabricación en serie de piezas de carpintería, parquet y estructuras de madera para la construcción"
+]
+],
+"464": [
+[
+"A03",
+"Fabricación de envases y embalajes de madera."
+]
+],
+"465": [
+[
+"A03",
+"Fabricación de objetos diversos de madera (excepto muebles)."
+]
+],
+"466": [
+[
+"A03",
+"Fabricación de productos de corcho"
+]
+],
+"467": [
+[
+"A03",
+"Fabricación de artículos de junco y caña, cestería, brochas, cepillos, etc. (excepto muebles)."
+]
+],
+"4681": [
+[
+"A03",
+"Fabricación de mobiliario de madera para el hogar"
+]
+],
+"4682": [
+[
+"A03",
+"Fabricación de mobiliario de madera escolar y de oficina"
+]
+],
+"4683": [
+[
+"A03",
+"Fabricación de muebles diversos de madera, junco, mimbre y caña"
+]
+],
+"4684": [
+[
+"A03",
+"Fabricación de ataúdes"
+]
+],
+"4685": [
+[
+"A03",
+"Actividades anexas a la industria del mueble (acabado, barnizado, tapizado, dorado, etc.)."
+]
+],
+"471": [
+[
+"A03",
+"Fabricación de pasta papelera"
+]
+],
+"472": [
+[
+"A03",
+"Fabricación de papel y cartón"
+]
+],
+"4731": [
+[
+"A03",
+"Fabricación de cartón ondulado y artículos de cartón ondulado"
+]
+],
+"4732": [
+[
+"A03",
+"Fabricación de otros artículos de envase y embalaje en papel y cartón"
+]
+],
+"4733": [
+[
+"A03",
+"Fabricación de artículos de oficina, escritorio, etc. de papel y cartón"
+]
+],
+"4734": [
+[
+"A03",
+"Fabricación de artículos de decoración y de uso doméstico en papel y cartón"
+]
+],
+"4739": [
+[
+"A03",
+"Fabricación de otros manipulados en papel y cartón no clasificados en otras partes"
+]
+],
+"474": [
+[
+"A03",
+"Artes graficas (impresión grafica)."
+]
+],
+"475": [
+[
+"A03",
+"Actividades anexas a las artes graficas"
+]
+],
+"4761": [
+[
+"A03",
+"Edición de libros"
+]
+],
+"4762": [
+[
+"A03",
+"Edición de periódicos y revistas"
+]
+],
+"4769": [
+[
+"A03",
+"Otras ediciones no clasificadas en otras partes"
+]
+],
+"4811": [
+[
+"A03",
+"Fabricación cubiertas y cámaras"
+]
+],
+"4812": [
+[
+"A03",
+"Recauchutado y reconstrucción de cubiertas"
+]
+],
+"4819": [
+[
+"A03",
+"Fabricación de otros artículos caucho no clasificados en otras partes"
+]
+],
+"4821": [
+[
+"A03",
+"Fabricación productos semielaborados de materias plásticas"
+]
+],
+"4822": [
+[
+"A03",
+"Fabricación de artículos acabados de materias plásticas"
+]
+],
+"4911": [
+[
+"A03",
+"Joyería"
+]
+],
+"4912": [
+[
+"A03",
+"Bisutería"
+]
+],
+"492": [
+[
+"A03",
+"Fabricación de instrumentos de música"
+]
+],
+"493": [
+[
+"A03",
+"Laboratorios fotográficos y cinematográficos"
+]
+],
+"4941": [
+[
+"A03",
+"Fabricación de juegos, juguetes y artículos de puericultura"
+]
+],
+"4942": [
+[
+"A03",
+"Fabricación de artículos de deporte"
+]
+],
+"4951": [
+[
+"A03",
+"Fabricación de artículos de escritorio"
+]
+],
+"4959": [
+[
+"A03",
+"Fabricación de otros artículos no clasificadas en otras partes"
+]
+],
+"499": [
+[
+"A05",
+"Otros profesionales relacionados con la construcción no clasificados en otras partes"
+]
+],
+"5011": [
+[
+"A03",
+"Construcción completa, reparación y conservación de edificaciones"
+]
+],
+"5012": [
+[
+"A03",
+"Construcción completa, reparación y conservación de obras civiles"
+]
+],
+"5013": [
+[
+"A03",
+"Albañilería y pequeños trabajos de construcción en general"
+]
+],
+"5021": [
+[
+"A03",
+"Demoliciones y derribos en general"
+]
+],
+"5022": [
+[
+"A03",
+"Consolidación y preparación de terrenos para la construcción de edificaciones, incluidos sistemas de agotamiento y dragados"
+]
+],
+"5023": [
+[
+"A03",
+"Consolidación y preparación de terrenos para la realización de obras civiles, incluidos sistemas de agotamiento y dragados"
+]
+],
+"5024": [
+[
+"A03",
+"Cimentaciones y pavimentaciones para la construcción de edificaciones"
+]
+],
+"5025": [
+[
+"A03",
+"Cimentaciones y pavimentación en obras civiles"
+]
+],
+"5026": [
+[
+"A03",
+"Perforaciones para alumbramiento de aguas"
+]
+],
+"5031": [
+[
+"A03",
+"Preparación y montaje de estructuras, cubiertas y cubriciones en edificaciones"
+]
+],
+"5032": [
+[
+"A03",
+"Preparación y montaje de estructuras y cubiertas y cubriciones en obras civiles"
+]
+],
+"5033": [
+[
+"A03",
+"Montaje e instalación de estructuras metálicas para transportes, puertos, obras hidráulicas, puentes, postes y torres metálicas, carriles, etc."
+]
+],
+"5034": [
+[
+"A03",
+"Elaboración de obra en piedra natural o artificial, o con materiales para la construcción, siempre que no se empleen maquinas movidas mecánicamente ni más de cuatro obreros"
+]
+],
+"5041": [
+[
+"A03",
+"Instalaciones eléctricas en general. Instalación de redes telegráficas, telefónicas, telefonía sin hilos y televisión. Instalaciones de sistemas de balización de puertos y aeropuertos"
+]
+],
+"5042": [
+[
+"A03",
+"Instalaciones de fontanería"
+]
+],
+"5043": [
+[
+"A03",
+"Instalaciones de frio, calor y acondicionamiento de aire"
+]
+],
+"5044": [
+[
+"A03",
+"Instalaciones de pararrayos y similares"
+]
+],
+"5045": [
+[
+"A03",
+"Montaje e instalación de cocinas de todo tipo y clase, con todos sus accesorios, para todo uso, menos el industrial"
+]
+],
+"5046": [
+[
+"A03",
+"Montaje e instalación de aparatos elevadores de cualquier clase y tipo"
+]
+],
+"5047": [
+[
+"A03",
+"Instalaciones telefónicas, telegráficas, telegráficas sin hilos y de televisión, en edificios y construcciones de cualquier clase"
+]
+],
+"5048": [
+[
+"A03",
+"Montajes metálicos e instalaciones industriales completas, sin vender ni aportar la maquinaria ni los elementos objeto de la instalación o montaje"
+]
+],
+"5051": [
+[
+"A03",
+"Revestimientos exteriores e interiores de todas clases y en todo tipo de obras"
+]
+],
+"5052": [
+[
+"A03",
+"Solados y pavimentos de todas clases y en cualquier tipo de obras"
+]
+],
+"5053": [
+[
+"A03",
+"Preparación y colocación de solados y pavimentos de madera de cualquier clase"
+]
+],
+"5054": [
+[
+"A03",
+"Colocación de aislamientos fónicos, térmicos y acústicos de cualquier clase y para cualquier tipo de obras"
+]
+],
+"5055": [
+[
+"A03",
+"Carpintería y cerrajería"
+]
+],
+"5056": [
+[
+"A03",
+"Pintura de cualquier tipo y clase y revestimientos con papel, tejidos o plásticos y terminación y decoración de edificios y locales"
+]
+],
+"5057": [
+[
+"A03",
+"Trabajos en yeso y escayola y decoración de edificios y locales"
+]
+],
+"5060": [
+[
+"A03",
+"Instalación de andamios, cimbras, encofrados, etc., incluso para usos distintos de la construcción"
+]
+],
+"507": [
+[
+"A03",
+"Construcción, reparación y conservación de toda clase de obras"
+]
+],
+"508": [
+[
+"A03",
+"Agrupaciones y uniones temporales de empresas"
+]
+],
+"511": [
+[
+"A05",
+"Agentes Comerciales"
+]
+],
+"521": [
+[
+"A05",
+"Técnicos en hostelería"
+]
+],
+"599": [
+[
+"A05",
+"Otros profesionales relacionados con el comercio y la hostelería no clasificados en otras partes"
+]
+],
+"611": [
+[
+"A03",
+"Comercio al por mayor de toda clase de mercancías especificadas en los grupos 612 al 617 y 619"
+],
+[
+"A05",
+"Agentes de ferrocarriles"
+]
+],
+"612": [
+[
+"A05",
+"Conductores de vehículos terrestres"
+]
+],
+"6121": [
+[
+"A03",
+"Comercio al por mayor de toda clase de productos alimenticios, bebidas y tabacos especificados en los epígrafes 612.2 a 612.7 y 612.9"
+]
+],
+"6122": [
+[
+"A03",
+"Comercio al por mayor de cereales, simientes, plantas, abonos, sustancias fertilizantes, plaguicidas, animales vivos, tabaco en rama, alimentos para el ganado y materias primas marinas (peces vivos, algas, esponjas, conchas, etc.)."
+]
+],
+"6123": [
+[
+"A03",
+"Comercio al por mayor de frutas y frutos, verduras, patatas, legumbres frescas y hortalizas."
+]
+],
+"6124": [
+[
+"A03",
+"Comercio al por mayor de carnes, productos y derivados cárnicos elaborados, huevos, aves y caza"
+]
+],
+"6125": [
+[
+"A03",
+"Comercio al por mayor de leche, productos lácteos, miel, aceites y grasas comestibles"
+]
+],
+"6126": [
+[
+"A03",
+"Comercio al por mayor de bebidas y tabaco"
+]
+],
+"6127": [
+[
+"A03",
+"Comercio al por mayor de vinos y vinagres del país"
+]
+],
+"6128": [
+[
+"A03",
+"Comercio al por mayor de pescados y otros productos de la pesca y de la acuicultura."
+]
+],
+"6129": [
+[
+"A03",
+"Comercio al por mayor de otros productos alimenticios, helados de todas clases, etc."
+]
+],
+"6131": [
+[
+"A03",
+"Comercio al por mayor de toda clase de productos textiles, de confección, calzado y artículos de cuero especificados en los epígrafes 613.2 al 613.5 y 613.9"
+]
+],
+"6132": [
+[
+"A03",
+"Comercio al por mayor de tejidos por metros, textiles para el hogar y alfombras."
+]
+],
+"6133": [
+[
+"A03",
+"Comercio al por mayor de prendas exteriores de vestir."
+]
+],
+"6134": [
+[
+"A03",
+"Comercio al por mayor de calzado, peletería, artículos de cuero y marroquinería."
+]
+],
+"6135": [
+[
+"A03",
+"Comercio al por mayor de camisería, lencería, mercería y géneros de punto."
+]
+],
+"6139": [
+[
+"A03",
+"Comercio al por mayor de accesorios del vestido y otros productos textiles no clasificados en otras partes"
+]
+],
+"6141": [
+[
+"A03",
+"Comercio al por mayor de productos farmacéuticos y medicamentos."
+]
+],
+"6142": [
+[
+"A03",
+"Comercio al por mayor de productos de perfumería, droguería, higiene y belleza."
+]
+],
+"6143": [
+[
+"A03",
+"Comercio al por mayor de productos para el mantenimiento y funcionamiento del hogar."
+]
+],
+"6144": [
+[
+"A03",
+"Comercio al por mayor de productos zoosanitarios."
+]
+],
+"6151": [
+[
+"A03",
+"Comercio al por mayor de vehículos, motocicletas, bicicletas y sus accesorios."
+]
+],
+"6152": [
+[
+"A03",
+"Comercio al por mayor de muebles"
+]
+],
+"6153": [
+[
+"A03",
+"Comercio al por mayor de aparatos electrodomésticos y ferretería."
+]
+],
+"6154": [
+[
+"A03",
+"Comercio al por mayor de aparatos y materiales radioeléctricos y electrónicos."
+]
+],
+"6155": [
+[
+"A03",
+"Comercio al por mayor de obras de arte y antigüedades"
+]
+],
+"6156": [
+[
+"A03",
+"Galerías de arte"
+]
+],
+"6159": [
+[
+"A03",
+"Comercio al por mayor de otros artículos de consumo duradero no especificados en los epígrafes anteriores."
+]
+],
+"6161": [
+[
+"A03",
+"Comercio al por mayor de carbón."
+]
+],
+"6162": [
+[
+"A03",
+"Comercio al por mayor de hierro y acero."
+]
+],
+"6163": [
+[
+"A03",
+"Comercio al por mayor de minerales."
+]
+],
+"6164": [
+[
+"A03",
+"Comercio al por mayor de metales no férreos en bruto y productos semielaborados."
+]
+],
+"6165": [
+[
+"A03",
+"Comercio al por mayor de petróleo y lubricantes."
+]
+],
+"6166": [
+[
+"A03",
+"Comercio al por mayor de productos químicos industriales."
+]
+],
+"6169": [
+[
+"A03",
+"Otro comercio al por mayor interindustrial de la minería y química no especificado en los epígrafes anteriores."
+]
+],
+"6171": [
+[
+"A03",
+"Comercio al por mayor de fibras textiles brutas y productos semielaborados."
+]
+],
+"6172": [
+[
+"A03",
+"Comercio al por mayor de cueros y pieles en bruto."
+]
+],
+"6173": [
+[
+"A03",
+"Comercio al por mayor de madera y corcho."
+]
+],
+"6174": [
+[
+"A03",
+"Comercio al por mayor de materiales de construcción, vidrio y artículos de instalación."
+]
+],
+"6175": [
+[
+"A03",
+"Comercio al por mayor de maquinaria para la madera y el metal."
+]
+],
+"6176": [
+[
+"A03",
+"Comercio al por mayor de maquinaria agrícola."
+]
+],
+"6177": [
+[
+"A03",
+"Comercio al por mayor de maquinaria textil."
+]
+],
+"6178": [
+[
+"A03",
+"Comercio al por mayor de maquinas y material de oficina."
+]
+],
+"6179": [
+[
+"A03",
+"Comercio al por mayor interindustrial excepto minería y química de otros productos, maquinaria y material"
+]
+],
+"6181": [
+[
+"A03",
+"Comerciales exportadoras (exportación de toda clase de mercancías)"
+]
+],
+"6182": [
+[
+"A03",
+"Comercio al por mayor de toda clase de mercancías, exclusivamente dentro de las zonas y depósitos francos con productos en ellos consignados y que se limite exclusivamente al aprovisionamiento de buques extranjeros y españoles de gran cabotaje y altura, así como al de aeronaves extranjeras y españolas del servicio internacional, ya en forma directa, ya a través de una previa exportación al extranjero."
+]
+],
+"6191": [
+[
+"A03",
+"Comercio al por mayor de juguetes y artículos de deporte."
+]
+],
+"6192": [
+[
+"A03",
+"Comercio al por mayor de aparatos e instrumentos médicos, ortopédicos, ópticos y fotográficos."
+]
+],
+"6193": [
+[
+"A03",
+"Comercio al por mayor de metales preciosos, artículos de joyería, bisutería y de relojería."
+]
+],
+"6194": [
+[
+"A03",
+"Comercio al por mayor de productos de papel y cartón."
+]
+],
+"6195": [
+[
+"A03",
+"Comercio al por mayor de artículos de papelería y escritorio, artículos de dibujo y bellas artes."
+]
+],
+"6196": [
+[
+"A03",
+"Comercio al por mayor de libros, periódicos y revistas."
+]
+],
+"6197": [
+[
+"A03",
+"Comercio al por mayor de instrumentos de precisión, medida y similares."
+]
+],
+"6198": [
+[
+"A03",
+"Compra venta de ganado"
+]
+],
+"6199": [
+[
+"A03",
+"Comercio al por mayor de otros productos no clasificados en otras partes"
+]
+],
+"621": [
+[
+"A03",
+"Comercio al por mayor de chatarra y metales de desecho férreos y no férreos."
+]
+],
+"622": [
+[
+"A03",
+"Comercio al por mayor de otros productos de recuperación."
+]
+],
+"623": [
+[
+"A03",
+"Recuperación y comercio de residuos fuera de establecimiento permanente"
+]
+],
+"631": [
+[
+"A03",
+"Intermediarios del comercio"
+]
+],
+"641": [
+[
+"A03",
+"Comercio al por menor de frutas, verduras, hortalizas y tubérculos."
+]
+],
+"6421": [
+[
+"A03",
+"Comercio al por menor de carnes y despojo"
+]
+],
+"6422": [
+[
+"A03",
+"Comercio al por menor, en dependencias de venta de carnicerías-charcuterías, de carnes frescas y congeladas, despojos y toda clase de productos y derivados carnicos"
+]
+],
+"6423": [
+[
+"A03",
+"Comercio al por menor, en dependencias de venta de carnicerías-salchichería, de carnes frescas y congeladas, despojos, productos procedentes de industrias cárnicas y productos cárnicos frescos, crudos, adobados, tocino salado, embutidos de sangre (morcillas) y aquellos otros tradicionales de estas características para los que estén autorizados"
+]
+],
+"6424": [
+[
+"A03",
+"Comercio al por menor, en carnicerías, de carnes frescas y congeladas, despojos y productos y derivados cárnicos elaborados"
+]
+],
+"6425": [
+[
+"A03",
+"Comercio al por menor de huevos, aves, conejos de granja, caza y de productos derivados de los mismos."
+]
+],
+"6426": [
+[
+"A03",
+"Comercio al por menor, en casquerías, de vísceras y despojos procedentes de animales de abasto, frescos y congelados."
+]
+],
+"6431": [
+[
+"A03",
+"Comercio al por menor de pescados y otros productos de la pesca y de la acuicultura y de caracoles."
+]
+],
+"6432": [
+[
+"A03",
+"Comercio al por menor de bacalao y de otros pescados en salazón."
+]
+],
+"6441": [
+[
+"A03",
+"Comercio al por menor de pan, pastelería, confitería y similares y de leche y productos lácteos."
+]
+],
+"6442": [
+[
+"A03",
+"Despachos de pan, panes especiales y bollería."
+]
+],
+"6443": [
+[
+"A03",
+"Comercio al por menor de productos de pastelería, bollería y confitería."
+]
+],
+"6444": [
+[
+"A03",
+"Comercio al por menor de helados."
+]
+],
+"6445": [
+[
+"A03",
+"Comercio al por menor de bombones y caramelos."
+]
+],
+"6446": [
+[
+"A03",
+"Comercio al por menor de masas fritas, con o sin coberturas o rellenos, patatas fritas, productos de aperitivo, frutos secos, golosinas, preparados de chocolate y bebidas refrescantes."
+]
+],
+"645": [
+[
+"A03",
+"Comercio al por menor de vinos y bebidas de todas clases."
+]
+],
+"6461": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco de todas clases y formas en expendedurías generales, especiales e interiores."
+]
+],
+"6462": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco de todas clases y formas en extensiones transitorias de expendedurías generales."
+]
+],
+"6463": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco de todas clases y formas en expendedurías de carácter complementario."
+]
+],
+"6464": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco, realizado por establecimientos mercantiles, en régimen de autorizaciones de venta con recargo."
+]
+],
+"6465": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco, realizado a través de maquinas automáticas, en régimen de autorizaciones de venta con recargo."
+]
+],
+"6466": [
+[
+"A03",
+"Comercio al por menor de tabacos de todas clases y formas, en localidades donde no este estancada la venta."
+]
+],
+"6467": [
+[
+"A03",
+"Comercio al por menor de labores de tabaco realizado por minusválidos físicos titulares de autorizaciones especiales."
+]
+],
+"6468": [
+[
+"A03",
+"Comercio al por menor de artículos para fumadores."
+]
+],
+"6471": [
+[
+"A03",
+"Comercio al por menor de cualquier clase de productos alimenticios y de bebidas en establecimientos con vendedor."
+]
+],
+"6472": [
+[
+"A03",
+"Comercio al por menor de cualquier clase de productos alimenticios y de bebidas, en régimen de autoservicio o mixto en establecimientos cuya sala de ventas tenga una superficie inferior a 120 metros cuadrados."
+]
+],
+"6473": [
+[
+"A03",
+"Comercio al por menor de cualquier clase de productos alimenticios y de bebidas, en régimen de autoservicio o mixto en superservicio, denominados así cuando la superficie de su sala de ventas se halle comprendida entre 120 y 399 metros cuadrados."
+]
+],
+"6474": [
+[
+"A03",
+"Comercio al por menor de cualquier clase de productos alimenticios y bebidas, en régimen de autoservicio o mixto en supermercados, denominados así cuando la superficie de su sala de ventas sea igual o superior a 400 metros cuadrados."
+]
+],
+"6475": [
+[
+"A03",
+"Suministro de productos alimenticios y bebidas, excluido el tabaco, a través de maquinas expendedoras."
+]
+],
+"6511": [
+[
+"A03",
+"Comercio al por menor de productos textiles, confecciones para el hogar, alfombras y similares y artículos de tapicería."
+]
+],
+"6512": [
+[
+"A03",
+"Comercio al por menor de toda clase de prendas para el vestido y tocado."
+]
+],
+"6513": [
+[
+"A03",
+"Comercio al por menor de lencería y corsetería."
+]
+],
+"6514": [
+[
+"A03",
+"Comercio al por menor de artículos de mercería y paquetería."
+]
+],
+"6515": [
+[
+"A03",
+"Comercio al por menor de prendas especiales."
+]
+],
+"6516": [
+[
+"A03",
+"Comercio al por menor de calzado, artículos de piel e imitación o productos sustitutivos, cinturones, carteras, bolsos, maletas y artículos de viaje en general."
+]
+],
+"6517": [
+[
+"A03",
+"Comercio al por menor de confecciones de peletería."
+]
+],
+"6521": [
+[
+"A03",
+"Comercio al por menor de medicamentos, productos sanitarios y de higiene personal. Farmacias"
+]
+],
+"6522": [
+[
+"A03",
+"Comercio al por menor de productos de droguería, perfumería y cosmética, limpieza, pinturas, barnices, disolventes, papeles y otros productos para la decoración y de productos químicos."
+]
+],
+"6523": [
+[
+"A03",
+"Comercio al por menor de productos de perfumería y cosmética, y de artículos para la higiene y el aseo personal."
+]
+],
+"6524": [
+[
+"A03",
+"Comercio al por menor de plantas y hierbas en herbolarios"
+]
+],
+"6531": [
+[
+"A03",
+"Comercio al por menor de muebles excepto los de oficina."
+]
+],
+"6532": [
+[
+"A03",
+"Comercio al por menor de material y aparatos eléctricos, electrónicos, electrodomésticos y otros aparatos de uso domestico accionados por otro tipo de energía distinta de la eléctrica, así como de muebles de cocina."
+]
+],
+"6533": [
+[
+"A03",
+"Comercio al por menor de artículos de menaje, ferretería, adorno, regalo o reclamo incluyendo bisutería y pequeños electrodomésticos."
+]
+],
+"6534": [
+[
+"A03",
+"Comercio al por menor de materiales de construcción y de artículos y mobiliario de saneamiento."
+]
+],
+"6535": [
+[
+"A03",
+"Comercio al por menor de puertas, ventanas y persianas, molduras y marcos, tarimas y parqué-mosaico, cestería y artículos de corcho."
+]
+],
+"6536": [
+[
+"A03",
+"Comercio al por menor de artículos de \"bricolaje\"."
+]
+],
+"6539": [
+[
+"A03",
+"Comercio al por menor de otros artículos para el equipamiento del hogar no clasificados en otras partes"
+]
+],
+"6541": [
+[
+"A03",
+"Comercio al por menor de vehículos terrestres."
+]
+],
+"6542": [
+[
+"A03",
+"Comercio al por menor de accesorios y piezas de recambio para vehículos terrestres."
+]
+],
+"6543": [
+[
+"A03",
+"Comercio al por menor de vehículos aéreos."
+]
+],
+"6544": [
+[
+"A03",
+"Comercio al por menor de vehículos fluviales y marítimos de vela o motor y deportivos."
+]
+],
+"6545": [
+[
+"A03",
+"Comercio al por menor de toda clase de maquinaria (excepto aparatos del hogar, de oficina, médicos, ortopédicos, ópticos y fotográficos)"
+]
+],
+"6546": [
+[
+"A03",
+"Comercio al por menor de cubiertas, bandas o bandajes y cámaras de aire para toda clase de vehículos"
+]
+],
+"6551": [
+[
+"A03",
+"Comercio al por menor de combustibles de todas clases, excepto gases y carburantes."
+]
+],
+"6552": [
+[
+"A03",
+"Comercio al por menor de gases combustibles de todas clases."
+]
+],
+"6553": [
+[
+"A03",
+"Comercio al por menor de carburantes para el surtido de vehículos y aceites y grasas lubricantes."
+]
+],
+"656": [
+[
+"A03",
+"Comercio al por menor de bienes usados tales como muebles, prendas y enseres ordinarios de uso domestico."
+]
+],
+"657": [
+[
+"A03",
+"Comercio al por menor de instrumentos musicales, así como de sus accesorios."
+]
+],
+"6591": [
+[
+"A03",
+"Comercio al por menor de sellos, monedas, medallas conmemorativas, billetes para coleccionistas, obras de arte y antigüedades, minerales sueltos o en colecciones, fósiles, insectos, conchas, plantas y animales disecados."
+]
+],
+"6592": [
+[
+"A03",
+"Comercio al por menor de muebles de oficina y de maquinas y equipos de oficina."
+]
+],
+"6593": [
+[
+"A03",
+"Comercio al por menor de aparatos e instrumentos médicos, ortopédicos, ópticos y fotográficos."
+]
+],
+"6594": [
+[
+"A03",
+"Comercio al por menor de libros, periódicos, artículos de papelería y escritorio, y artículos de dibujo y bellas artes."
+]
+],
+"6595": [
+[
+"A03",
+"Comercio al por menor de artículos de joyería, relojería, platería y bisutería."
+]
+],
+"6596": [
+[
+"A03",
+"Comercio al por menor de juguetes, artículos de deporte, prendas deportivas de vestido, calzado y tocado, armas, cartuchería y artículos de pirotecnia."
+]
+],
+"6597": [
+[
+"A03",
+"Comercio al por menor de semillas, abonos, flores y plantas y pequeños animales."
+]
+],
+"6598": [
+[
+"A03",
+"Comercio al por menor denominado sex shop."
+]
+],
+"6599": [
+[
+"A03",
+"Comercio al por menor de otros productos no especificados en esta agrupación, excepto los que deban clasificarse en el epígrafe 653.9."
+]
+],
+"6611": [
+[
+"A03",
+"Comercio en grandes almacenes, entendiendo por tales aquellos establecimientos que ofrecen un surtido amplio y, en general, profundo de varias gamas de productos (principalmente artículos para el equipamiento del hogar, confección, calzado, perfumería, alimentación, etc.), presentados en departamentos múltiples"
+]
+],
+"6612": [
+[
+"A03",
+"Comercio en hipermercados, entendiendo por tales aquellos establecimientos que ofrecen principalmente en autoservicio un amplio surtido de productos alimenticios y no alimenticios de gran venta, que disponen, normalmente, de estacionamientos y ponen además diversos servicios a disposición de los clientes."
+]
+],
+"6613": [
+[
+"A03",
+"Comercio en almacenes populares, entendiendo por tales aquellos establecimientos que ofrecen en secciones múltiples y venden en autoservicio o en preselección un surtido relativamente amplio y poco profundo de bienes de consumo, con una gama de precios baja y un servicio reducido."
+]
+],
+"6619": [
+[
+"A03",
+"Otro comercio mixto o integrado en grandes superficies, entendiendo por tal el realizado de forma especializada en establecimientos con una superficie útil para la exposición y venta al público igual o superior a los 2.500 m² de productos tales como los relacionados con el bricolaje y el equipamiento del hogar, mobiliario para el hogar y la oficina, artículos electrónicos y electrodomésticos, artículos para el automóvil, artículos para el deporte u otros"
+]
+],
+"6621": [
+[
+"A03",
+"Comercio al por menor de toda clase de artículos en economatos y cooperativas de consumo."
+]
+],
+"6622": [
+[
+"A03",
+"Comercio al por menor de toda clase de artículos, incluyendo alimentación y bebidas, en establecimientos distintos de los especificados en el grupo 661 y en el epígrafe 662.1."
+]
+],
+"6631": [
+[
+"A03",
+"Comercio al por menor fuera de un establecimiento comercial permanente de productos alimenticios, incluso bebidas y helados."
+]
+],
+"6632": [
+[
+"A03",
+"Comercio al por menor fuera de un establecimiento comercial permanente de artículos textiles y de confección."
+]
+],
+"6633": [
+[
+"A03",
+"Comercio al por menor fuera de establecimiento comercial permanente de calzado, pieles y artículos de cuero."
+]
+],
+"6634": [
+[
+"A03",
+"Comercio al por menor fuera de un establecimiento comercial permanente de artículos de droguería y cosméticos y de productos químicos en general."
+]
+],
+"6639": [
+[
+"A03",
+"Comercio al por menor fuera de un establecimiento comercial permanente de otras clases de mercancías no clasificado en otras partes"
+]
+],
+"6641": [
+[
+"A03",
+"Venta de toda clase de artículos diversos en régimen de expositores en deposito."
+]
+],
+"6642": [
+[
+"A03",
+"Puntos de recarga de vehículos eléctricos"
+]
+],
+"6649": [
+[
+"A03",
+"Comercio al por menor de artículos diversos no clasificado en otras partes mediante aparatos automáticos, excepto alimentación ,bebidas y tabaco."
+]
+],
+"665": [
+[
+"A03",
+"Comercio al por menor por correo o por catalogo de productos diversos."
+]
+],
+"6711": [
+[
+"A03",
+"De cinco tenedores."
+]
+],
+"6712": [
+[
+"A03",
+"De cuatro tenedores"
+]
+],
+"6713": [
+[
+"A03",
+"De tres tenedores"
+]
+],
+"6714": [
+[
+"A03",
+"De dos tenedores."
+]
+],
+"6715": [
+[
+"A03",
+"De un tenedor."
+]
+],
+"6721": [
+[
+"A03",
+"De tres tazas."
+]
+],
+"6722": [
+[
+"A03",
+"De dos tazas."
+]
+],
+"6723": [
+[
+"A03",
+"De una taza"
+]
+],
+"6731": [
+[
+"A03",
+"De categoría especial."
+]
+],
+"6732": [
+[
+"A03",
+"Otros cafés y bares"
+]
+],
+"6741": [
+[
+"A03",
+"Servicio en vehículos de tracción mecánica."
+]
+],
+"6742": [
+[
+"A03",
+"Servicio en ferrocarriles de cualquier clase."
+]
+],
+"6743": [
+[
+"A03",
+"Servicio en barcos."
+]
+],
+"6744": [
+[
+"A03",
+"Servicio en aeronaves."
+]
+],
+"6745": [
+[
+"A03",
+"Servicios que se presten en sociedades, círculos, casinos, clubes y establecimientos análogos."
+]
+],
+"6746": [
+[
+"A03",
+"Servicios establecidos en teatros y demás espectáculos que únicamente permanecen abiertos durante las horas del espectáculo, excepto los bailes y similares."
+]
+],
+"6747": [
+[
+"A03",
+"Servicios que se prestan en parques o recintos feriales clasificados en el Epígrafe 989.3 de esta Sección 1ª de las Tarifas."
+]
+],
+"675": [
+[
+"A03",
+"Servicios en quioscos, cajones, barracas u otros locales análogos, situados en mercados o plazas de abastos, al aire libre en la vía publica o jardines."
+]
+],
+"676": [
+[
+"A03",
+"Servicio de chocolaterías, heladerías y horchaterías."
+]
+],
+"6771": [
+[
+"A03",
+"Servicios prestados por los establecimientos clasificados en los grupos 671, 672, 673, 682 de las agrupaciones 67 y 68, realizados fuera de dichos establecimientos."
+]
+],
+"6779": [
+[
+"A03",
+"Otros servicios de alimentación propios de la restauración."
+]
+],
+"681": [
+[
+"A03",
+"Servicio de hospedaje en hoteles y moteles."
+]
+],
+"682": [
+[
+"A03",
+"Servicio de hospedaje en hostales y pensiones."
+]
+],
+"683": [
+[
+"A03",
+"Servicio de hospedaje en fondas y casas de huéspedes."
+]
+],
+"684": [
+[
+"A03",
+"Servicio de hospedaje en hoteles-apartamentos."
+]
+],
+"685": [
+[
+"A03",
+"Alojamientos turísticos extrahoteleros"
+]
+],
+"686": [
+[
+"A03",
+"Explotación de apartamentos privados a través de agencia o empresa organizada."
+]
+],
+"6871": [
+[
+"A03",
+"Campamentos de lujo"
+]
+],
+"6872": [
+[
+"A03",
+"Campamentos de primera clase"
+]
+],
+"6873": [
+[
+"A03",
+"Campamentos de segunda clase"
+]
+],
+"6874": [
+[
+"A03",
+"Campamentos de tercera clase"
+]
+],
+"6911": [
+[
+"A03",
+"Reparación de artículos eléctricos para el hogar."
+]
+],
+"6912": [
+[
+"A03",
+"Reparación de vehículos automóviles, bicicletas y otros vehículos."
+]
+],
+"6919": [
+[
+"A03",
+"Reparación otros bienes consumo no clasificado en otras partes"
+]
+],
+"692": [
+[
+"A03",
+"Reparación de maquinaria industrial"
+]
+],
+"699": [
+[
+"A03",
+"Otras reparaciones no clasificados en otras partes"
+],
+[
+"A05",
+"Otros profesionales relacionados con el transporte y las telecomunicaciones no clasificados en otras partes"
+]
+],
+"711": [
+[
+"A03",
+"Transporte ferroviario por vía normal"
+],
+[
+"A05",
+"Actuarios de seguros"
+]
+],
+"712": [
+[
+"A03",
+"Transporte ferroviario por vía estrecha"
+],
+[
+"A05",
+"Agentes y corredores de seguros"
+]
+],
+"721": [
+[
+"A05",
+"Agentes colegiados de propiedad industrial e inmobiliaria"
+]
+],
+"7211": [
+[
+"A03",
+"Transporte urbano colectivo"
+]
+],
+"7212": [
+[
+"A03",
+"Transporte por autotaxis"
+]
+],
+"7213": [
+[
+"A03",
+"Transporte de viajeros por carretera"
+]
+],
+"7214": [
+[
+"A03",
+"Transporte sanitario en ambulancias"
+]
+],
+"722": [
+[
+"A03",
+"Transporte de mercancías por carretera"
+],
+[
+"A05",
+"Gestores administrativos"
+]
+],
+"723": [
+[
+"A05",
+"Administradores de fincas"
+]
+],
+"724": [
+[
+"A05",
+"Intermediarios en la promoción de edificaciones"
+]
+],
+"725": [
+[
+"A05",
+"Habilitados de Clases Pasivas"
+]
+],
+"726": [
+[
+"A05",
+"Graduados Sociales"
+]
+],
+"727": [
+[
+"A05",
+"Agentes o intermediarios en facilitar préstamos"
+]
+],
+"728": [
+[
+"A05",
+"Agentes de aduanas"
+]
+],
+"729": [
+[
+"A03",
+"Otros transportes terrestres no clasificados en otras partes"
+]
+],
+"731": [
+[
+"A05",
+"Abogados"
+]
+],
+"7311": [
+[
+"A03",
+"Transporte marítimo internacional de pasajeros"
+]
+],
+"7312": [
+[
+"A03",
+"Transporte marítimo internacional de mercancías"
+]
+],
+"732": [
+[
+"A03",
+"Transporte marítimo de crudos y gases"
+],
+[
+"A05",
+"Procuradores"
+]
+],
+"733": [
+[
+"A05",
+"Notarios"
+]
+],
+"7331": [
+[
+"A03",
+"Transporte de cabotaje y por vías navegables interiores, de viajeros"
+]
+],
+"7332": [
+[
+"A03",
+"Transporte de cabotaje y por vías navegables interiores de mercancías"
+]
+],
+"7333": [
+[
+"A03",
+"Servicios de transbordadores, ferry boats y análogos"
+]
+],
+"7334": [
+[
+"A03",
+"Transporte marítimo de pasajeros mediante los denominados Jet-Foil y similares"
+]
+],
+"734": [
+[
+"A05",
+"Registradores"
+]
+],
+"741": [
+[
+"A05",
+"Economistas"
+]
+],
+"7411": [
+[
+"A03",
+"Transporte aéreo nacional de viajeros (servicios regulares)."
+]
+],
+"7412": [
+[
+"A03",
+"Transporte aéreo nacional de mercancías (servicios regulares)."
+]
+],
+"7413": [
+[
+"A03",
+"Transporte aéreo internacional de viajeros, servicios regulares"
+]
+],
+"7414": [
+[
+"A03",
+"Transporte aéreo internacional de mercancías (servicios regulares)."
+]
+],
+"742": [
+[
+"A05",
+"Intendentes y profesores mercantiles"
+]
+],
+"7421": [
+[
+"A03",
+"Transporte aéreo nacional de viajeros (servicios no regulares)."
+]
+],
+"7422": [
+[
+"A03",
+"Transporte aéreo nacional de mercancías (servicios no regulares)"
+]
+],
+"7423": [
+[
+"A03",
+"Transporte aéreo internacional de viajeros chárter (servicios no regulares)."
+]
+],
+"7424": [
+[
+"A03",
+"Transporte aéreo internacional de mercancías chárter (servicios no regulares)."
+]
+],
+"743": [
+[
+"A05",
+"Peritos Mercantiles"
+]
+],
+"744": [
+[
+"A05",
+"Diplomados en Ciencias Empresariales"
+]
+],
+"746": [
+[
+"A05",
+"Corredores de comercio libres"
+]
+],
+"747": [
+[
+"A05",
+"Auditores de cuentas y Censores jurados de cuentas."
+]
+],
+"748": [
+[
+"A05",
+"Administradores de la cartera de valores"
+]
+],
+"749": [
+[
+"A05",
+"Corredores intérpretes y Corredores marítimos"
+]
+],
+"751": [
+[
+"A05",
+"Profesionales de la Publicidad, relaciones publicas y similares."
+]
+],
+"7511": [
+[
+"A03",
+"Guardia y custodia de vehículos en garajes y locales cubiertos"
+]
+],
+"7512": [
+[
+"A03",
+"Guardia y custodia de vehículos en los denominados aparcamientos subterráneos o \"parkings\"."
+]
+],
+"7513": [
+[
+"A03",
+"Guardia y custodia de vehículos en solares o terrenos sin edificar"
+]
+],
+"7514": [
+[
+"A03",
+"Explotación de autopistas, carreteras, puentes y túneles de peaje"
+]
+],
+"7515": [
+[
+"A03",
+"Engrase y lavado de vehículos"
+]
+],
+"7516": [
+[
+"A03",
+"Servicios de carga y descarga de mercancías"
+]
+],
+"7521": [
+[
+"A03",
+"Servicios de pilotaje y prácticos en puertos"
+]
+],
+"7522": [
+[
+"A03",
+"Servicios de transbordo de unos barcos a otros"
+]
+],
+"7523": [
+[
+"A03",
+"Servicios de remolque de navíos"
+]
+],
+"7524": [
+[
+"A03",
+"Servicios de limpieza, desinfección y similares a cargo de personal ajeno al barco"
+]
+],
+"7525": [
+[
+"A03",
+"Servicios de salvamento y recuperación de barcos"
+]
+],
+"7526": [
+[
+"A03",
+"Servicios de carga y descarga de buques"
+]
+],
+"7527": [
+[
+"A03",
+"Servicios de explotación y mantenimiento de puertos, canales, diques, etc."
+]
+],
+"7528": [
+[
+"A03",
+"Servicios de señales marítimas y costeras"
+]
+],
+"7531": [
+[
+"A03",
+"Terminales de líneas de transporte aéreo en aeropuertos"
+]
+],
+"7532": [
+[
+"A03",
+"Servicio de control de navegación aérea"
+]
+],
+"7533": [
+[
+"A03",
+"Servicios de hangares y estacionamiento de aeronaves"
+]
+],
+"7534": [
+[
+"A03",
+"Servicios de remolque, limpieza y mantenimiento de aeronaves"
+]
+],
+"7535": [
+[
+"A03",
+"Explotación integral de aeropuertos"
+]
+],
+"7539": [
+[
+"A03",
+"Otros servicios anexos al transporte aéreo no clasificados en otras partes"
+]
+],
+"7541": [
+[
+"A03",
+"Depósitos y almacenes generales"
+]
+],
+"7542": [
+[
+"A03",
+"Depósitos y almacenes de vehículos"
+]
+],
+"7543": [
+[
+"A03",
+"Silos y otros almacenes de granos"
+]
+],
+"7544": [
+[
+"A03",
+"Almacenes frigoríficos"
+]
+],
+"7545": [
+[
+"A03",
+"Almacenes y depósitos de líquidos"
+]
+],
+"7546": [
+[
+"A03",
+"Guardamuebles"
+]
+],
+"7549": [
+[
+"A03",
+"Otros depósitos y almacenes especiales no clasificados en otras partes"
+]
+],
+"755": [
+[
+"A03",
+"Agencias de viajes"
+]
+],
+"756": [
+[
+"A03",
+"Actividades auxiliares y complementarias del transporte (intermediarios del transporte)"
+]
+],
+"757": [
+[
+"A03",
+"Servicio de mudanzas"
+]
+],
+"761": [
+[
+"A05",
+"Doctores y licenciados ciencias exactas y estadísticas"
+]
+],
+"7611": [
+[
+"A03",
+"Servicio de telefonía fija"
+]
+],
+"7612": [
+[
+"A03",
+"Servicio de telefonía móvil"
+]
+],
+"762": [
+[
+"A05",
+"Doctores, licenciados e ingenieros informáticos"
+]
+],
+"763": [
+[
+"A05",
+"Programadores y Analistas de Informática"
+]
+],
+"764": [
+[
+"A05",
+"Diplomados en Informática"
+]
+],
+"765": [
+[
+"A05",
+"Grabadores, Informáticos y otros profesionales auxiliares del tratamiento electrónico de datos"
+]
+],
+"769": [
+[
+"A03",
+"Otros servicios de telecomunicación"
+]
+],
+"771": [
+[
+"A05",
+"Agentes cobradores de facturas, de efectos comerciales, de préstamos y derechos de todas clases"
+]
+],
+"772": [
+[
+"A05",
+"Estenotipistas, Mecanógrafos, Taquígrafos y otros profesionales administrativos"
+]
+],
+"773": [
+[
+"A05",
+"Detectives privados y profesionales que prestan servicios de vigilancia, protección y seguridad"
+]
+],
+"774": [
+[
+"A05",
+"Traductores e Intérpretes"
+]
+],
+"775": [
+[
+"A05",
+"Doctores y Licenciados en Filosofía y Letras."
+]
+],
+"776": [
+[
+"A05",
+"Doctores y Licenciados en Ciencias Políticas y Sociales, Psicólogos, Antropólogos, Historiadores y similares"
+]
+],
+"777": [
+[
+"A05",
+"Especialistas en asuntos de personal y orientación y análisis profesional"
+]
+],
+"778": [
+[
+"A05",
+"Diplomados en Biblioteconomía y Documentación"
+]
+],
+"799": [
+[
+"A05",
+"Otros profesionales relacionados con las actividades financieras, jurídicas, de seguros y de alquileres no clasificados en otras partes"
+]
+],
+"811": [
+[
+"A03",
+"Banca"
+],
+[
+"A05",
+"Profesionales que prestan servicios de limpieza"
+]
+],
+"812": [
+[
+"A03",
+"Cajas de ahorro"
+]
+],
+"8191": [
+[
+"A03",
+"Instituciones de crédito"
+]
+],
+"8192": [
+[
+"A03",
+"Establecimientos financieros de crédito"
+]
+],
+"8193": [
+[
+"A03",
+"Establecimientos financieros de crédito que realicen la actividad de préstamos y crédito"
+]
+],
+"8194": [
+[
+"A03",
+"Establecimientos financieros de crédito que realicen la actividad de \"factoring\", con o sin recurso."
+]
+],
+"8195": [
+[
+"A03",
+"Establecimientos financieros de crédito que realicen la actividad de arrendamiento financiero"
+]
+],
+"8196": [
+[
+"A03",
+"Entidades de cambio de moneda"
+]
+],
+"8199": [
+[
+"A03",
+"Otras entidades financieras no clasificados en otras partes"
+]
+],
+"821": [
+[
+"A03",
+"Entidades aseguradores de vida y capitalización"
+],
+[
+"A05",
+"Personal docente Enseñanza Superior"
+]
+],
+"822": [
+[
+"A03",
+"Entidades aseguradoras de enfermedad y riesgos diversos"
+],
+[
+"A05",
+"Personal docente Enseñanza Media"
+]
+],
+"823": [
+[
+"A03",
+"Otras entidades aseguradoras, montepíos, cajas de pensiones, etc."
+],
+[
+"A05",
+"Personal docente de Enseñanza General Básica y Preescolar"
+]
+],
+"824": [
+[
+"A05",
+"Profesores formación y perfeccionamiento profesional"
+]
+],
+"825": [
+[
+"A05",
+"Profesores de conducción de vehículos terrestres, acuáticos, aeronáuticos, etc"
+]
+],
+"826": [
+[
+"A05",
+"Personal docente de enseñanzas diversas, tales como Educación Física y Deportes, Idiomas, Mecanografía, preparación de exámenes y oposiciones y similares"
+]
+],
+"831": [
+[
+"A05",
+"Médicos medicina general"
+]
+],
+"8311": [
+[
+"A03",
+"Servicios de compra y venta y contratación de valores mobiliarios"
+]
+],
+"8312": [
+[
+"A03",
+"Servicios financieros de contratación de productos"
+]
+],
+"8313": [
+[
+"A03",
+"Servicios de compensación bancaria"
+]
+],
+"8319": [
+[
+"A03",
+"Otros servicios financieros no clasificados en otras partes"
+]
+],
+"832": [
+[
+"A05",
+"Médicos especialistas excluidos estomatólogos y odontólogos"
+]
+],
+"8321": [
+[
+"A03",
+"Agencias de seguros y corredurías de seguros"
+]
+],
+"8322": [
+[
+"A03",
+"Servicios de tasación y tarificación de seguros"
+]
+],
+"8329": [
+[
+"A03",
+"Otros servicios auxiliares de seguros no clasificados en otras partes"
+]
+],
+"833": [
+[
+"A05",
+"Estomatólogos"
+]
+],
+"8331": [
+[
+"A03",
+"Promoción de terrenos"
+]
+],
+"8332": [
+[
+"A03",
+"Promoción de edificaciones"
+]
+],
+"834": [
+[
+"A03",
+"Servicios relativos a la propiedad inmobiliaria y a la propiedad industrial"
+],
+[
+"A05",
+"Odontólogos"
+]
+],
+"835": [
+[
+"A05",
+"Farmacéuticos"
+]
+],
+"836": [
+[
+"A05",
+"Ayudantes Técnicos Sanitarios y fisioterapeutas"
+]
+],
+"837": [
+[
+"A05",
+"Protésicos e higienistas dentales"
+]
+],
+"838": [
+[
+"A05",
+"Ópticos optometristas y podólogos"
+]
+],
+"839": [
+[
+"A05",
+"Masajistas, bromatólogos, dietistas, y auxiliares enfermería"
+]
+],
+"841": [
+[
+"A03",
+"Servicios jurídicos"
+],
+[
+"A05",
+"Naturópata, acupuntores y otros profesionales parasanitarios"
+]
+],
+"842": [
+[
+"A03",
+"Servicios financieros y contables"
+]
+],
+"8431": [
+[
+"A03",
+"Servicios técnicos de ingeniería"
+]
+],
+"8432": [
+[
+"A03",
+"Servicios técnicos de arquitectura y urbanismo"
+]
+],
+"8433": [
+[
+"A03",
+"Servicios técnicos de prospecciones y estudios geológicos"
+]
+],
+"8434": [
+[
+"A03",
+"Servicios técnicos de topografía"
+]
+],
+"8435": [
+[
+"A03",
+"Servicios técnicos de delineación"
+]
+],
+"8436": [
+[
+"A03",
+"Inspección técnica de vehículos"
+]
+],
+"8439": [
+[
+"A03",
+"Otros servicios técnicos no clasificados en otras partes"
+]
+],
+"844": [
+[
+"A03",
+"Servicios de publicidad, relaciones públicas y similares"
+]
+],
+"845": [
+[
+"A03",
+"Explotación electrónica por cuenta de terceros"
+]
+],
+"846": [
+[
+"A03",
+"Empresas de estudio de mercado"
+]
+],
+"847": [
+[
+"A03",
+"Servicios integrales de Correos y Telecomunicaciones"
+]
+],
+"848": [
+[
+"A03",
+"Servicios de oficina flexible, ‘‘coworking’’ y centros de negocios"
+]
+],
+"8491": [
+[
+"A03",
+"Cobros de deudas y confección facturas"
+]
+],
+"8492": [
+[
+"A03",
+"Servicios mecanográficos, taquigráficos, de reproducción de escritos, planos y documentos"
+]
+],
+"8493": [
+[
+"A03",
+"Servicios de traducción y similares"
+]
+],
+"8494": [
+[
+"A03",
+"Servicios de custodia, seguridad y protección"
+]
+],
+"8495": [
+[
+"A03",
+"Servicios de mensajería, recadería y reparto y manipulación de correspondencia"
+]
+],
+"8496": [
+[
+"A03",
+"Servicios colocación y suministro de personal"
+]
+],
+"8497": [
+[
+"A03",
+"Servicios de gestión administrativa"
+]
+],
+"8498": [
+[
+"A03",
+"Multiservicios intensivos en personal"
+]
+],
+"8499": [
+[
+"A03",
+"Otros servicios independientes no clasificados en otras partes"
+]
+],
+"851": [
+[
+"A03",
+"Alquiler de maquinaria y equipo agrícola"
+],
+[
+"A05",
+"Representantes técnicos del espectáculo"
+]
+],
+"852": [
+[
+"A03",
+"Alquiler de maquinaria y equipo para la construcción"
+],
+[
+"A05",
+"Apoderados y representantes taurinos"
+]
+],
+"853": [
+[
+"A03",
+"Alquiler de maquinaria y equipo contable de oficina y cálculo electrónico"
+],
+[
+"A05",
+"Agentes de colocación de artistas"
+]
+],
+"854": [
+[
+"A05",
+"Expertos en organización de congresos, asambleas y similares"
+]
+],
+"8541": [
+[
+"A03",
+"Alquiler automóviles sin conductor"
+]
+],
+"8542": [
+[
+"A03",
+"Alquiler automóviles sin conductor en régimen de \"renting\"."
+]
+],
+"855": [
+[
+"A05",
+"Agentes y corredores de apuestas en los espectáculos"
+]
+],
+"8551": [
+[
+"A03",
+"Alquiler de aeronaves de todas clases"
+]
+],
+"8552": [
+[
+"A03",
+"Alquiler de embarcaciones"
+]
+],
+"8553": [
+[
+"A03",
+"Alquiler de bicicletas"
+]
+],
+"8559": [
+[
+"A03",
+"Alquiler otros medios transporte no clasificados en otras partes."
+]
+],
+"8561": [
+[
+"A03",
+"Alquiler de bienes de consumo"
+]
+],
+"8562": [
+[
+"A03",
+"Alquiler de películas de video"
+]
+],
+"8571": [
+[
+"A03",
+"Alquiler de basculas, balanzas y demás aparatos de pesar y medir, excepto los denominados contadores de medida"
+]
+],
+"8572": [
+[
+"A03",
+"Servicios de pesa a medida sin alquiler del aparato"
+]
+],
+"8573": [
+[
+"A03",
+"Alquiler de contadores para automóviles"
+]
+],
+"8574": [
+[
+"A03",
+"Alquiler, lectura y conservación de contadores de energía eléctrica"
+]
+],
+"8575": [
+[
+"A03",
+"Lectura y conservación por un tanto alzado de contadores de energía eléctrica"
+]
+],
+"8576": [
+[
+"A03",
+"Alquiler, lectura y conservación de contadores de gas"
+]
+],
+"8577": [
+[
+"A03",
+"Lectura y conservación por un tanto alzado de contadores de gas"
+]
+],
+"8578": [
+[
+"A03",
+"Alquiler, lectura y conservación de contadores de agua"
+]
+],
+"8579": [
+[
+"A03",
+"Lectura y conservación por un tanto alzado de contadores de agua"
+]
+],
+"859": [
+[
+"A03",
+"Alquiler otros bienes muebles no clasificados en otras partes (sin personal permanente)"
+]
+],
+"861": [
+[
+"A05",
+"Pintores, Escultores, Ceramistas, Artesanos, Grabadores, Artistas Falleros y artistas similares"
+]
+],
+"8611": [
+[
+"A01",
+"Alquiler de viviendas"
+]
+],
+"8612": [
+[
+"A01",
+"Alquiler de locales industriales y otros alquileres no clasificados en otras partes"
+]
+],
+"862": [
+[
+"A03",
+"Alquiler de bienes inmuebles de naturaleza rústica"
+],
+[
+"A05",
+"Restauradores de obras de arte"
+]
+],
+"863": [
+[
+"A05",
+"Periodistas y otros profesionales de la información y la comunicación"
+]
+],
+"864": [
+[
+"A05",
+"Escritores y guionistas"
+]
+],
+"869": [
+[
+"A05",
+"Otros profesionales relacionados con las actividades artísticas y culturales no clasificadas en la sección tercera"
+]
+],
+"871": [
+[
+"A05",
+"Expendedores oficiales de loterías, apuestas deportivas y otros juegos, incluidos en la red comercial del Organismo Nacional de Loterías y Apuestas del Estado, 8excluidos los clasificados en el grupo 855)"
+]
+],
+"872": [
+[
+"A05",
+"Expendedores oficiales de loterías, apuestas deportivas y otros juegos, pertenecientes a otros organismos distintos del Organismo Nacional de Loterías y Apuestas del Estado"
+]
+],
+"873": [
+[
+"A05",
+"Expendedores no oficiales autorizados para la recepción de apuestas deportivas, de otros juegos y de loterías diversas"
+]
+],
+"881": [
+[
+"A05",
+"Astrólogos y similares"
+]
+],
+"882": [
+[
+"A05",
+"Guías de turismo"
+]
+],
+"883": [
+[
+"A05",
+"Guías interpretes de turismo"
+]
+],
+"884": [
+[
+"A05",
+"Peritos tasadores de seguros, alhajas, géneros y efectos"
+]
+],
+"885": [
+[
+"A05",
+"Liquidadores y Comisarios de averías"
+]
+],
+"886": [
+[
+"A05",
+"Cronometradores"
+]
+],
+"887": [
+[
+"A05",
+"Maquilladores y Esteticistas"
+]
+],
+"888": [
+[
+"A05",
+"Grafólogos"
+]
+],
+"889": [
+[
+"A05",
+"Guías de montaña"
+]
+],
+"899": [
+[
+"A05",
+"Otros profesionales relacionados con los servicios a que se refiere esta división"
+]
+],
+"911": [
+[
+"A03",
+"Servicios agrícolas y ganaderos"
+]
+],
+"912": [
+[
+"A03",
+"Servicios forestales y servicios relacionados con la pesca y la acuicultura"
+]
+],
+"9211": [
+[
+"A03",
+"Servicios de limpieza de calles, vías públicas y jardines"
+]
+],
+"9212": [
+[
+"A03",
+"Servicios de recogida de basuras y desechos"
+]
+],
+"9213": [
+[
+"A03",
+"Exterminio de animales dañinos y desinfección de cualquier clase"
+]
+],
+"9214": [
+[
+"A03",
+"Servicios de alcantarillado, evacuación y depuración de aguas residuales"
+]
+],
+"9215": [
+[
+"A03",
+"Servicios incineración y eliminación de basuras y desechos"
+]
+],
+"9216": [
+[
+"A03",
+"Servicios de protección y acondicionamiento ambiental: Contra ruidos, vibraciones, contaminación, etc."
+]
+],
+"9217": [
+[
+"A03",
+"Servicios de protección contra incendios y accidentes"
+]
+],
+"9218": [
+[
+"A03",
+"Servicios de administración de cementerios"
+]
+],
+"9219": [
+[
+"A03",
+"Otros servicios de saneamiento y similares no clasificados en otras partes"
+]
+],
+"922": [
+[
+"A03",
+"Servicios de limpieza"
+]
+],
+"9311": [
+[
+"A03",
+"Guardería y enseñanza de educación infantil, exclusivamente"
+]
+],
+"9312": [
+[
+"A03",
+"Enseñanza de Educación Básica: Educación Primaria y/o Educación Secundaria Obligatoria, exclusivamente"
+]
+],
+"9313": [
+[
+"A03",
+"Enseñanza de Bachillerato, Orientación Universitaria, Formación Profesional y ciclos formativos de Formación Profesional Específica de Grado Medio y Grado Superior, exclusivamente"
+]
+],
+"9314": [
+[
+"A03",
+"Enseñanza de más de una modalidad de las recogidas en los epígrafes anteriores"
+]
+],
+"9315": [
+[
+"A03",
+"Enseñanza de Educación Superior"
+]
+],
+"9321": [
+[
+"A03",
+"Enseñanza de formación y perfeccionamiento profesional, no superior."
+]
+],
+"9322": [
+[
+"A03",
+"Enseñanza de formación y perfeccionamiento profesional superior"
+]
+],
+"9331": [
+[
+"A03",
+"Enseñanza de conducción de vehículos terrestres, acuáticos, aeronáuticos, etc."
+]
+],
+"9332": [
+[
+"A03",
+"Promoción de cursos y estudios en el extranjero"
+]
+],
+"9339": [
+[
+"A03",
+"Otras actividades de enseñanza, tales como idiomas, corte y confección, mecanografía, taquigrafía, preparación de exámenes y oposiciones y similares no clasificado en otras partes"
+]
+],
+"934": [
+[
+"A03",
+"Enseñanza fuera de establecimiento permanente"
+]
+],
+"9351": [
+[
+"A03",
+"Colegios mayores"
+]
+],
+"9352": [
+[
+"A03",
+"Residencias de estudiantes"
+]
+],
+"936": [
+[
+"A03",
+"Investigación científica y técnica"
+]
+],
+"9411": [
+[
+"A03",
+"Hospitales generales"
+]
+],
+"9412": [
+[
+"A03",
+"Hospitales especializados (quirúrgicos, maternidades, infantiles, psiquiátricos, etc.)"
+]
+],
+"9421": [
+[
+"A03",
+"Consultorios médicos, centros de socorro, sanitarios y clínicos de urgencia"
+]
+],
+"9422": [
+[
+"A03",
+"Balnearios y baños"
+]
+],
+"9429": [
+[
+"A03",
+"Otros servicios sanitarios sin internado, no clasificados en este grupo"
+]
+],
+"943": [
+[
+"A03",
+"Consultas y clínicas de estomatología y odontología"
+]
+],
+"944": [
+[
+"A03",
+"Servicios de naturopatía, acupuntura y otros servicios parasanitarios"
+]
+],
+"945": [
+[
+"A03",
+"Consultas y clínicas veterinarias"
+]
+],
+"951": [
+[
+"A03",
+"Asistencia y servicios sociales para niños, jóvenes, disminuidos físicos y ancianos, en centros residenciales"
+]
+],
+"952": [
+[
+"A03",
+"Asistencia y servicios sociales para niños, jóvenes, disminuidos físicos y ancianos, en centros no residenciales"
+]
+],
+"9611": [
+[
+"A03",
+"Producción de películas cinematográficas (incluso vídeos)."
+]
+],
+"9612": [
+[
+"A03",
+"Doblaje, sincronización y montaje de películas o cintas cinematográficas (incluso videos), siempre que no se efectué por la propia empresa productora"
+]
+],
+"9613": [
+[
+"A03",
+"Decoraciones escénicas para películas o cintas cinematográficas siempre que no se efectúe por la empresa productora"
+]
+],
+"9621": [
+[
+"A03",
+"Distribución y venta de películas cinematográficas, excepto de películas en soporte de cinta magnetoscópica."
+]
+],
+"9622": [
+[
+"A03",
+"Distribución y venta al por mayor de películas cinematográficas en soporte de cinta magnetoscópica."
+]
+],
+"9631": [
+[
+"A03",
+"Exhibición de películas cinematográficas y videos"
+]
+],
+"9632": [
+[
+"A03",
+"Exhibición de películas cinematográficas y videos al aire libre"
+]
+],
+"9633": [
+[
+"A03",
+"Exhibición de películas cinematográficas y videos fuera de establecimiento permanente"
+]
+],
+"9634": [
+[
+"A03",
+"Exhibición de películas cinematográficas y videos en establecimientos distintos de los especificados en los epígrafes 963.1, 963.2 y 963.3 anteriores"
+]
+],
+"9641": [
+[
+"A03",
+"Servicios de radiodifusión"
+]
+],
+"9642": [
+[
+"A03",
+"Servicios de televisión"
+]
+],
+"9643": [
+[
+"A03",
+"Servicios de enlace y transmisíón de señales de televisión"
+]
+],
+"9651": [
+[
+"A03",
+"Espectáculos en salas y locales excepto espectáculos taurinos"
+]
+],
+"9652": [
+[
+"A03",
+"Espectáculos al aire libre (excepto espectáculos taurinos)."
+]
+],
+"9653": [
+[
+"A03",
+"Espectáculos fuera de establecimiento permanente (excepto espectáculos taurinos)."
+]
+],
+"9654": [
+[
+"A03",
+"Empresas de espectáculos"
+]
+],
+"9655": [
+[
+"A03",
+"Espectáculos taurinos"
+]
+],
+"9661": [
+[
+"A03",
+"Bibliotecas y museos"
+]
+],
+"9662": [
+[
+"A03",
+"Parques zoológicos, jardines botánicos y similares"
+]
+],
+"9669": [
+[
+"A03",
+"Otros servicios culturales no clasificados en otras partes"
+]
+],
+"9671": [
+[
+"A03",
+"Instalaciones deportivas"
+]
+],
+"9672": [
+[
+"A03",
+"Escuelas y servicios de perfeccionamiento del deporte"
+]
+],
+"9673": [
+[
+"A03",
+"Alquiler de artículos para deporte en instalaciones deportivas"
+]
+],
+"9681": [
+[
+"A03",
+"Instalaciones para la celebración de espectáculos deportivos"
+]
+],
+"9682": [
+[
+"A03",
+"Organización de espectáculos deportivos en instalaciones que no sean de la titularidad de los organizadores"
+]
+],
+"9683": [
+[
+"A03",
+"Organización de espectáculos deportivos por Federaciones españolas y de ámbito autonómico y clubes no profesionales"
+]
+],
+"9691": [
+[
+"A03",
+"Salas de baile y discotecas"
+]
+],
+"9692": [
+[
+"A03",
+"Casinos de juego"
+]
+],
+"9693": [
+[
+"A03",
+"Juegos de bingo"
+]
+],
+"9694": [
+[
+"A03",
+"Maquinas recreativas y de azar"
+]
+],
+"9695": [
+[
+"A03",
+"Juegos de billar, ping-pong, bolos y otros."
+]
+],
+"9696": [
+[
+"A03",
+"Salones recreativos y de juego"
+]
+],
+"9697": [
+[
+"A03",
+"Otras maquinas automáticas"
+]
+],
+"9711": [
+[
+"A03",
+"Tinte, limpieza en seco, lavado y planchado de ropas hechas y de prendas y artículos del hogar usados"
+]
+],
+"9712": [
+[
+"A03",
+"Limpieza y teñido del calzado"
+]
+],
+"9713": [
+[
+"A03",
+"Zurcido y reparación de ropas"
+]
+],
+"9721": [
+[
+"A03",
+"Servicios de peluquería señoras y caballeros"
+]
+],
+"9722": [
+[
+"A03",
+"Salones e institutos de belleza y gabinetes de estética"
+]
+],
+"9731": [
+[
+"A03",
+"Servicios fotográficos"
+]
+],
+"9732": [
+[
+"A03",
+"Máquinas automáticas, sin operador, para fotografías de personas y para copia de documentos"
+]
+],
+"9733": [
+[
+"A03",
+"Servicios de copias de documentos con maquinas fotocopiadoras"
+]
+],
+"974": [
+[
+"A03",
+"Agencias de prestación de servicios domésticos"
+]
+],
+"975": [
+[
+"A03",
+"Servicios de enmarcación"
+]
+],
+"9791": [
+[
+"A03",
+"Servicios de pompas fúnebres"
+]
+],
+"9792": [
+[
+"A03",
+"Adorno de templos y otros locales"
+]
+],
+"9793": [
+[
+"A03",
+"Agencias matrimoniales y otros servicios de relaciones sociales"
+]
+],
+"9794": [
+[
+"A03",
+"Adiestramiento de animales y otros servicios de atenciones a animales domésticos"
+]
+],
+"9799": [
+[
+"A03",
+"Otros servicios personales no clasificados en otras partes"
+]
+],
+"9811": [
+[
+"A03",
+"Curiosidades, bien naturales o artificiales, en parques, castillos, grutas, cuevas, etc"
+]
+],
+"9812": [
+[
+"A03",
+"Jardines de recreo en los que la entrada es por precio"
+]
+],
+"9813": [
+[
+"A03",
+"Parques de atracciones, incluidos los acuáticos y análogos, de carácter estable"
+]
+],
+"9821": [
+[
+"A03",
+"Tómbolas y rifas autorizadas en establecimientos permanentes"
+]
+],
+"9822": [
+[
+"A03",
+"Tómbolas y rifas autorizadas fuera de establecimiento permanente"
+]
+],
+"9823": [
+[
+"A03",
+"Exposición de figuras de cera en establecimiento permanente"
+]
+],
+"9824": [
+[
+"A03",
+"Otras atracciones, comercio al por menor y servicios de restauración propios de ferias y verbenas, fuera de establecimiento permanente"
+]
+],
+"9825": [
+[
+"A03",
+"Organización y celebración de Apuestas Deportivas, Loterías y otros juegos"
+]
+],
+"983": [
+[
+"A03",
+"Agencias de colocación de artistas"
+]
+],
+"9891": [
+[
+"A03",
+"Expedición de billetes de espectáculos públicos"
+]
+],
+"9892": [
+[
+"A03",
+"Servicios de organización de congresos, asambleas y similares"
+]
+],
+"9893": [
+[
+"A03",
+"Parques o recintos feriales"
+]
+],
+"991": [
+[
+"A03",
+"Prestación de servicios por sociedades de desarrollo industrial regional"
+]
+],
+"999": [
+[
+"A03",
+"Otros servicios no clasificados en otras partes"
+]
+]
+}

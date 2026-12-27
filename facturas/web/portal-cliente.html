@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tu gestoría</title>
+<link rel="stylesheet" href="/portal.css">
+</head>
+<body>
+<header><img id="logo" alt="" hidden><h1 id="negocio">Tu gestoría</h1><p><span id="para"></span><span id="lema">Aquí nos mandas tus facturas y lo que te pedimos. Este enlace es solo tuyo: no lo compartas.</span></p></header>
+<main>
+  <section id="pedido">
+    <h2>Lo que te pedimos</h2>
+    <ul id="peticiones"></ul>
+  </section>
+  <section>
+    <h2>Mandar facturas</h2>
+    <p>Facturas de compras y gastos en PDF o en foto, y facturas electrónicas. Con el móvil, hazle una foto: que se vea entera, sin sombras
+      y con buena luz.</p>
+    <div class="acciones">
+      <label class="boton">Hacer una foto<input type="file" id="foto" accept="image/*" capture="environment"></label>
+      <button type="button" id="escanear">Factura de varias hojas</button>
+      <label class="boton otro">Elegir ficheros<input type="file" id="ficheros" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.webp,.xml,.xls,.xlsx,.csv,.txt,.n43,.q43,.c43,.aeb,.asc"></label>
+    </div>
+    <div id="escaner" hidden>
+      <h3>Una factura de varias hojas</h3>
+      <p class="tenue">Haz una foto de cada hoja, por orden. Se mandan juntas, como un solo PDF.</p>
+      <ol id="hojas"></ol>
+      <div class="acciones">
+        <label class="boton">Añadir hoja<input type="file" id="hoja" accept="image/*" capture="environment"></label>
+        <button type="button" id="enviar-hojas" class="principal" disabled>Mandar</button>
+        <button type="button" id="dejar-hojas">Cancelar</button>
+      </div>
+    </div>
+    <ul id="enviando" aria-live="polite"></ul>
+  </section>
+  <section id="impuestos">
+    <h2>Próximos impuestos</h2>
+    <ul id="plazos"></ul>
+    <p class="tenue">Lo que saldría con lo que tenemos hasta hoy; te avisamos antes de presentarlo.</p>
+  </section>
+  <section>
+    <h2 id="ultimo">Lo último que nos has mandado</h2>
+    <ul id="subidas"></ul>
+  </section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/portal-cifrado.js"></script>
+<script src="/portal.js"></script>
+</body>
+</html>

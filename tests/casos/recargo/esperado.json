@@ -1,0 +1,147 @@
+{
+  "perfil": "Tienda de ropa en recargo de equivalencia y estimación directa, con local alquilado y una compra a Italia",
+  "año": 2026,
+  "303": {
+    "1": {
+      "27": 0,
+      "45": 0,
+      "46": 0,
+      "71": 0
+    },
+    "2": {
+      "27": 0,
+      "45": 0,
+      "46": 0,
+      "71": 0
+    },
+    "3": {
+      "27": 0,
+      "45": 0,
+      "46": 0,
+      "71": 0
+    },
+    "4": {
+      "27": 0,
+      "45": 0,
+      "46": 0,
+      "71": 0
+    }
+  },
+  "130": {
+    "1": {
+      "01": 21780,
+      "02": 15952.7,
+      "03": 5827.3,
+      "04": 1165.46,
+      "05": 0,
+      "06": 0,
+      "07": 1165.46,
+      "19": 1165.46
+    },
+    "2": {
+      "01": 50820,
+      "02": 37064,
+      "03": 13756,
+      "04": 2751.2,
+      "05": 1165.46,
+      "07": 1585.74,
+      "19": 1585.74
+    },
+    "3": {
+      "01": 68970,
+      "02": 53409.95,
+      "03": 15560.05,
+      "04": 3112.01,
+      "05": 2751.2,
+      "07": 360.81,
+      "19": 360.81
+    },
+    "4": {
+      "01": 105270,
+      "02": 71237,
+      "03": 34033,
+      "04": 6806.6,
+      "05": 3112.01,
+      "07": 3694.59,
+      "19": 3694.59
+    }
+  },
+  "115": {
+    "1": {
+      "01": 1,
+      "02": 2400,
+      "03": 456,
+      "05": 456
+    },
+    "2": {
+      "01": 1,
+      "02": 2400,
+      "03": 456,
+      "05": 456
+    },
+    "3": {
+      "01": 1,
+      "02": 2400,
+      "03": 456,
+      "05": 456
+    },
+    "4": {
+      "01": 1,
+      "02": 2400,
+      "03": 456,
+      "05": 456
+    }
+  },
+  "180": [
+    {
+      "nif": "00000014Z",
+      "importe": 9600,
+      "retencion": 1824
+    }
+  ],
+  "347": [
+    {
+      "nif": "B00011809",
+      "clave": "A",
+      "total": 45432,
+      "trimestres": [
+        11358,
+        11358,
+        11358,
+        11358
+      ]
+    }
+  ],
+  "349": {
+    "2": {
+      "A IT00001230895": 4000
+    }
+  },
+  "309": {
+    "2": {
+      "ue": {
+        "07": 4000,
+        "09": 840,
+        "16": 4000,
+        "18": 208,
+        "22": 1048,
+        "24": 1048
+      }
+    }
+  },
+  "avisos": {
+    "2": [
+      "Modelo 309: el IVA de Tessuti Finti SRL IT-2026-0518 lo declaras tú. Son 1.048,00 €"
+    ],
+    "3": [
+      "Compras de mercancía sin recargo de equivalencia"
+    ]
+  },
+  "libros": {
+    "actividad": "A03"
+  },
+  "fuentes": {
+    "recargo": "Ley del IVA, arts. 154-163 (recargo de equivalencia): el minorista no liquida el IVA de sus ventas ni deduce el soportado; en las adquisiciones intracomunitarias liquida el IVA y el recargo (art. 156; modelo 309). Manual práctico de Renta: en recargo, el IVA repercutido es ingreso y el soportado, gasto.",
+    "130.gasto_aib": "El IVA (21 %) y el recargo (5,2 %) que la tienda paga con el 309 por la compra a Italia no se deducen: son coste de la compra, igual que el de las compras en España."
+  }
+}

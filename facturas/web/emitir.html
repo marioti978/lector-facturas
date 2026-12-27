@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emitir facturas</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Emitir facturas</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/anual">Año</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="emitir" inert>
+  <section>
+    <ul id="avisos"></ul>
+    <p id="hecha" role="status" hidden></p>
+    <form id="nueva" autocomplete="off" novalidate>
+      <h2 id="titulo">Nueva factura</h2>
+      <p class="guia solo-paso">Un tique no lleva los datos del cliente; una factura completa, sí: hazla completa si te la pide una empresa o un
+        autónomo. Escribe qué vendes y su precio (si es con el IVA, márcalo) y pulsa «Emitir»: aquí arriba sale su PDF, para dárselo. Una factura emitida no se
+        cambia ni se borra; si te equivocas, se anula o se rectifica desde la lista de abajo.</p>
+      <p id="borrador" hidden>Es lo que estabas escribiendo. <button type="button" class="usar" id="de_cero">Empezar de cero</button></p>
+      <p id="rectifica" hidden></p>
+      <fieldset class="fila" id="de_otro" hidden>
+        <label>Número de la factura que se rectifica<input name="de_numero" list="de-otro-lista" maxlength="60"></label>
+        <label>Día en que se hizo<input name="de_fecha" type="date"></label>
+      </fieldset>
+      <fieldset class="fila">
+        <label>Tipo<select name="tipo"><option value="F2">Simplificada (tique)</option><option value="F1">Completa, con los datos del cliente</option></select></label>
+        <label class="de-mas">Fecha de la operación, si no es hoy<input name="fecha_operacion" type="date"></label>
+        <label class="de-mas">Ventanilla única (venta a un particular de otro país de la UE, con el IVA de su país)<select name="oss"><option value="">No</option><option value="bienes">Sí: venta a distancia de bienes</option><option value="servicios">Sí: servicios</option></select></label>
+        <label data-oss hidden>País del comprador<select name="oss_pais"></select></label>
+      </fieldset>
+      <fieldset class="fila" id="cliente">
+        <label>Cliente<input name="nombre" list="clientes-lista"></label>
+        <label>País<input name="pais" value="ES" maxlength="2" size="3"></label>
+        <label>NIF del cliente (o su número de IVA, si es de fuera)<input name="nif"></label>
+        <label>Domicilio del cliente<input name="direccion"></label>
+        <label class="marca" data-particular hidden><input type="checkbox" name="particular"> Es un particular, no una empresa: se identifica con el documento de su país</label>
+        <label class="marca de-mas"><input type="checkbox" name="recargo"> Es una tienda en recargo de equivalencia y esto lo compra para venderlo: se le cobra el recargo</label>
+        <label class="de-mas">Retención de IRPF que practica el cliente, en % (profesionales: 15; 7 los tres primeros años)<input name="retencion" inputmode="decimal" size="4"></label>
+      </fieldset>
+      <ul id="ojo" hidden></ul>
+      <div class="tabla"><table>
+        <thead><tr><th>Concepto</th><th>Cantidad</th><th id="precio">Precio sin IVA</th><th>IVA %</th><th>Importe</th><th></th></tr></thead>
+        <tbody id="lineas"></tbody>
+      </table></div>
+      <p id="de_lineas"><button type="button" class="usar" id="otra">Añadir línea</button> <label class="marca"><input type="checkbox" name="con_iva"> Los precios llevan el IVA incluido</label></p>
+      <fieldset id="con_fondos" hidden></fieldset>
+      <fieldset class="fila" id="repeticion" hidden>
+        <label>Nombre (para reconocerla)<input name="rep_nombre"></label>
+        <label>Cada cuánto<select name="rep_periodo"><option value="mensual">Cada mes</option><option value="trimestral">Cada trimestre</option><option value="anual">Cada año</option></select></label>
+        <label>Desde<input name="rep_desde" type="date"></label>
+        <label>Hasta (vacío: sin fin)<input name="rep_hasta" type="date"></label>
+        <label class="marca"><input type="checkbox" name="rep_con_periodo" checked> Añadir el periodo al concepto («…, enero de 2027»)</label>
+        <label class="marca" hidden><input type="checkbox" name="rep_con_fondos"> Añadir los suplidos y las provisiones que el cliente tenga pendientes</label>
+      </fieldset>
+      <fieldset class="fila" id="de_validez" hidden>
+        <label>El presupuesto vale hasta (vacío: 30 días)<input name="validez" type="date"></label>
+        <p class="tenue">Del cliente basta el nombre: el NIF y el domicilio se piden al facturarlo.</p>
+      </fieldset>
+      <div id="acciones">
+        <p id="total" class="cifra"></p>
+        <p id="raro" role="alert" hidden></p>
+        <button type="submit" id="emitirla">Emitir</button>
+        <button type="button" class="usar de-mas" id="presupuestar">Guardar como presupuesto</button>
+        <button type="button" class="usar de-mas" id="repetir">Que se repita cada mes…</button>
+        <button type="button" class="usar solo-paso" data-ver-todo>Más opciones: retención, presupuestos, facturas que se repiten, ventas a otros países</button>
+        <button type="button" id="cancelar" hidden>No rectificar</button>
+      </div>
+      <p id="limites" data-llano="La factura lleva la fecha de hoy. Al hacerla queda apuntada para Hacienda y ya no se puede cambiar: si te equivocas, se anula o se rectifica.">La factura se expide con la fecha de hoy. Al emitirla se genera el registro VERI*FACTU encadenado, sale a la AEAT y ya no se puede cambiar: solo anular o rectificar.</p>
+    </form>
+    <section id="toca" hidden>
+      <h2>Por emitir: facturas que se repiten</h2>
+      <div class="tabla" id="por_emitir"></div>
+      <button type="button" class="usar" id="emitir_todas">Emitir todas las que tocan</button>
+    </section>
+    <h2 id="cobros">Emitidas</h2>
+    <div id="de_emitidas" hidden>
+      <p class="tenue">Si una está mal y ya se la has dado al cliente, «Rectificar». «Anular» es solo para la que no debió hacerse.</p>
+      <div class="fila">
+        <label>Buscar en lo emitido<input id="busca" type="search" placeholder="Cliente, número, importe…"></label>
+        <label id="de_año" hidden>Año<select id="año"></select></label>
+      </div>
+    </div>
+    <p class="de-mas"><button type="button" class="usar" id="rectificar_otra">Rectificar una factura hecha con otro programa…</button></p>
+    <div id="por_cobrar" hidden></div>
+    <div class="tabla" id="emitidas"></div>
+    <button type="button" class="usar" id="ver_todas" hidden></button>
+    <h2 class="de-mas">Presupuestos</h2>
+    <div class="tabla de-mas" id="presupuestos"></div>
+    <h2 class="de-mas">Facturas que se repiten</h2>
+    <div class="tabla de-mas" id="recurrentes"></div>
+    <h2 class="de-mas" id="fondos">Provisiones de fondos y suplidos</h2>
+    <p class="de-mas">Lo que un cliente te adelanta para los gastos de su asunto y lo que pagas por él, con la factura a su nombre: tasas, registros, notarios. No lleva IVA
+      ni es ingreso o gasto tuyo; se apunta aquí y va en su factura. <a href="/ayuda#suplidos">Cuándo es un suplido y cuándo no</a></p>
+    <form id="fondo" class="de-mas" autocomplete="off" novalidate hidden>
+      <fieldset class="fila">
+        <label>Qué es<select name="clase"><option value="suplido">Suplido: un gasto del cliente que has pagado tú</option><option value="provision">Provisión de fondos: te la adelanta para sus gastos</option></select></label>
+        <label>Día<input name="fecha" type="date"></label>
+        <label>Importe<input name="importe" inputmode="decimal" size="9"></label>
+        <label>Cómo se pagó<select name="medio"></select></label>
+        <label>Cliente<input name="nombre" list="clientes-lista"></label>
+        <label>NIF del cliente<input name="nif"></label>
+        <label>Qué se pagó, o para qué asunto es<input name="concepto"></label>
+        <label data-suplido>A quién se pagó<input name="tercero"></label>
+        <label data-suplido>Su NIF (lo pide el libro)<input name="nif_tercero"></label>
+      </fieldset>
+      <p><button type="submit" class="usar" id="fondo_si">Apuntar</button> <button type="button" class="usar" id="fondo_no">Dejarlo</button></p>
+    </form>
+    <div id="de_fondos" class="de-mas"></div>
+    <h2 class="de-mas" id="recibos">Recibos de compra a agricultores y ganaderos</h2>
+    <p class="de-mas">Quien está en el régimen especial de la agricultura, la ganadería y la pesca no hace factura: el recibo lo haces tú, que le compras, con la
+      compensación que le pagas (el 12 o el 10,5 %) y su firma. La compra entra sola en «Facturas». <a href="/ayuda#compras-al-campo">Cómo se hace</a></p>
+    <form id="recibo" class="de-mas" autocomplete="off" novalidate hidden>
+      <p id="recibo_rectifica" hidden></p>
+      <fieldset class="fila">
+        <label>Quien vende<input name="nombre" list="vendedores-lista"></label>
+        <label>Su NIF<input name="nif"></label>
+        <label>Su domicilio<input name="direccion"></label>
+        <label>Qué vende<select name="clase"></select></label>
+        <label>Dónde se entregó<input name="lugar"></label>
+        <label>Qué día se entregó<input name="entrega" type="date"></label>
+        <label>Fecha del recibo<input name="fecha" type="date"></label>
+        <label>Retención de IRPF<select name="retencion"><option value="2">2 %</option><option value="1">1 % (cerdos de engorde y avicultura)</option><option value="0">Ninguna (una sociedad o un pescador)</option></select></label>
+      </fieldset>
+      <div class="tabla"><table>
+        <thead><tr><th>Qué se compra</th><th>Cantidad</th><th>Precio</th><th>Importe</th><th></th></tr></thead>
+        <tbody id="lineas_recibo"></tbody>
+      </table></div>
+      <button type="button" class="usar" id="otra_recibo">Añadir línea</button>
+      <p id="total_recibo" class="cifra"></p>
+      <p><button type="submit" class="usar" id="recibo_si">Hacer el recibo</button> <button type="button" class="usar" id="recibo_no">Dejarlo</button></p>
+    </form>
+    <div id="de_recibos" class="de-mas"></div>
+  </section>
+  <form id="ajustes" autocomplete="off">
+    <h2>Datos para emitir</h2>
+    <label>Dirección del negocio<input name="direccion"></label>
+    <p><a href="/declaracion">Declaración responsable de esta versión</a></p>
+    <label class="marca"><input type="checkbox" name="hosteleria"> Hostelería: tiques de hasta 3.000 €</label>
+    <label>A cuántos días te pagan las facturas completas (vacío: en el momento). Sale en ellas, y se avisa de las que vencen sin cobrar<input name="plazo" inputmode="numeric" maxlength="3" size="4"></label>
+    <label>Cuenta en la que te las pagan (IBAN), para que salga en ellas<input name="iban" autocomplete="off" maxlength="42"></label>
+    <label>Entorno<select name="entorno"><option value="pruebas">Pruebas de la AEAT (sin validez)</option><option value="produccion">Producción (facturas reales)</option></select></label>
+    <h2>Envío a la AEAT</h2>
+    <label>Dónde está el certificado del negocio (el fichero .p12 o .pfx)<input name="certificado" placeholder="/home/…/certificado.p12" autocomplete="off" spellcheck="false"></label>
+    <p class="tenue"><a href="/ayuda#certificado">De dónde se saca</a></p>
+    <label id="su_clave" hidden>Fichero de su clave privada, si va aparte (PEM)<input name="clave" placeholder="/home/…/clave.pem" autocomplete="off" spellcheck="false"></label>
+    <p id="estado_envio"></p>
+    <div id="desbloqueo">
+      <label>Contraseña del certificado<input name="contrasena" type="password" autocomplete="off"></label>
+      <button type="button" id="desbloquear">Desbloquear el certificado</button>
+    </div>
+    <p><button type="button" class="usar" id="enviar_ya" hidden>Enviar ahora</button> <button type="button" class="usar" id="bloquear" hidden>Bloquear</button></p>
+    <p id="envio" class="tenue"></p>
+    <details id="rastro" hidden><summary>Envíos a la AEAT</summary><ul></ul></details>
+  </form>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/emitir.js"></script>
+</body>
+</html>

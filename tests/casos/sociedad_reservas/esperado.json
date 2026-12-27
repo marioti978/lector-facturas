@@ -1,0 +1,121 @@
+{
+  "perfil": "Microempresa (SL) con reserva de nivelación e impuesto diferido en 2025, de capitalización en 2026 y pérdidas en 2027; tres años seguidos",
+  "año": 2027,
+  "200": {
+    "nivelacion_adicion": 6000,
+    "base": -14000,
+    "integra": 0,
+    "diferido_liberado": 1320,
+    "pagos": 5609.02,
+    "diferencial": -5609.02,
+    "quedan": 14000
+  },
+  "202": [
+    [
+      "1P",
+      11380,
+      2048.4
+    ],
+    [
+      "2P",
+      9890.6,
+      1780.31
+    ],
+    [
+      "3P",
+      9890.6,
+      1780.31
+    ]
+  ],
+  "cuentas_anuales": {
+    "31400": 0,
+    "41900": 1320,
+    "49500": -18680
+  },
+  "aplicacion": [
+    [
+      "121",
+      18680
+    ]
+  ],
+  "anteriores": {
+    "2025": {
+      "200": {
+        "nivelacion": 6000,
+        "base": 54000,
+        "integra": 11380,
+        "liquida": 11380,
+        "diferencial": 11380,
+        "diferido": 1320
+      },
+      "cuentas_anuales": {
+        "31400": 1320,
+        "41900": -12700,
+        "49500": 47300
+      },
+      "aplicacion": [
+        [
+          "112",
+          600
+        ],
+        [
+          "1149",
+          6000
+        ],
+        [
+          "113",
+          40700
+        ]
+      ]
+    },
+    "2026": {
+      "200": {
+        "capitalizacion": 8140,
+        "nivelacion": 0,
+        "base": 51860,
+        "integra": 9890.6,
+        "liquida": 9890.6,
+        "pagos": 4096.8,
+        "diferencial": 5793.8,
+        "diferido": 0
+      },
+      "202": [
+        [
+          "1P",
+          0,
+          0
+        ],
+        [
+          "2P",
+          11380,
+          2048.4
+        ],
+        [
+          "3P",
+          11380,
+          2048.4
+        ]
+      ],
+      "cuentas_anuales": {
+        "31400": 1320,
+        "41900": -9890.6,
+        "49500": 50109.4
+      },
+      "aplicacion": [
+        [
+          "1148",
+          8140
+        ],
+        [
+          "113",
+          41969.4
+        ]
+      ]
+    }
+  },
+  "fuentes": [
+    "Ley 27/2014 del Impuesto sobre Sociedades, arts. 25, 26, 29, 40 y 105, texto consolidado del BOE (BOE-A-2014-12328) leído el 19-dic-2026",
+    "Tipos de 2025, 2026 y 2027: art. 29.1 y DT 44.ª de la ley; página «Tipo impositivo» de la sede de la AEAT (actualizada el 19-jun-2026)",
+    "Impuesto diferido: Plan General de Contabilidad de Pymes, norma de registro y valoración 15.ª (impuestos sobre beneficios), cuentas 479 y 6301"
+  ]
+}

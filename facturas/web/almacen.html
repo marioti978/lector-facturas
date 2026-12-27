@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almacén</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Almacén</h1>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/emitir">Emitir</a> <a href="/trimestre">Trimestre</a></p>
+</header>
+<main id="almacen" inert>
+  <p class="guia solo-llano">Aquí se lleva la cuenta de lo que tienes para vender: qué artículos hay, cuántos quedan y cuánto te costaron. Es
+    opcional: si no la llevas, los impuestos del trimestre salen igual. Si la llevas, lo que quede a final de año cuenta en tu renta.</p>
+  <p class="tenue">Los artículos se eligen al hacer una factura en «Emitir» y, si se lleva su stock, la venta los descuenta. Las compras se
+    apuntan aquí con su coste: el valor va a precio medio. Lo que haya a 31 de diciembre va a la contabilidad y a la renta (o lo contado,
+    si se escribe en «Datos del año»).</p>
+  <ul id="avisos-almacen"></ul>
+  <p id="valor" class="cifra"></p>
+  <h2>Existencias</h2>
+  <div class="tabla" id="existencias"></div>
+  <h2>Apuntar una entrada</h2>
+  <form id="entrada" class="fila" autocomplete="off">
+    <label>Fecha<input name="fecha" type="date"></label>
+    <label>Artículo<select name="codigo"></select></label>
+    <label>Qué es<select name="clase"><option value="compra">Compra</option><option value="inicial">Inventario inicial</option><option value="ajuste">Ajuste por recuento (negativo: mermas)</option></select></label>
+    <label>Unidades<input name="cantidad" inputmode="decimal" size="6"></label>
+    <label>Coste por unidad, sin IVA<input name="coste" inputmode="decimal" size="8"></label>
+    <label>Nota (proveedor, factura…)<input name="nota"></label>
+    <button type="submit" class="usar">Apuntar</button>
+  </form>
+  <h2>Artículos</h2>
+  <form id="articulo" class="fila" autocomplete="off">
+    <label>Código<input name="codigo" size="10"></label>
+    <label>Nombre<input name="nombre"></label>
+    <label>Precio de venta, sin IVA<input name="precio" inputmode="decimal" size="8"></label>
+    <label>IVA<select name="iva"><option value="21">21 %</option><option value="10">10 %</option><option value="4">4 %</option><option value="0:E1">0 % exento (art. 20)</option><option value="0:N1">0 % no sujeto</option><option value="0:S2">0 % inversión del sujeto pasivo</option></select></label>
+    <label>Avisar con estas unidades o menos<input name="minimo" inputmode="decimal" size="6"></label>
+    <label class="marca"><input type="checkbox" name="stock" checked> Llevar su stock</label>
+    <input type="hidden" name="viejo">
+    <button type="submit" class="usar" id="guardar-articulo">Añadir el artículo</button>
+    <button type="button" class="usar" id="no-cambiar" hidden>No cambiarlo</button>
+  </form>
+  <div class="tabla" id="articulos"></div>
+  <h2>Últimos movimientos</h2>
+  <div class="tabla" id="movimientos"></div>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/almacen.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+/* Maqueta de los niveles: el mismo HTML y los mismos datos; data-nivel en <html> decide qué se ve, cómo se dice y cuánta guía hay.
+   Encima de la opción C (../aspecto/comun.css y ../aspecto/c/estilo.css). Sin colores sueltos: las variables de C. */
+html[data-nivel="1"] [data-n]:not([data-n~="1"]), html[data-nivel="2"] [data-n]:not([data-n~="2"]),
+html[data-nivel="3"] [data-n]:not([data-n~="3"]), html[data-nivel="4"] [data-n]:not([data-n~="4"]) { display: none !important; }
+.maqueta button { padding: 1px 10px; border: 1px solid #777; border-radius: 4px; background: none; color: #eee; }
+.maqueta button[aria-pressed="true"] { background: #eee; color: #111; font-weight: 700; }
+.nivel-pie { display: block; margin: 10px 14px 0; font-size: 12px; }
+.nivel-pie select { display: block; width: 100%; margin-top: 3px; background: var(--menu); color: var(--menu-tinta); border: 1px solid #ffffff33; border-radius: 3px; }
+
+/* Cuánto aire: los dos primeros niveles, letra mayor y menos columnas */
+html[data-nivel="1"] { --letra: 16px/1.55 system-ui, "Segoe UI", Ubuntu, "Noto Sans", sans-serif; }
+html[data-nivel="2"] { --letra: 15px/1.5 system-ui, "Segoe UI", Ubuntu, "Noto Sans", sans-serif; }
+html[data-nivel="1"] body { grid-template-columns: 190px minmax(0, 1fr); }
+html[data-nivel="1"] #secciones, html[data-nivel="2"] #secciones { font-size: 14px; }
+html[data-nivel="1"] #secciones a { padding: 8px 14px; }
+html[data-nivel="1"] #inicio { grid-template-columns: minmax(0, 640px); gap: 0; padding: 20px 24px 40px; }
+html[data-nivel="2"] #inicio { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+html[data-nivel="1"] #inicio h2, html[data-nivel="1"] .modelo h2 { font-size: 13px; }
+html[data-nivel="1"] #trimestre { grid-template-columns: minmax(0, 1fr) 400px; }
+html[data-nivel="1"] .tabla th, html[data-nivel="1"] .tabla td { padding: 8px 10px; }
+html[data-nivel="1"] .explica, html[data-nivel="2"] .explica { font-size: 1em; color: var(--tinta); }
+
+/* Lo propio de «Paso a paso» */
+.gran { padding: 16px 18px; border: 1px solid var(--raya); border-radius: 6px; background: var(--panel); }
+.gran .sobre { margin: 0; color: var(--tenue); }
+.gran .cuanto { margin: 2px 0; font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.gran p { margin: 0; }
+.pasos { margin: 0; padding: 0; list-style: none; counter-reset: paso; }
+.pasos li { counter-increment: paso; display: grid; grid-template-columns: 2em 1fr auto; gap: 2px 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+.pasos li::before { content: counter(paso); grid-row: 1 / 3; align-self: start; width: 1.7em; height: 1.7em; border: 1px solid var(--raya); border-radius: 50%; text-align: center; color: var(--tenue); }
+.pasos li.ahora::before { background: var(--accion); border-color: var(--accion); color: var(--sobre-accion); font-weight: 700; }
+.pasos b { grid-column: 2; } .pasos span { grid-column: 2; color: var(--tenue); }
+.pasos .principal, .pasos .usar { grid-column: 3; grid-row: 1 / 3; }
+.pasos li.luego { opacity: .75; }
+.salida { margin: 18px 0 0; color: var(--tenue); }
+.camino { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 10px; padding: 0 0 8px; border-bottom: 1px solid var(--raya); color: var(--tenue); }
+.camino b { color: var(--tinta); }
+.frase { margin: 6px 0 0; } .frase b { font-variant-numeric: tabular-nums; }
+.mas { margin: 6px 0; font-size: .9em; color: var(--tenue); } .mas summary { cursor: pointer; }
+.enlaces { margin: 10px 0 0; font-size: 12px; color: var(--tenue); }
+
+/* «Sencillo»: las casillas, sin su número (sale al abrirlas) */
+html[data-nivel="2"] .renglon > div, html[data-nivel="2"] .renglon > summary { grid-template-columns: 1fr auto; }
+html[data-nivel="2"] .renglon i { display: none; }
+
+/* La hoja del diseño (index.html) */
+.diseno { display: block; max-width: 980px; margin: 0 auto; padding: 24px 20px 60px; --letra: 15px/1.55 system-ui, sans-serif; font: var(--letra); }
+.diseno h1 { font-size: 22px; margin-bottom: 6px; } .diseno h2 { margin: 26px 0 8px; padding-bottom: 4px; border-bottom: 2px solid var(--tinta); font-size: 13px; letter-spacing: .05em; text-transform: uppercase; }
+.diseno table { width: 100%; border-collapse: collapse; border: 1px solid var(--raya); font-size: 14px; }
+.diseno th, .diseno td { padding: 6px 9px; border: 1px solid var(--linea); text-align: left; vertical-align: top; }
+.diseno thead th { background: var(--panel); } .diseno tbody th { background: var(--panel); font-weight: 600; width: 15%; }
+.diseno ul { list-style: disc; padding-left: 20px; } .diseno li { margin: 4px 0; }
+.diseno .abrir { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+.diseno .abrir a { padding: 6px 14px; border-radius: 4px; background: var(--accion); color: var(--sobre-accion); font-weight: 700; text-decoration: none; }

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Año</title>
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tamano.js"></script>
+</head>
+<body>
+<header>
+  <h1 id="negocio">Año</h1>
+  <label id="elige">Año<select id="año"></select></label>
+  <p class="ir"><a href="/resumen">Inicio</a> <a href="/">Facturas</a> <a href="/banco">Banco</a> <a href="/trimestre">Trimestre</a> <a href="/emitir">Emitir</a> <a href="/tesoreria">Tesorería</a> <a href="/contabilidad">Contabilidad</a> <a href="/propuestas">Propuestas</a> <a href="/portal">Portal</a></p>
+</header>
+<main id="cuentas" inert>
+  <form id="apuntes" autocomplete="off" novalidate>
+    <nav id="indice" aria-label="Apartados de esta página"></nav>
+    <section id="corregir" data-cual="corregir" hidden></section>
+    <section>
+      <h2 data-cual="bienes" data-llano="Compras que duran años (bienes de inversión)">Bienes de inversión</h2>
+      <p data-llano="Lo que compras para el negocio y dura más de un año: mobiliario, cafetera, ordenador, obra del local. No se descuenta de golpe, sino un poco cada trimestre (eso es amortizar); el programa lo hace solo, con la tabla de Hacienda. Los de hasta ">Lo que dura más de un año y no se gasta de golpe: mobiliario, cafetera, ordenador, obra del local. Se amortiza solo cada trimestre
+        según la tabla de Hacienda; el porcentaje, si no escribes otro, es el máximo. Los de hasta <span id="escaso"></span> € pueden gastarse de una vez.</p>
+      <div id="propuestas"></div>
+      <fieldset id="bienes"></fieldset>
+      <div id="amortizacion"></div>
+    </section>
+    <section id="quien">
+      <h2 data-cual="quien" data-llano="Tu nombre para Hacienda">Quién declara: para los ficheros de Hacienda</h2>
+      <p data-llano="Tu nombre tal como lo tiene Hacienda, que es el del DNI y no el del negocio (en una sociedad, su nombre completo). Lo llevan los ficheros que se preparan para Hacienda en cada trimestre y en el año. El teléfono y la persona de contacto solo hacen falta para el 347, el 349, el 190 y el 180.">El nombre de quien declara como lo tiene Hacienda (en una persona, el del DNI y no el del negocio; en una sociedad, la razón social): lo llevan los
+        ficheros de los modelos del trimestre y del año. El teléfono y la persona de contacto, los del 347, el 349, el 190 y el 180.</p>
+      <fieldset id="declarante">
+        <label data-persona hidden>Apellidos<input data-parte="apellidos"></label>
+        <label data-persona hidden>Nombre<input data-parte="nombre"></label>
+        <label data-entidad hidden>Nombre ante Hacienda<input name="nombre"></label>
+        <label>Teléfono<input name="telefono" inputmode="tel"></label>
+        <label>Persona de contacto<input name="contacto"></label>
+        <label data-retiene hidden>Correo de contacto (para el 190, si quieres)<input name="correo" type="email"></label>
+        <label data-sociedad hidden><span id="que_representante">Representante legal (para el 390)</span><input name="representante"></label>
+        <label data-sociedad hidden>NIF del representante<input name="nif_representante"></label>
+        <label data-prorrata hidden>CNAE de la actividad (4 cifras, de la CNAE-2025; con prorrata, el 390 no se puede presentar sin él)<input name="cnae" inputmode="numeric" maxlength="5"></label>
+      </fieldset>
+    </section>
+    <section id="seccion_184" hidden>
+      <h2 data-cual="m184" data-llano="Lo que habéis ganado en el año y lo de cada uno (modelo 184)">Modelo 184: lo que ha ganado la comunidad y lo de cada uno</h2>
+      <p><span data-llano="El negocio no paga por lo que gana: lo pone cada uno en su renta, según su parte. En enero se le dice a Hacienda con este resumen, y después a cada uno por escrito (vale la hoja «Partícipes» del Excel del año).">La comunidad no paga por lo que gana: lo declara cada uno en su renta, según su parte. En enero se presenta el 184, y en el mes siguiente se le dice a cada uno por escrito lo suyo: vale la hoja «Partícipes» del Excel del año.</span>
+        Quiénes la forman y con qué parte se escribe en <a href="/trimestre">Trimestre</a>, en «Datos del año».</p>
+      <div id="de_varios"></div>
+      <div id="presentar184">
+        <h3>Para el fichero de Hacienda</h3>
+        <ul id="falta184" class="falta"></ul>
+        <button type="button" id="fichero184" data-fichero="184">Hacer el fichero del 184</button>
+        <div class="hecho-fichero" data-de="184" hidden></div>
+        <p id="hecho184" class="presentado" hidden></p>
+      </div>
+    </section>
+    <section>
+      <h2 data-cual="m347" data-llano="Clientes y proveedores de más de 3.005,06 € en el año (modelo 347)">Modelo 347: más de 3.005,06 € con un mismo proveedor o cliente</h2>
+      <p data-llano="Un resumen para Hacienda de con quién has movido más dinero, IVA incluido. No se paga nada. Quedan fuera lo que lleva retención, lo de empresas de otros países de la Unión Europea que ya se declara cada trimestre y lo que no lleva factura.">IVA incluido. Quedan fuera lo que
+        lleva retención (va en el 190 o el 180), lo que va en el 349, lo que se importa o se exporta y lo que no lleva factura.</p>
+      <div id="terceros"></div>
+      <div id="presentar347">
+        <h3>Para el fichero de Hacienda</h3>
+        <p>La provincia de cada uno se propone por el código postal de sus facturas; compruébala. <span
+          data-llano="Tu nombre, el teléfono y la persona de contacto, arriba, en «Tu nombre para Hacienda».">El nombre, el teléfono y la persona
+          de contacto, arriba, en «Quién declara».</span></p>
+        <ul id="falta347" class="falta"></ul>
+        <button type="button" id="fichero347" data-fichero="347">Hacer el fichero del 347</button>
+        <div class="hecho-fichero" data-de="347" hidden></div>
+        <p id="hecho347" class="presentado" hidden></p>
+      </div>
+    </section>
+    <section>
+      <h2 data-cual="m190" data-llano="A quién has retenido en el año (modelos 190 y 180)">Modelos 190 y 180: retenciones del año</h2>
+      <p data-llano="Lo que has pagado a cada trabajador, a cada profesional y al dueño del local, con lo que les descontaste para Hacienda. Sale de los sueldos escritos en cada trimestre y de las facturas con retención. No se paga nada: ya lo ingresaste cada trimestre.">Lo pagado a cada trabajador (clave A), profesional (G) y arrendador del local (180), con lo retenido. Salen de los sueldos escritos en
+        cada trimestre y de las facturas con retención.</p>
+      <div id="perceptores"></div>
+      <div id="presentar190" hidden>
+        <h3>Para los ficheros de Hacienda</h3>
+        <p>Hacienda pide de cada uno datos que no están en las facturas ni en los sueldos. Los de un empleado son los que él o ella puso en su
+          modelo 145 (la hoja con su situación familiar que se firma al empezar) y los del resumen anual de sus nóminas; la referencia
+          catastral del local está en el recibo del IBI. Se escriben una vez: el año siguiente empieza con ellos. <span
+          data-llano="Tu teléfono y la persona de contacto, arriba, en «Tu nombre para Hacienda».">El teléfono y la persona de contacto del
+          negocio, arriba, en «Quién declara».</span></p>
+        <div id="datos190"></div>
+        <ul id="falta190" class="falta"></ul>
+        <button type="button" id="fichero190" data-fichero="190">Hacer el fichero del 190</button>
+        <div class="hecho-fichero" data-de="190" hidden></div>
+        <p id="hecho190" class="presentado" hidden></p>
+        <ul id="falta180" class="falta"></ul>
+        <button type="button" id="fichero180" data-fichero="180">Hacer el fichero del 180</button>
+        <div class="hecho-fichero" data-de="180" hidden></div>
+        <p id="hecho180" class="presentado" hidden></p>
+      </div>
+    </section>
+    <button type="button" class="usar solo-paso" data-ver-todo>Ver también una estimación de tu renta</button>
+    <section id="seccion_renta">
+      <h2 data-cual="renta" data-llano="Tu renta (modelo 100): lo del negocio y una estimación">Renta (modelo 100): la actividad y una estimación</h2>
+      <p id="que_renta" data-llano="Lo de tu negocio sale solo, de lo que has apuntado en el año. Si contestas a lo de abajo, sale también lo que te tocaría pagar en la renta, o lo que te devolverían: es una estimación, y se hace en la web de Hacienda entre abril y junio.">El apartado de la actividad sale de los mismos apuntes que los 130 (o el 131), con las casillas del modelo para pasarlas a Renta WEB.
+        Con los datos de abajo, una estimación de la cuota: escalas estatal y de la comunidad y mínimo personal y familiar. También deducciones
+        de maternidad, familia numerosa y donativos, planes de pensiones, la tributación conjunta y las deducciones autonómicas que se
+        pueden calcular con estos datos (las demás de la comunidad salen en una lista, para escribirlas ya calculadas).</p>
+      <div id="renta_sale"></div>
+      <fieldset id="renta_datos">
+        <label>Comunidad autónoma donde vive<select name="comunidad"></select></label>
+        <label>Tributación<select name="conjunta"><option value="">Individual</option><option value="matrimonio">Conjunta con el cónyuge (reduce 3.400 €)</option><option value="monoparental">Conjunta, padre o madre solo con sus hijos (reduce 2.150 €)</option></select></label>
+        <label>Año de nacimiento<input name="nacimiento" inputmode="numeric"></label>
+        <label>Discapacidad<select name="discapacidad"><option value="">No</option><option value="33">Del 33 al 64 %</option><option value="65">Del 65 % o más</option></select></label>
+        <label>Necesita ayuda de otra persona o tiene movilidad reducida<select name="asistencia"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label data-conyuge>Cónyuge: año de nacimiento<input name="conyuge_nacimiento" inputmode="numeric"></label>
+        <label data-conyuge>Cónyuge: discapacidad<select name="conyuge_discapacidad"><option value="">No</option><option value="33">Del 33 al 64 %</option><option value="65">Del 65 % o más</option></select></label>
+        <label data-conyuge>Cónyuge: rentas a la base general, ya netas (sueldo…)<input name="conyuge_general" inputmode="decimal"></label>
+        <label data-conyuge>Cónyuge: rentas del ahorro, ya netas<input name="conyuge_ahorro" inputmode="decimal"></label>
+        <label data-conyuge>Cónyuge: retenciones<input name="conyuge_retenciones" inputmode="decimal"></label>
+        <label>Hijos que viven con él o ella: año de nacimiento de cada uno, o la fecha si es menor de 3 años (como «2015, 10/05/2024»)<input name="hijos"></label>
+        <label data-individual>Los hijos también los declara el otro progenitor (los mínimos y deducciones por ellos se reparten a medias)<select name="hijos_compartidos"><option value="">Sí</option><option value="no">No</option></select></label>
+        <label>…de ellos, con discapacidad<input name="hijos_discapacidad" inputmode="numeric"></label>
+        <label>Padres o abuelos de 65 a 74 años que viven con él o ella<input name="ascendientes_65" inputmode="numeric"></label>
+        <label>…de 75 años o más<input name="ascendientes_75" inputmode="numeric"></label>
+        <label>…de ellos, con discapacidad<input name="ascendientes_discapacidad" inputmode="numeric"></label>
+        <label>Autónomo dependiente o con un solo cliente (art. 32.2.1.º; quita los gastos de difícil justificación)<select name="dependiente"><option value="">No</option><option value="si">Sí, cumple los requisitos</option></select></label>
+        <label>Reducción por inicio de actividad (20 %, art. 32.3)<select name="inicio"><option value="">No</option><option value="primero">Primer año con rendimiento positivo</option><option value="segundo">El año siguiente a ese</option></select></label>
+        <label>Rendimiento neto del trabajo, ya reducido (sueldos, paro)<input name="trabajo" inputmode="decimal"></label>
+        <label>Otras rentas a la base general, ya netas (alquileres…)<input name="otros_general" inputmode="decimal"></label>
+        <label>Rentas del ahorro, ya netas (intereses, dividendos, ganancias)<input name="otros_ahorro" inputmode="decimal"></label>
+        <label>Aportaciones a planes de pensiones del año<input name="planes" inputmode="decimal"></label>
+        <label>…de ellas, a planes de empleo de autónomos o sectoriales (hasta 4.250 € más)<input name="planes_autonomo" inputmode="decimal"></label>
+        <label>Otras reducciones de la base, ya calculadas<input name="reducciones_base" inputmode="decimal"></label>
+        <label>Donativos a entidades de la Ley 49/2002 (ONG, fundaciones…)<input name="donativos" inputmode="decimal"></label>
+        <label>…de ellos, a una entidad a la que se dona lo mismo o más desde hace 3 años (45 %)<input name="donativos_recurrentes" inputmode="decimal"></label>
+        <label>Deducción por maternidad: es la madre (y está de alta en la Seguridad Social o una mutualidad)<select name="madre"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label>Gastos de guardería de los menores de 3 años<input name="guarderia" inputmode="decimal"></label>
+        <label>…meses completos de guardería, sumando los de cada hijo (en blanco, todos los que tuvo menos de 3 años)<input name="guarderia_meses" inputmode="numeric"></label>
+        <label>Familia monoparental: los hijos menores (o con discapacidad) viven solo con él o ella (deducciones autonómicas)<select name="monoparental"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label>Familia numerosa<select name="familia_numerosa"><option value="">No</option><option value="general">General</option><option value="especial">Especial</option></select></label>
+        <label>…hijos de más sobre los que hacen falta para su categoría (600 € cada uno)<input name="fn_de_mas" inputmode="numeric"></label>
+        <label>Cónyuge con discapacidad y rentas de no más de 8.000 € (1.200 €)<select name="conyuge_discapacidad_cargo"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label>Las deducciones de maternidad y familia se cobran por adelantado cada mes<select name="anticipada"><option value="">No</option><option value="si">Sí</option></select></label>
+        <label>Alquiler pagado de la vivienda habitual (deducciones autonómicas)<input name="alquiler" inputmode="decimal"></label>
+        <label>Gastos educativos de los hijos: libros, material, uniformes, idiomas (deducciones autonómicas)<input name="educativos" inputmode="decimal"></label>
+        <label>Donativos a entidades o fines de la comunidad (deducciones autonómicas)<input name="donativos_autonomicos" inputmode="decimal"></label>
+        <input type="hidden" name="autonomicas_quitar">
+        <label>Otras deducciones de la cuota, ya calculadas (las autonómicas que no salen solas…)<input name="deducciones" inputmode="decimal"></label>
+        <label>Retenciones de las otras rentas<input name="otras_retenciones" inputmode="decimal"></label>
+        <label>Pagos a cuenta cobrados por Hacienda (los que calcula y domicilia ella, sumados)<input name="pagos_hacienda" inputmode="decimal"></label>
+        <label>Si sale a pagar, en dos veces: el 60 % al presentarla y el 40 % el 5 de noviembre (sin intereses)<select name="dos_veces"><option value="">No</option><option value="si">Sí</option></select></label>
+      </fieldset>
+      <div id="renta"></div>
+    </section>
+    <section id="seccion_conviene" hidden>
+      <h2 data-cual="conviene" data-llano="¿Te conviene seguir en módulos?">¿Módulos o estimación directa?</h2>
+      <p>Lo de este año calculado de las dos maneras, con lo que hay apuntado. Para dejar los módulos, o para volver a ellos, se le dice a Hacienda en
+        diciembre con el modelo 036, o se presenta en abril el 130 en vez del 131. Vale tres años como poco. <a href="/ayuda#dejar-los-modulos">Qué más cambia</a></p>
+      <div id="conviene"></div>
+    </section>
+  </form>
+  <section id="resultado" aria-label="Resultado">
+    <ul id="avisos"></ul>
+    <section id="modelo"></section>
+    <p id="limites">Borrador para revisar: no es asesoría fiscal ni contable, y el programa no presenta nada. Régimen general, con prorrata y criterio de caja; solo territorio común.</p>
+    <div id="acciones">
+      <p id="falta-nombre" hidden></p>
+      <button type="button" id="preparar" data-llano="Preparar los resúmenes del año">Preparar el Excel del año y el fichero del 390</button>
+    </div>
+    <section id="preparado" aria-label="Lo preparado" hidden></section>
+  </section>
+</main>
+<p id="aviso" role="status"></p>
+<script src="/comun.js"></script>
+<script src="/anual.js"></script>
+</body>
+</html>

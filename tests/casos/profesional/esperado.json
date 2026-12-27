@@ -1,0 +1,205 @@
+{
+  "perfil": "Abogada en estimación directa simplificada, con retención del 15 % a empresas",
+  "año": 2026,
+  "303": {
+    "1": {
+      "07": 4000,
+      "09": 840,
+      "27": 840,
+      "28": 960,
+      "29": 189,
+      "45": 189,
+      "46": 651,
+      "71": 651
+    },
+    "2": {
+      "07": 7000,
+      "09": 1470,
+      "27": 1470,
+      "28": 2460,
+      "29": 504,
+      "30": 0,
+      "31": 0,
+      "45": 504,
+      "46": 966,
+      "71": 966
+    },
+    "3": {
+      "07": 2000,
+      "09": 420,
+      "27": 420,
+      "28": 960,
+      "29": 189,
+      "45": 189,
+      "46": 231,
+      "71": 231
+    },
+    "4": {
+      "07": 8000,
+      "09": 1680,
+      "14": -200,
+      "15": -42,
+      "27": 1638,
+      "28": 960,
+      "29": 189,
+      "45": 189,
+      "46": 1449,
+      "71": 1449
+    }
+  },
+  "130": {
+    "1": {
+      "01": 4000,
+      "02": 2005,
+      "03": 1995,
+      "04": 399,
+      "05": 0,
+      "06": 600,
+      "07": -201,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "19": 0
+    },
+    "2": {
+      "01": 11000,
+      "02": 4252.37,
+      "03": 6747.63,
+      "04": 1349.53,
+      "05": 0,
+      "06": 1200,
+      "07": 149.53,
+      "12": 149.53,
+      "13": 0,
+      "14": 149.53,
+      "15": 0,
+      "19": 149.53
+    },
+    "3": {
+      "01": 13000,
+      "02": 6250.75,
+      "03": 6749.25,
+      "04": 1349.85,
+      "05": 149.53,
+      "06": 1500,
+      "07": -299.68,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 0,
+      "19": 0
+    },
+    "4": {
+      "01": 20800,
+      "02": 9184.46,
+      "03": 11615.54,
+      "04": 2323.11,
+      "05": 149.53,
+      "06": 2070,
+      "07": 103.58,
+      "12": 103.58,
+      "13": 0,
+      "14": 103.58,
+      "15": 0,
+      "19": 103.58
+    }
+  },
+  "390": {
+    "05": 21000,
+    "06": 4410,
+    "29": -200,
+    "30": -42,
+    "47": 4368,
+    "48": 5340,
+    "49": 1071,
+    "50": 0,
+    "51": 0,
+    "64": 1071,
+    "65": 3297,
+    "99": 20800,
+    "108": 20800,
+    "605": 5340,
+    "606": 1071,
+    "613": 0,
+    "614": 0
+  },
+  "347": [
+    {
+      "nif": "B00001032",
+      "clave": "A",
+      "total": 3630,
+      "trimestres": [
+        907.5,
+        907.5,
+        907.5,
+        907.5
+      ]
+    },
+    {
+      "nif": "00000004G",
+      "clave": "B",
+      "total": 3630,
+      "trimestres": [
+        0,
+        3630,
+        0,
+        0
+      ]
+    },
+    {
+      "nif": "00000005M",
+      "clave": "B",
+      "total": 4840,
+      "trimestres": [
+        0,
+        0,
+        0,
+        4840
+      ]
+    }
+  ],
+  "libros": {
+    "actividad": "A05"
+  },
+  "fuentes": {
+    "303.*.28": "Instrucciones del 303 de 2026 (sede de la AEAT, copia del archivo web): «En cualquier caso, las bases figurarán sin prorratear»; en sectores diferenciados, la base de las cuotas «deducibles total o parcialmente […] o el porcentaje de deducción en caso de afectación parcial […] se consignará, en todo caso, sin prorratear». Con el teléfono al 50 %, la base entera (120).",
+    "libros.actividad": "Diseño de registro de los libros (LSI.xlsx, nota 16) y tabla Epigrafes_x_EEDD.xlsx de la AEAT: epígrafe 731, abogados, A05.",
+    "390.29": "Instrucciones del 390 de la AEAT (versión de dic-2024, la que servía la sede en 2026; copia del archivo web): «29 y 30 Modificación de bases y cuotas: se hará constar con el signo que corresponda la modificación de bases imponibles y cuotas […] Si la modificación supone minoración de bases y cuotas se consignará con signo menos».",
+    "347": "Art. 33.2.i del RD 1065/2007 (BOE consolidado): excluidas las operaciones ya incluidas en otra declaración informativa periódica de contenido coincidente. Quien paga con retención las declara en el 190 (profesionales) o el 180 (alquileres). Profesional que cobra con retención: la misma regla del art. 33.2.i, porque su cliente ya lo declara en el 190; así lo explica INEAF (https://www.ineaf.es/tribuna/los-profesionales-y-arrendadores-en-el-modelo-347/), que remite a la AEAT. No hay texto de la AEAT vigente que lo diga con estas palabras."
+  },
+  "renta": {
+    "d1": {
+      "0171": 20800,
+      "0180": 20800,
+      "0186": 3600,
+      "0194": 240,
+      "0202": 3360,
+      "0208": 293.84,
+      "0217": 400,
+      "0218": 7893.84,
+      "0221": 12906.16,
+      "0222": 1290.62,
+      "0223": 9184.46,
+      "0224": 11615.54,
+      "0232": 0,
+      "0233": 155.71,
+      "0234": 0,
+      "0235": 11459.83
+    },
+    "cuota": {
+      "0435": 11459.83,
+      "0500": 11459.83,
+      "0519": 9500,
+      "0520": 10196.07,
+      "0545": 186.18,
+      "0546": 107.42,
+      "autonomicas": 360.85,
+      "0571": 0,
+      "0595": 186.18,
+      "0599": 2070,
+      "0604": 253.11,
+      "0670": -2136.93
+    }
+  }
+}
