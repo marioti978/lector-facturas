@@ -72,4 +72,9 @@ reales.
 
 ## Licencia
 
-MIT (`LICENSE`).
+Código público para consulta, **todos los derechos reservados**. Se puede ver y
+clonar en GitHub, pero no reutilizar, modificar ni redistribuir sin permiso
+expreso del autor.
+
+Las piezas de terceros que usa el programa mantienen sus licencias; se detallan
+en [docs/licencias.md](docs/licencias.md).

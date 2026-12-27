@@ -51,4 +51,6 @@ compilación para Windows): si con eso basta para venderlo, que lo diga quien se
 
 ## La licencia del propio programa
 
-MIT (ver [LICENSE](../LICENSE)).
+Sin licencia: todos los derechos reservados. El código se publica solo para
+consulta; no se permite reutilizarlo, modificarlo ni redistribuirlo sin permiso
+expreso del autor.
